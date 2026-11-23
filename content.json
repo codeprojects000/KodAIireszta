@@ -297,6 +297,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-4vsq5sc6vIc",
+      "videoId": "4vsq5sc6vIc",
+      "title": "Zbudowałem własny system na pendrive – działa bez Windowsa!",
+      "category": "Z kanału / YouTube",
+      "description": "Czy za pomocą Claude/ChatGPT można stworzyć własny system, który naprawdę uruchomi się na komputerze?",
+      "excerpt": "Czy za pomocą Claude/ChatGPT można stworzyć własny system, który naprawdę uruchomi się na komputerze?",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=4vsq5sc6vIc",
+      "thumbnail": "assets/thumbnails/4vsq5sc6vIc.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Zbudowałem własny system na pendrive – działa bez Windowsa!",
+      "publishedAt": "2026-11-23T16:12:44.000Z",
+      "youtubeUpdatedAt": "2026-11-23T16:21:54.000Z",
+      "isShort": false
+    },
+    {
       "id": "youtube-n_Wu4D5pG_M",
       "videoId": "n_Wu4D5pG_M",
       "title": "Czy ChatGPT ogarnie to za mnie? Prosty prosty film w CapCut",
@@ -622,6 +640,24 @@
       }
     ],
     "posts": [
+      {
+        "id": "youtube-4vsq5sc6vIc",
+        "videoId": "4vsq5sc6vIc",
+        "title": "Zbudowałem własny system na pendrive – działa bez Windowsa!",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=4vsq5sc6vIc",
+        "thumbnail": "assets/thumbnails/4vsq5sc6vIc.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Zbudowałem własny system na pendrive – działa bez Windowsa!",
+        "publishedAt": "2026-11-23T16:12:44.000Z",
+        "youtubeUpdatedAt": "2026-11-23T16:21:54.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-n_Wu4D5pG_M",
         "videoId": "n_Wu4D5pG_M",
