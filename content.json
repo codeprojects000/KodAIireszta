@@ -293,9 +293,67 @@
           ]
         }
       }
+    },
+    {
+      "id": "github-7069702d616e6769656c736b69",
+      "title": "Pip uczy angielskiego 🐥",
+      "category": "Opublikowane",
+      "accent": "#39decf",
+      "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
+          "caption": "Projekt na GitHubie",
+          "captionEn": "Project on GitHub"
+        }
+      ],
+      "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
+      "details": "Aplikacja do nauki angielskiego dla dzieci\n\nProsta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.\n\n• Słówka: 24 grupy (ok. 220 słówek) z obrazkiem, polskim tłumaczeniem, wymową zapisaną polskimi literami i czytaniem na głos.\n• Zdania: ponad 100 zdań układanych z klocków, w tym tryb „Ze słuchu”.\n• Rozmowy: 8 scenek (sklep, szkoła, urodziny, babcia…), w których dziecko odpowiada po angielsku.\n• Gry: quiz, memory, balony, „Pip mówi”, kolorowanie, literki, łapanie, luki w zdaniach, pytania i odpowiedzi.",
+      "repositoryUrl": "https://github.com/codeprojects000/pip-angielski",
+      "autoImported": true,
+      "automation": {
+        "locks": {},
+        "generated": {
+          "title": "Pip uczy angielskiego 🐥",
+          "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
+          "details": "Aplikacja do nauki angielskiego dla dzieci\n\nProsta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.\n\n• Słówka: 24 grupy (ok. 220 słówek) z obrazkiem, polskim tłumaczeniem, wymową zapisaną polskimi literami i czytaniem na głos.\n• Zdania: ponad 100 zdań układanych z klocków, w tym tryb „Ze słuchu”.\n• Rozmowy: 8 scenek (sklep, szkoła, urodziny, babcia…), w których dziecko odpowiada po angielsku.\n• Gry: quiz, memory, balony, „Pip mówi”, kolorowanie, literki, łapanie, luki w zdaniach, pytania i odpowiedzi."
+        },
+        "sources": {
+          "about": true,
+          "readme": true,
+          "page": false
+        },
+        "readme": {
+          "title": "Pip uczy angielskiego 🐥",
+          "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
+          "details": "Aplikacja do nauki angielskiego dla dzieci\n\nProsta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.\n\n• Słówka: 24 grupy (ok. 220 słówek) z obrazkiem, polskim tłumaczeniem, wymową zapisaną polskimi literami i czytaniem na głos.\n• Zdania: ponad 100 zdań układanych z klocków, w tym tryb „Ze słuchu”.\n• Rozmowy: 8 scenek (sklep, szkoła, urodziny, babcia…), w których dziecko odpowiada po angielsku.\n• Gry: quiz, memory, balony, „Pip mówi”, kolorowanie, literki, łapanie, luki w zdaniach, pytania i odpowiedzi."
+        }
+      },
+      "url": "https://codeprojects000.github.io/pip-angielski/",
+      "linkLabel": "Uruchom Pip uczy angielskiego 🐥",
+      "githubUpdatedAt": "2026-11-27T16:03:06Z",
+      "githubDefaultBranch": "main"
     }
   ],
   "posts": [
+    {
+      "id": "youtube-P1q-vIFQEOI",
+      "videoId": "P1q-vIFQEOI",
+      "title": "Zrobiłem z AI apkę do nauki angielskiego dla dzieci",
+      "category": "Z kanału / YouTube",
+      "description": "Z pomocą Claude zrobiłem „Pip uczy angielskiego” — aplikację w przeglądarce do ćwiczenia podstaw angielskiego dla dzieci z klas 1–3. W tym odcinku przechodzę przez wszystkie funkcje i pokazuję, jak wyglądają w praktyce.",
+      "excerpt": "Z pomocą Claude zrobiłem „Pip uczy angielskiego” — aplikację w przeglądarce do ćwiczenia podstaw angielskiego dla dzieci z klas 1–3. W tym odcinku przechodzę przez wszystkie funkcje i pokazuję, jak wyglądają w praktyce.",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=P1q-vIFQEOI",
+      "thumbnail": "assets/thumbnails/P1q-vIFQEOI.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Zrobiłem z AI apkę do nauki angielskiego dla dzieci",
+      "publishedAt": "2026-11-27T16:01:15.000Z",
+      "youtubeUpdatedAt": "2026-11-27T16:01:15.000Z",
+      "isShort": false
+    },
     {
       "id": "youtube-4vsq5sc6vIc",
       "videoId": "4vsq5sc6vIc",
@@ -637,9 +695,67 @@
         "linkLabel": "Open Mój System",
         "githubUpdatedAt": "2026-11-16T18:01:18Z",
         "githubDefaultBranch": "main"
+      },
+      {
+        "id": "github-7069702d616e6769656c736b69",
+        "title": "Pip uczy angielskiego 🐥",
+        "category": "Published",
+        "accent": "#39decf",
+        "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
+        "gallery": [
+          {
+            "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
+            "caption": "Project on GitHub",
+            "captionEn": "Project on GitHub"
+          }
+        ],
+        "description": "Explore “Pip uczy angielskiego 🐥”, a project from my public GitHub profile.",
+        "details": "Open the app or browse its public source repository to find out more.",
+        "repositoryUrl": "https://github.com/codeprojects000/pip-angielski",
+        "autoImported": true,
+        "automation": {
+          "locks": {},
+          "generated": {
+            "title": "Pip uczy angielskiego 🐥",
+            "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
+            "details": "Aplikacja do nauki angielskiego dla dzieci\n\nProsta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.\n\n• Słówka: 24 grupy (ok. 220 słówek) z obrazkiem, polskim tłumaczeniem, wymową zapisaną polskimi literami i czytaniem na głos.\n• Zdania: ponad 100 zdań układanych z klocków, w tym tryb „Ze słuchu”.\n• Rozmowy: 8 scenek (sklep, szkoła, urodziny, babcia…), w których dziecko odpowiada po angielsku.\n• Gry: quiz, memory, balony, „Pip mówi”, kolorowanie, literki, łapanie, luki w zdaniach, pytania i odpowiedzi."
+          },
+          "sources": {
+            "about": true,
+            "readme": true,
+            "page": false
+          },
+          "readme": {
+            "title": "Pip uczy angielskiego 🐥",
+            "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
+            "details": "Aplikacja do nauki angielskiego dla dzieci\n\nProsta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.\n\n• Słówka: 24 grupy (ok. 220 słówek) z obrazkiem, polskim tłumaczeniem, wymową zapisaną polskimi literami i czytaniem na głos.\n• Zdania: ponad 100 zdań układanych z klocków, w tym tryb „Ze słuchu”.\n• Rozmowy: 8 scenek (sklep, szkoła, urodziny, babcia…), w których dziecko odpowiada po angielsku.\n• Gry: quiz, memory, balony, „Pip mówi”, kolorowanie, literki, łapanie, luki w zdaniach, pytania i odpowiedzi."
+          }
+        },
+        "url": "https://codeprojects000.github.io/pip-angielski/",
+        "linkLabel": "Open Pip uczy angielskiego 🐥",
+        "githubUpdatedAt": "2026-11-27T16:03:06Z",
+        "githubDefaultBranch": "main"
       }
     ],
     "posts": [
+      {
+        "id": "youtube-P1q-vIFQEOI",
+        "videoId": "P1q-vIFQEOI",
+        "title": "Zrobiłem z AI apkę do nauki angielskiego dla dzieci",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=P1q-vIFQEOI",
+        "thumbnail": "assets/thumbnails/P1q-vIFQEOI.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Zrobiłem z AI apkę do nauki angielskiego dla dzieci",
+        "publishedAt": "2026-11-27T16:01:15.000Z",
+        "youtubeUpdatedAt": "2026-11-27T16:01:15.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-4vsq5sc6vIc",
         "videoId": "4vsq5sc6vIc",
