@@ -299,12 +299,17 @@
       "title": "Pip uczy angielskiego 🐥",
       "category": "Opublikowane",
       "accent": "#39decf",
-      "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
+      "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
-          "caption": "Projekt na GitHubie",
-          "captionEn": "Project on GitHub"
+          "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
@@ -327,6 +332,25 @@
           "title": "Pip uczy angielskiego 🐥",
           "description": "Prosta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.",
           "details": "Aplikacja do nauki angielskiego dla dzieci\n\nProsta aplikacja do nauki angielskiego dla dziecka (ok. 7 lat). Interfejs po polsku, maskotka Pip, mnóstwo zabaw, animacji i nagród. Jeden plik HTML, bez frameworków, bez serwera i bez zbierania danych.\n\n• Słówka: 24 grupy (ok. 220 słówek) z obrazkiem, polskim tłumaczeniem, wymową zapisaną polskimi literami i czytaniem na głos.\n• Zdania: ponad 100 zdań układanych z klocków, w tym tryb „Ze słuchu”.\n• Rozmowy: 8 scenek (sklep, szkoła, urodziny, babcia…), w których dziecko odpowiada po angielsku.\n• Gry: quiz, memory, balony, „Pip mówi”, kolorowanie, literki, łapanie, luki w zdaniach, pytania i odpowiedzi."
+        },
+        "page": {
+          "title": "Pip uczy angielskiego",
+          "heading": "Pip uczy angielskiego",
+          "description": "Pip uczy angielskiego: słówka, zdania, rozmowy i gry dla dziecka.",
+          "paragraphs": [
+            "Dotknij tego, co mówi Pip. Pip to pokaże!",
+            "Przesuwaj koszyk palcem i łap to, co słyszysz"
+          ]
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "aed562c81d6f47f5",
+          "capturedAt": "2026-11-27T19:21:17.724Z",
+          "files": [
+            "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+            "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-mobile.jpg",
+            "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-thumb.jpg"
+          ]
         }
       },
       "url": "https://codeprojects000.github.io/pip-angielski/",
@@ -701,12 +725,17 @@
         "title": "Pip uczy angielskiego 🐥",
         "category": "Published",
         "accent": "#39decf",
-        "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
+        "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/github-projects/github-7069702d616e6769656c736b69.svg",
-            "caption": "Project on GitHub",
-            "captionEn": "Project on GitHub"
+            "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
+          },
+          {
+            "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "Explore “Pip uczy angielskiego 🐥”, a project from my public GitHub profile.",
@@ -1116,6 +1145,16 @@
       },
       {
         "src": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
         "width": 1440
       }
     ]
