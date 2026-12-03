@@ -361,6 +361,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-_bPFykfP2OU",
+      "videoId": "_bPFykfP2OU",
+      "title": "ChatGPT vs Claude w tworzeniu gry 3D. Kilka promptów i gramy",
+      "category": "Z kanału / YouTube",
+      "description": "Dałem ChatGPT i Claude to samo zadanie: zrobić grę 3D z kamerą za postacią. Miałem na to około godziny i po kilka promptów. Jakie gry wyszły z tego pojedynku?",
+      "excerpt": "Dałem ChatGPT i Claude to samo zadanie: zrobić grę 3D z kamerą za postacią. Miałem na to około godziny i po kilka promptów. Jakie gry wyszły z tego pojedynku?",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=_bPFykfP2OU",
+      "thumbnail": "assets/thumbnails/_bPFykfP2OU.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "ChatGPT vs Claude w tworzeniu gry 3D. Kilka promptów i gramy",
+      "publishedAt": "2026-12-03T16:15:11.000Z",
+      "youtubeUpdatedAt": "2026-12-03T16:15:11.000Z",
+      "isShort": false
+    },
+    {
       "id": "youtube-P1q-vIFQEOI",
       "videoId": "P1q-vIFQEOI",
       "title": "Zrobiłem z AI apkę do nauki angielskiego dla dzieci",
@@ -767,6 +785,24 @@
       }
     ],
     "posts": [
+      {
+        "id": "youtube-_bPFykfP2OU",
+        "videoId": "_bPFykfP2OU",
+        "title": "ChatGPT vs Claude w tworzeniu gry 3D. Kilka promptów i gramy",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=_bPFykfP2OU",
+        "thumbnail": "assets/thumbnails/_bPFykfP2OU.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "ChatGPT vs Claude w tworzeniu gry 3D. Kilka promptów i gramy",
+        "publishedAt": "2026-12-03T16:15:11.000Z",
+        "youtubeUpdatedAt": "2026-12-03T16:15:11.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-P1q-vIFQEOI",
         "videoId": "P1q-vIFQEOI",
