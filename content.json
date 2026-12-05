@@ -361,6 +361,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-cSb9q4WLYhc",
+      "videoId": "cSb9q4WLYhc",
+      "title": "I zrobiło mi stronę… i trochę nas poniosło :)",
+      "category": "Z kanału / YouTube",
+      "description": "Miało być elegancko. Skończyło się na animacjach, efektach i grafice, która walczyła o uwagę z całą resztą 😂 Pokazuję moment, w którym przesadziłem z Codexem — i dlaczego wróciłem do spokojniejszej wersji.",
+      "excerpt": "Miało być elegancko. Skończyło się na animacjach, efektach i grafice, która walczyła o uwagę z całą resztą 😂 Pokazuję moment, w którym przesadziłem z Codexem — i dlaczego wróciłem do spokojniejszej wersji.",
+      "duration": "",
+      "url": "https://www.youtube.com/shorts/cSb9q4WLYhc",
+      "thumbnail": "assets/thumbnails/cSb9q4WLYhc.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "I zrobiło mi stronę… i trochę nas poniosło :)",
+      "publishedAt": "2026-12-05T10:56:10.000Z",
+      "youtubeUpdatedAt": "2026-12-05T10:58:37.000Z",
+      "isShort": true
+    },
+    {
       "id": "youtube-_bPFykfP2OU",
       "videoId": "_bPFykfP2OU",
       "title": "ChatGPT vs Claude w tworzeniu gry 3D. Kilka promptów i gramy",
@@ -417,7 +435,7 @@
     {
       "id": "youtube-n_Wu4D5pG_M",
       "videoId": "n_Wu4D5pG_M",
-      "title": "Czy ChatGPT ogarnie to za mnie? Prosty prosty film w CapCut",
+      "title": "Dałem ChatGPT 2 minuty w CapCut. wyszło jak wyszło :)",
       "category": "Z kanału / YouTube",
       "description": "Czy ChatGPT ogarnie tworzenie obrazu, animację, film w CapCut i sterowanie komputerem z Windowsem? W tym odcinku sprawdzam to w praktyce. Testuję też naukę języka angielskiego z pomocą AI.",
       "excerpt": "Czy ChatGPT ogarnie tworzenie obrazu, animację, film w CapCut i sterowanie komputerem z Windowsem? W tym odcinku sprawdzam to w praktyce. Testuję też naukę języka angielskiego z pomocą AI.",
@@ -427,9 +445,9 @@
       "autoImported": true,
       "syncTitle": true,
       "syncDescription": true,
-      "youtubeTitle": "Czy ChatGPT ogarnie to za mnie? Prosty prosty film w CapCut",
+      "youtubeTitle": "Dałem ChatGPT 2 minuty w CapCut. wyszło jak wyszło :)",
       "publishedAt": "2026-11-18T12:19:01.000Z",
-      "youtubeUpdatedAt": "2026-11-29T19:54:12.000Z",
+      "youtubeUpdatedAt": "2026-12-05T11:00:07.000Z",
       "isShort": true
     },
     {
@@ -786,6 +804,24 @@
     ],
     "posts": [
       {
+        "id": "youtube-cSb9q4WLYhc",
+        "videoId": "cSb9q4WLYhc",
+        "title": "I zrobiło mi stronę… i trochę nas poniosło :)",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/shorts/cSb9q4WLYhc",
+        "thumbnail": "assets/thumbnails/cSb9q4WLYhc.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "I zrobiło mi stronę… i trochę nas poniosło :)",
+        "publishedAt": "2026-12-05T10:56:10.000Z",
+        "youtubeUpdatedAt": "2026-12-05T10:58:37.000Z",
+        "isShort": true
+      },
+      {
         "id": "youtube-_bPFykfP2OU",
         "videoId": "_bPFykfP2OU",
         "title": "ChatGPT vs Claude w tworzeniu gry 3D. Kilka promptów i gramy",
@@ -842,7 +878,7 @@
       {
         "id": "youtube-n_Wu4D5pG_M",
         "videoId": "n_Wu4D5pG_M",
-        "title": "Czy ChatGPT ogarnie to za mnie? Prosty prosty film w CapCut",
+        "title": "Dałem ChatGPT 2 minuty w CapCut. wyszło jak wyszło :)",
         "category": "From the channel / YouTube",
         "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
         "excerpt": "A new video from “Kod, AI i reszta”.",
@@ -852,9 +888,9 @@
         "autoImported": true,
         "syncTitle": true,
         "syncDescription": true,
-        "youtubeTitle": "Czy ChatGPT ogarnie to za mnie? Prosty prosty film w CapCut",
+        "youtubeTitle": "Dałem ChatGPT 2 minuty w CapCut. wyszło jak wyszło :)",
         "publishedAt": "2026-11-18T12:19:01.000Z",
-        "youtubeUpdatedAt": "2026-11-29T19:54:12.000Z",
+        "youtubeUpdatedAt": "2026-12-05T11:00:07.000Z",
         "isShort": true
       },
       {
