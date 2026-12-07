@@ -361,6 +361,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-jUZHKZ9R0ko",
+      "videoId": "jUZHKZ9R0ko",
+      "title": "Wyłączyłem internet. Co AI zrobiło na moim laptopie?",
+      "category": "Z kanału / YouTube",
+      "description": "Wyłączyłem internet i sprawdziłem, co lokalne AI potrafi zrobić na moim laptopie z RTX 3060. Dałem mu kilka konkretnych zadań i sprawdziłem wyniki na żywo.",
+      "excerpt": "Wyłączyłem internet i sprawdziłem, co lokalne AI potrafi zrobić na moim laptopie z RTX 3060. Dałem mu kilka konkretnych zadań i sprawdziłem wyniki na żywo.",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=jUZHKZ9R0ko",
+      "thumbnail": "assets/thumbnails/jUZHKZ9R0ko.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Wyłączyłem internet. Co AI zrobiło na moim laptopie?",
+      "publishedAt": "2026-12-07T17:26:02.000Z",
+      "youtubeUpdatedAt": "2026-12-07T17:26:02.000Z",
+      "isShort": false
+    },
+    {
       "id": "youtube-cSb9q4WLYhc",
       "videoId": "cSb9q4WLYhc",
       "title": "I zrobiło mi stronę… i trochę nas poniosło :)",
@@ -803,6 +821,24 @@
       }
     ],
     "posts": [
+      {
+        "id": "youtube-jUZHKZ9R0ko",
+        "videoId": "jUZHKZ9R0ko",
+        "title": "Wyłączyłem internet. Co AI zrobiło na moim laptopie?",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=jUZHKZ9R0ko",
+        "thumbnail": "assets/thumbnails/jUZHKZ9R0ko.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Wyłączyłem internet. Co AI zrobiło na moim laptopie?",
+        "publishedAt": "2026-12-07T17:26:02.000Z",
+        "youtubeUpdatedAt": "2026-12-07T17:26:02.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-cSb9q4WLYhc",
         "videoId": "cSb9q4WLYhc",
