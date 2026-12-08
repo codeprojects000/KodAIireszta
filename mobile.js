@@ -1,6 +1,5 @@
 'use strict';
 addEventListener('portalready', ({detail:api}) => {
-  const favouriteKey=(new URLSearchParams(location.search||'').has('appearance-preview')?'portal-comparison-':'portal-')+'favourites-v1';
   const {data}=api, en=document.documentElement.lang==='en', body=document.body;
   const text=(pl,eng)=>en?eng:pl, $=s=>document.querySelector(s);
   const motion=()=>window.portalSettings.allowMotion();
@@ -9,22 +8,13 @@ addEventListener('portalready', ({detail:api}) => {
   const mobile=matchMedia('(max-width:760px)');
   const toast=node('div','portal-toast');toast.role='status';body.append(toast);let toastTimer;
   function tell(message){toast.textContent=message;toast.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('visible'),2600);}
-  let favourites=new Set();try{const saved=JSON.parse(window.portalPrivacy.local.getItem(favouriteKey));if(Array.isArray(saved))favourites=new Set(saved.filter(x=>typeof x==='string').slice(0,1000));}catch{}
   const entries=[...data.projects.map(p=>({key:'project:'+p.id,item:p,card:document.getElementById('project-'+p.id),type:'project'})),...(data.posts||[]).map(p=>({key:'video:'+p.videoId,item:p,card:document.getElementById('video-'+p.videoId),type:'video'}))].filter(x=>x.card);
-  const favPanel=node('section','favourites-panel');favPanel.id='favourites';favPanel.hidden=true;const favTitle=node('h2','',text('Twoje ulubione','Your favourites')),favList=node('div','favourite-list');favPanel.append(favTitle,node('p','muted',text('Zapisane na tym urządzeniu.','Saved on this device.')),favList);$('.homepage-columns').after(favPanel);
-  function renderFavourites(){
-    favList.replaceChildren();const saved=entries.filter(x=>favourites.has(x.key));
-    if(!saved.length)favList.append(node('p','empty-favourites',text('Dotknij zakładki przy filmie lub projekcie, żeby go tu zapisać.','Tap a bookmark on a video or project to save it here.')));
-    saved.forEach(entry=>{const row=node('article','favourite-row'),img=node('img');img.src=entry.item.image||entry.item.thumbnail;img.alt='';img.loading='lazy';const open=button(entry.item.title,()=>{if(entry.type==='project')api.openProject(entry.item);else window.open(entry.item.url,'_blank','noopener,noreferrer');},'favourite-title');const remove=button('×',()=>toggleFavourite(entry), 'favourite-remove');remove.setAttribute('aria-label',text('Usuń: ','Remove: ')+entry.item.title);row.append(img,open,remove);favList.append(row);});
-    entries.forEach(entry=>{const b=entry.card.querySelector('.save-item');b?.setAttribute('aria-pressed',String(favourites.has(entry.key)));if(b)b.textContent=favourites.has(entry.key)?'♥ '+text('Zapisano','Saved'):'♡ '+text('Zapisz','Save');});
-  }
-  function toggleFavourite(entry){const added=!favourites.has(entry.key);if(added)favourites.add(entry.key);else favourites.delete(entry.key);try{window.portalPrivacy.local.setItem(favouriteKey,JSON.stringify([...favourites]));tell(added?(window.portalPrivacy.allowed()?text('Dodano do ulubionych','Saved to favourites'):text('Dodano do tej wizyty. Zapamiętywanie włączysz w prywatności.','Saved for this visit. Enable remembering in privacy settings.')):text('Usunięto z ulubionych','Removed from favourites'));}catch{tell(text('Zapisano na czas tej wizyty — pamięć przeglądarki jest zablokowana.','Saved for this visit — browser storage is blocked.'));}renderFavourites();if(added&&motion()){const b=entry.card.querySelector('.save-item');b?.animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:350});}}
   async function share(entry){if(window.portalSharing){window.portalSharing.open(entry.item,entry.type==='project'?'project':'video');return;}const url=new URL(location.href);url.hash=entry.card.id;try{if(navigator.share){await navigator.share({title:entry.item.title,url:url.href});}else if(navigator.clipboard&&isSecureContext){await navigator.clipboard.writeText(url.href);tell(text('Link skopiowany','Link copied'));}else{window.prompt(text('Skopiuj link:','Copy link:'),url.href);}}catch(error){if(error.name!=='AbortError')tell(text('Nie udało się udostępnić. Spróbuj ponownie.','Sharing failed. Please try again.'));}}
-  entries.forEach(entry=>{const tools=node('div','item-tools');tools.append(button('♡ '+text('Zapisz','Save'),()=>toggleFavourite(entry),'soft-button save-item'),button('↗ '+text('Udostępnij','Share'),()=>share(entry)));entry.card.append(tools);});renderFavourites();
+  entries.forEach(entry=>{const tools=node('div','item-tools');tools.append(button('↗ '+text('Udostępnij','Share'),()=>share(entry)));entry.card.append(tools);});
 
   // Touch tabs preserve the desktop's two-column layout.
   const columns=$('.homepage-columns'),stage=node('div','mobile-stage'),tabs=node('div','content-tabs');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label',text('Treści','Content'));columns.before(tabs,stage);stage.append(columns);
-  const sections=[$('#materialy'),$('#projekty')], tabButtons=[];let selected=0,showingFavourites=false;
+  const sections=[$('#materialy'),$('#projekty')], tabButtons=[];let selected=0;
   // The wrapped mobile header changes height with width, text size and compact mode.
   // Keep the sticky tabs below its real lower edge instead of a fixed 69px offset.
   const stickyHeader=document.querySelector('body > header');
@@ -35,13 +25,12 @@ addEventListener('portalready', ({detail:api}) => {
   addEventListener('resize',syncStickyLayout,{passive:true});addEventListener('portalsettingschange',syncStickyLayout);document.fonts?.ready?.then(syncStickyLayout);
   const bottom=node('nav','bottom-nav');bottom.setAttribute('aria-label',text('Nawigacja aplikacji','App navigation'));
   const indicator=node('span','bottom-indicator');indicator.setAttribute('aria-hidden','true');bottom.append(indicator);
-  const icons=['▷','〈/〉','♡','⚙'],labels=[text('Filmy','Videos'),text('Projekty','Projects'),text('Ulubione','Saved'),text('Ustawienia','Settings')];
-  const navButtons=labels.map((label,i)=>{const b=button('',()=>{if(i===3){$('#settings-open').click();return;}if(i===2){setFavourites();return;}selectTab(i,true);},'bottom-item');b.append(node('span','nav-icon nav-icon-'+i,icons[i]),node('span','',label));bottom.append(b);return b;});body.append(bottom);
+  const icons=['▷','〈/〉','✉','⚙'],labels=[text('Filmy','Videos'),text('Projekty','Projects'),text('Kontakt','Contact'),text('Ustawienia','Settings')];
+  const navButtons=labels.map((label,i)=>{const b=button('',()=>{if(i===3){$('#settings-open').click();return;}if(i===2){location.href=en?'contact-en.html':'contact.html';return;}selectTab(i,true);},'bottom-item');b.append(node('span','nav-icon nav-icon-'+i,icons[i]),node('span','',label));bottom.append(b);return b;});body.append(bottom);
   function markBottom(i){bottom.style.setProperty('--active',i);navButtons.forEach((b,j)=>{b.classList.toggle('selected',i===j);if(i===j)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});}
-  function fit(){if(mobile.matches){stage.style.height=showingFavourites?'0px':sections[selected].offsetHeight+'px';}else stage.style.removeProperty('height');}
-  function setFavourites(){if(window.portalNav&&!window.portalNav.applying){window.portalNav.saved();return;}showingFavourites=true;favPanel.hidden=false;stage.hidden=true;tabs.hidden=true;markBottom(2);favPanel.scrollIntoView({behavior:motion()?'smooth':'instant',block:'start'});fit();}
+  function fit(){if(mobile.matches){stage.style.height=sections[selected].offsetHeight+'px';}else stage.style.removeProperty('height');}
   function selectTab(i,scroll=false){if(scroll&&window.portalNav&&!window.portalNav.applying){window.portalNav.section(i);return;}const settings=portalSettings.get();if((i===0&&!settings.showFilms)||(i===1&&!settings.showProjects)){tell(text('Ta sekcja jest wyłączona w ustawieniach.','This section is hidden in settings.'));return;}
-    showingFavourites=false;favPanel.hidden=true;stage.hidden=false;tabs.hidden=false;selected=i;
+    stage.hidden=false;tabs.hidden=false;selected=i;
     const visual=window.portalAdvanced?.get().columnOrder?.indexOf(i===0?'films':'projects')??i;columns.style.setProperty('--tab',visual);columns.classList.remove('tab-dragging');columns.style.removeProperty('--drag');
     tabButtons.forEach((b,j)=>{b.setAttribute('aria-selected',String(i===j));b.tabIndex=i===j?0:-1;});tabs.style.setProperty('--tab',i);markBottom(i);
     sections.forEach((s,j)=>{s.inert=mobile.matches&&j!==i;});fit();
@@ -52,10 +41,10 @@ addEventListener('portalready', ({detail:api}) => {
   tabs.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();const next=event.key==='Home'?0:event.key==='End'?1:1-selected;selectTab(next,true);tabButtons[next].focus();}});
   function dragTabs(){let start=null,dx=0,locked=false;stage.addEventListener('pointerdown',e=>{if(!mobile.matches||e.pointerType==='mouse'||e.target.closest('button,a,input,select,.card-slides'))return;start={x:e.clientX,y:e.clientY};dx=0;locked=false;});stage.addEventListener('pointermove',e=>{if(!start)return;dx=e.clientX-start.x;const dy=e.clientY-start.y;if(!locked&&Math.abs(dy)>Math.abs(dx)&&Math.abs(dy)>8){start=null;return;}if(Math.abs(dx)>10)locked=true;if(locked){columns.classList.add('tab-dragging');columns.style.setProperty('--drag',Math.max(-120,Math.min(120,dx))+'px');}});const end=()=>{if(!start)return;start=null;columns.classList.remove('tab-dragging');columns.style.removeProperty('--drag');if(locked&&Math.abs(dx)>55)selectTab(dx<0?1:0,true);};stage.addEventListener('pointerup',end);stage.addEventListener('pointercancel',()=>{start=null;columns.classList.remove('tab-dragging');columns.style.removeProperty('--drag');});}dragTabs();
   if('ResizeObserver'in window){const observer=new ResizeObserver(fit);sections.forEach(s=>observer.observe(s));}
-  mobile.addEventListener('change',()=>{sections.forEach((s,i)=>s.inert=mobile.matches&&!showingFavourites&&i!==selected);fit();});
-  addEventListener('portalsettingschange',()=>{const s=portalSettings.get();tabButtons[0].disabled=!s.showFilms;tabButtons[1].disabled=!s.showProjects;if(!showingFavourites&&((selected===0&&!s.showFilms)||(selected===1&&!s.showProjects))){if(s.showFilms||s.showProjects)selectTab(s.showFilms?0:1);else setFavourites();}fit();});
+  mobile.addEventListener('change',()=>{sections.forEach((s,i)=>s.inert=mobile.matches&&i!==selected);fit();});
+  addEventListener('portalsettingschange',()=>{const s=portalSettings.get();tabButtons[0].disabled=!s.showFilms;tabButtons[1].disabled=!s.showProjects;if((selected===0&&!s.showFilms)||(selected===1&&!s.showProjects)){if(s.showFilms||s.showProjects)selectTab(s.showFilms?0:1);}stage.hidden=tabs.hidden=!s.showFilms&&!s.showProjects;fit();});
   document.querySelectorAll('a[href="#materialy"],a[href="#projekty"]').forEach(a=>a.addEventListener('click',()=>selectTab(a.hash==='#materialy'?0:1)));
-  const initial=portalSettings.get(),startView=initial.startView;tabButtons[0].disabled=!initial.showFilms;tabButtons[1].disabled=!initial.showProjects;if((mobile.matches&&startView==='favourites')||(!initial.showFilms&&!initial.showProjects))setFavourites();else selectTab(startView==='projects'&&initial.showProjects?1:initial.showFilms?0:1);
+  const initial=portalSettings.get(),startView=initial.startView;tabButtons[0].disabled=!initial.showFilms;tabButtons[1].disabled=!initial.showProjects;if(!initial.showFilms&&!initial.showProjects){stage.hidden=tabs.hidden=true;}else selectTab(startView==='projects'&&initial.showProjects?1:initial.showFilms?0:1);
   const hashEntry=entries.find(e=>'#'+e.card.id===location.hash);if(hashEntry){selectTab(hashEntry.type==='project'?1:0);setTimeout(()=>hashEntry.card.scrollIntoView({block:'start'}),100);}
 
   // In-card galleries request subsequent images only when swiped into view.
@@ -74,7 +63,7 @@ addEventListener('portalready', ({detail:api}) => {
   function closeDetail(){const targets=[[detailImage,'img'],[$('#detail-title'),'h3'],[detail.querySelector('.project-open'),'.project-open']].map(([element,selector])=>({bounds:element?.getBoundingClientRect(),selector}));detail.close();detail.style.removeProperty('transform');if(detailSource){targets.forEach(({bounds,selector})=>{if(bounds)sharedTransition({getBoundingClientRect:()=>bounds},detailSource.querySelector(selector),true);});detailSource.querySelector('.project-details')?.focus({preventScroll:true});}}
   $('#close').onclick=closeDetail;detail.addEventListener('close',()=>{detail.style.removeProperty('transform');detail.classList.remove('sheet-dragging');});let sheetStart=null;
   handle.addEventListener('pointerdown',e=>{sheetStart=e.clientY;handle.setPointerCapture(e.pointerId);detail.classList.add('sheet-dragging');});handle.addEventListener('pointermove',e=>{if(sheetStart===null)return;detail.style.transform=`translateY(${Math.max(0,e.clientY-sheetStart)}px)`;});handle.addEventListener('pointerup',e=>{if(sheetStart===null)return;const distance=e.clientY-sheetStart;sheetStart=null;detail.classList.remove('sheet-dragging');if(distance>100)closeDetail();else detail.style.removeProperty('transform');});handle.addEventListener('pointercancel',()=>{sheetStart=null;detail.style.removeProperty('transform');detail.classList.remove('sheet-dragging');});
-  window.mobilePortal={openDetail,selectTab,openFavourites:setFavourites,getView:()=>showingFavourites?'saved':selected===0?'films':'projects'};addEventListener('portalfavouritesreset',()=>{favourites.clear();renderFavourites();});
+  window.mobilePortal={openDetail,selectTab,getView:()=>selected===0?'films':'projects'};
 
   const top=button('↑',()=>scrollTo({top:0,behavior:motion()?'smooth':'instant'}),'back-top');top.setAttribute('aria-label',text('Na początek strony','Back to top'));body.append(top);let scheduled=false;
   function scrollState(){const max=document.documentElement.scrollHeight-innerHeight;top.style.setProperty('--progress',`${max>0?scrollY/max*360:0}deg`);top.hidden=scrollY<300;body.classList.toggle('header-compact',scrollY>70);scheduled=false;}

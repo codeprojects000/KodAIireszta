@@ -8,7 +8,7 @@ addEventListener('portalready',({detail:api})=>{
  const projects=new Map((data.projects||[]).map(p=>[p.id,p])),videos=new Map((data.posts||[]).map(p=>[p.videoId,p]));
  const detail=$('detail'),gallery=$('gallery'),app=dialog(t('Podgląd aplikacji','App preview'),'app-tool-dialog');
  const appNote=node('p'),appActions=node('div',null,'portal-tool-actions'),frameSlot=node('div');frameSlot.style.cssText='display:flex;flex:1;min-height:0';app.append(appNote,appActions,frameSlot);let frame=null,frameTimer;
- const nav={applying:false,openProject:p=>navigate({kind:'project',id:p.id}),openGallery:p=>navigate({kind:'gallery',id:p.id,index:0}),section:i=>navigate({kind:'section',id:i===1?'projekty':'materialy'}),saved:()=>navigate({kind:'section',id:'ulubione'})};window.portalNav=nav;
+ const nav={applying:false,openProject:p=>navigate({kind:'project',id:p.id}),openGallery:p=>navigate({kind:'gallery',id:p.id,index:0}),section:i=>navigate({kind:'section',id:i===1?'projekty':'materialy'})};window.portalNav=nav;
  if('scrollRestoration'in history)history.scrollRestoration='manual';
  function snapshot(){if(nav.applying)return;history.replaceState({...history.state,portalNavigation:{...(history.state?.portalNavigation||{}),y:scrollY,detailScroll:detail.scrollTop,galleryScroll:gallery.scrollTop,view:window.mobilePortal?.getView?.()}},'',location.href);}
  function navigate(route,{replace=false}={}){snapshot();const next=C.hash(route);if(next===location.hash&&!replace)return;const previous=history.state?.portalNavigation;const sameGallery=C.parse(location.hash).kind==='gallery'&&route.kind==='gallery';const state={...history.state,portalNavigation:{y:scrollY,parent:!replace,closeDepth:sameGallery?(previous?.closeDepth||1)+1:1,view:previous?.view}};history[replace?'replaceState':'pushState'](state,'',next||location.pathname+location.search);applyRoute(route,state.portalNavigation,false);}
@@ -34,7 +34,7 @@ addEventListener('portalready',({detail:api})=>{
    if(route.kind==='app')openApp(p);
   }else if(route.kind==='video'){
    const post=videos.get(route.id);if(post){window.mobilePortal?.selectTab(0,false);$('video-'+post.videoId)?.scrollIntoView({block:'start'});}else navNotice(t('Tego filmu nie ma już na stronie.','This video is no longer listed.'));
-  }else if(route.id==='ulubione')window.mobilePortal?.openFavourites();
+  }
   else{if(['materialy','projekty'].includes(route.id))window.mobilePortal?.selectTab(route.id==='projekty'?1:0,false);if(!restore&&route.id)$(route.id)?.scrollIntoView({block:'start'});}
   requestAnimationFrame(()=>{if(restore&&Number.isFinite(state.y))scrollTo({top:state.y,behavior:'instant'});nav.applying=false;});
  }finally{requestAnimationFrame(()=>{nav.applying=false;});}}

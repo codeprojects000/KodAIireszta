@@ -67,3 +67,8 @@ body[data-show-films="false"] .shorts-section{display:none}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){body:not([data-effective-effects="off"]) .short-preview:hover img{transform:scale(1.045)}}
 @media(max-width:760px){.shorts-section{padding:28px 0 34px}.shorts-heading{align-items:flex-start;gap:12px}.shorts-channel{font-size:11px}.shorts-heading .posts-intro{font-size:11px}.shorts-grid{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:132px;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:var(--accent) transparent}.short-card{scroll-snap-align:start}.shorts-heading h2{font-size:27px}}
 @media(prefers-reduced-motion:reduce){.short-preview img{transition:none}}
+
+/* Matching footer actions: channel and contact. */
+.site-footer .footer-top{grid-template-columns:1.1fr 1fr 1fr;gap:24px;align-items:center}.site-footer .footer-youtube{min-width:0;height:100%;box-sizing:border-box}.site-footer .footer-contact>span:first-child{background:var(--accent);color:var(--bg,#090d0f);padding-left:0;font-size:19px}.site-footer .footer-contact:hover{border-color:var(--accent);background:var(--panel)}
+@media(max-width:900px){.site-footer .footer-top{grid-template-columns:1fr 1fr}.site-footer .footer-identity{grid-column:1/-1}}
+@media(max-width:540px){.site-footer .footer-top{grid-template-columns:1fr}.site-footer .footer-youtube{max-width:none;width:100%}}

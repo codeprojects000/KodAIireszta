@@ -2,7 +2,7 @@
 (function(){
   const key=(new URLSearchParams(location.search||'').has('appearance-preview')?'portal-comparison-':'portal-')+'site-settings-v1',english=document.documentElement.lang==='en';
   const defaults={accent:'turquoise',theme:'dark',font:'standard',density:'comfortable',effects:'full',contrast:'standard',previews:'large',mobileOrder:'films',startView:'films',showFilms:true,showProjects:true,showAbout:true,focus:false};
-  const choices={accent:['turquoise','purple','blue','amber','green'],theme:['dark','graphite','light'],font:['standard','large'],density:['comfortable','compact'],effects:['full','subtle','off'],contrast:['standard','high'],previews:['small','large'],mobileOrder:['films','projects'],startView:['films','projects','favourites']};
+  const choices={accent:['turquoise','purple','blue','amber','green'],theme:['dark','graphite','light'],font:['standard','large'],density:['comfortable','compact'],effects:['full','subtle','off'],contrast:['standard','high'],previews:['small','large'],mobileOrder:['films','projects'],startView:['films','projects']};
   const colors={turquoise:'#39decf',purple:'#b99af5',blue:'#72c4f5',amber:'#e7be72',green:'#92d5a0'};
   function validate(input){const result={...defaults};if(!input||typeof input!=='object')return result;for(const name of Object.keys(defaults)){if(choices[name]?.includes(input[name]))result[name]=input[name];else if(typeof defaults[name]==='boolean'&&typeof input[name]==='boolean')result[name]=input[name];}return result;}
   let settings={...defaults},canStore=window.portalPrivacy.allowed();
