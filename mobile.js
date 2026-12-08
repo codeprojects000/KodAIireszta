@@ -25,6 +25,14 @@ addEventListener('portalready', ({detail:api}) => {
   // Touch tabs preserve the desktop's two-column layout.
   const columns=$('.homepage-columns'),stage=node('div','mobile-stage'),tabs=node('div','content-tabs');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label',text('Treści','Content'));columns.before(tabs,stage);stage.append(columns);
   const sections=[$('#materialy'),$('#projekty')], tabButtons=[];let selected=0,showingFavourites=false;
+  // The wrapped mobile header changes height with width, text size and compact mode.
+  // Keep the sticky tabs below its real lower edge instead of a fixed 69px offset.
+  const stickyHeader=document.querySelector('body > header');
+  function syncStickyLayout(){if(!stickyHeader)return;const top=parseFloat(getComputedStyle(stickyHeader).top)||0;document.documentElement.style.setProperty('--portal-header-height',Math.ceil(stickyHeader.getBoundingClientRect().height+Math.max(0,top))+'px');document.documentElement.style.setProperty('--portal-tabs-height',Math.ceil(tabs.getBoundingClientRect().height)+'px');}
+  syncStickyLayout();
+  if('ResizeObserver'in window){const stickyObserver=new ResizeObserver(syncStickyLayout);stickyObserver.observe(stickyHeader);stickyObserver.observe(tabs);}
+  else{new MutationObserver(syncStickyLayout).observe(body,{attributes:true,attributeFilter:['class']});}
+  addEventListener('resize',syncStickyLayout,{passive:true});addEventListener('portalsettingschange',syncStickyLayout);document.fonts?.ready?.then(syncStickyLayout);
   const bottom=node('nav','bottom-nav');bottom.setAttribute('aria-label',text('Nawigacja aplikacji','App navigation'));
   const indicator=node('span','bottom-indicator');indicator.setAttribute('aria-hidden','true');bottom.append(indicator);
   const icons=['▷','〈/〉','♡','⚙'],labels=[text('Filmy','Videos'),text('Projekty','Projects'),text('Ulubione','Saved'),text('Ustawienia','Settings')];
