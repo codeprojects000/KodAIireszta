@@ -1,0 +1,29 @@
+/* Fast decorative startup; it never blocks the page. */
+.brand.is-coding-intro :is(.brand-bracket-left,.brand-bracket-right,.brand-loading),.brand.is-coding-intro>.code-mark,.brand.is-coding-intro>#brand{animation-duration:1.4s}
+.card-slide-controls{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;width:100%;max-width:260px;margin-inline:auto}
+.card-slide-controls button{width:100%;min-width:0;height:38px;min-height:38px;border-radius:10px;font-size:19px}
+.card-slide-controls span{font-variant-numeric:tabular-nums;white-space:nowrap}
+.gallery-controls button{flex:0 0 72px;min-width:72px;min-height:44px;border-radius:10px}
+.gallery-controls p{min-width:0}
+#gallery-image[hidden],#gallery-video[hidden]{display:none!important}
+#gallery-video{display:block;width:100%;max-height:68dvh;aspect-ratio:1080/760;object-fit:contain;background:#050909;border-radius:10px}
+.gallery-dots{align-items:center}.gallery-dots .gallery-dot-video{width:26px;height:22px;border-radius:6px;font-size:10px;display:grid;place-items:center;padding:0}
+.project-preview .live-preview-frame.is-video-selected :is(.live-preview-video,.live-preview-label){opacity:1}
+@media(max-width:760px){.mobile-stage{transition:height .46s cubic-bezier(.22,.8,.25,1)}.mobile-stage.tab-dragging{transition:none}.mobile-stage .homepage-columns{transition-duration:460ms}.gallery-controls{gap:9px}.gallery-controls button{flex-basis:60px;min-width:60px}#gallery-video{max-height:56dvh}}
+@media(prefers-reduced-motion:reduce){.mobile-stage,.mobile-stage .homepage-columns{transition:none!important}.project-preview .live-preview-frame.is-video-selected .live-preview-video{display:block}}
+/* A small instrument lives behind the monitor, with a touch-friendly keyboard. */
+.hero-branded{position:relative}
+.hero-branded.monitor-toy-open{z-index:26}
+.monitor-trigger{position:absolute;left:81%;top:20%;width:17%;height:55%;z-index:5;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--accent);padding:0;cursor:pointer}
+.monitor-trigger>span{position:absolute;right:2px;bottom:2px;display:grid;place-items:center;width:22px;height:22px;border:1px solid var(--accent);border-radius:50%;background:#0b161a;font-size:13px;opacity:.65}
+.monitor-trigger:hover,.monitor-trigger:focus-visible{border-color:color-mix(in srgb,var(--accent) 45%,transparent);outline:none}
+.monitor-trigger:hover>span,.monitor-trigger:focus-visible>span{opacity:1}
+.monitor-mobile-trigger{display:none}
+.monitor-toy{position:absolute;right:1%;top:calc(100% - 25px);width:min(300px,92vw);z-index:25;padding:16px;border:1px solid var(--accent);border-radius:16px;background:var(--panel);box-shadow:0 15px 55px #0007}
+.monitor-toy[hidden]{display:none}.monitor-toy p{margin:0 32px 12px 0;font-size:12px;color:var(--muted)}
+.monitor-toy-close{position:absolute;right:6px;top:3px;min-width:38px;min-height:38px;border:0;background:transparent;color:var(--text);font-size:23px}
+.monitor-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.monitor-key{min-height:78px;border:1px solid #ffffff25;border-radius:9px;background:linear-gradient(#fbfff9,#c8ded6);color:#163c34;box-shadow:inset 0 -7px #9fbeb2;font-weight:650;font-size:14px}.monitor-key:active,.monitor-key.is-sounding{transform:translateY(3px);background:#8ff0dc;box-shadow:inset 0 -3px #4ba995}
+.monitor-status{display:block;min-height:16px;margin-top:8px;font-size:10px;color:var(--muted)}
+.monitor-code .monitor-result{opacity:0;transition:opacity .25s}.monitor-code .monitor-editor-code{transition:opacity .25s}.monitor-code.is-result .monitor-result{opacity:1}.monitor-code.is-result .monitor-editor-code{opacity:0}
+@media(max-width:530px){.monitor-mobile-trigger{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--accent);font-size:21px;margin-left:auto;flex-shrink:0}.monitor-toy{top:calc(100% - 10px);right:0}}
+@media(prefers-reduced-motion:reduce){.monitor-code :is(.monitor-result,.monitor-editor-code){transition:none}.monitor-key{transition:none}}

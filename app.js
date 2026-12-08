@@ -42,27 +42,33 @@
     const url = safeUrl(project.url); if (url) get('detail-link').append(link(project.linkLabel || words.open, url, 'project-open'));
     detail.showModal();
   }
+  const projectPictures=project=>window.portalLivePreviews?.pictures(project)||(project.gallery||[{image:project.image,caption:project.title}]);
+  const galleryVideo=get('gallery-video');
+  function stopGalleryVideo(){if(!galleryVideo)return;galleryVideo.pause();galleryVideo.removeAttribute('src');galleryVideo.load();galleryVideo.hidden=true;}
+  gallery.addEventListener('close',stopGalleryVideo);
   let galleryProject = null, galleryIndex = 0;
   function paintGallery() {
     if (!galleryProject) return;
-    const pictures = galleryProject.gallery || [{image:galleryProject.image,caption:galleryProject.title}];
+    const pictures = projectPictures(galleryProject);
     const picture = pictures[galleryIndex];
-    get('gallery-image').src = picture.image;
+    stopGalleryVideo();get('gallery-image').hidden=!!picture.video;
+    if(picture.video){galleryVideo.src=picture.video;galleryVideo.hidden=false;galleryVideo.muted=true;galleryVideo.setAttribute('aria-label',(english?'App recording: ':'Nagranie aplikacji: ')+galleryProject.title);if(preferences.allowMotion())galleryVideo.play().catch(()=>{});}
+    else get('gallery-image').src = picture.image;
     get('gallery-image').alt = words.large + galleryProject.title + ' — ' + picture.caption;
     get('gallery-caption').textContent = (galleryIndex + 1) + ' / ' + pictures.length + ' · ' + picture.caption;
     get('gallery-prev').disabled = pictures.length < 2; get('gallery-next').disabled = pictures.length < 2;
     get('gallery-dots').replaceChildren();
-    pictures.forEach((item, index) => { const dot = el('button', '', 'gallery-dot'); dot.type = 'button'; dot.setAttribute('aria-label', words.screen + ' ' + (index+1) + ': ' + item.caption); dot.setAttribute('aria-pressed', String(index===galleryIndex)); dot.onclick = () => { galleryIndex = index; paintGallery(); }; get('gallery-dots').append(dot); });
+    pictures.forEach((item, index) => { const dot = el('button', '', 'gallery-dot'); dot.type = 'button'; dot.setAttribute('aria-label', (item.video?(english?'Video':'Film'):words.screen) + ' ' + (index+1) + ': ' + item.caption);if(item.video){dot.textContent='▶';dot.classList.add('gallery-dot-video');} dot.setAttribute('aria-pressed', String(index===galleryIndex)); dot.onclick = () => { galleryIndex = index; paintGallery(); }; get('gallery-dots').append(dot); });
     dispatchEvent(new Event('portal-gallery-change'));
   }
   function moveGallery(step) {
     if (!galleryProject) return;
-    const size = (galleryProject.gallery || [galleryProject.image]).length;
+    const size = projectPictures(galleryProject).length;
     galleryIndex = (galleryIndex + step + size) % size; paintGallery();
   }
-  function showGallery(project, source) {
-    if(window.portalNav&&!window.portalNav.applying){window.portalNav.openGallery(project);return;}
-    galleryProject = project; galleryIndex = 0;
+  function showGallery(project, source, startIndex=0) {
+    if(window.portalNav&&!window.portalNav.applying){window.portalNav.openGallery(project,startIndex);return;}
+    galleryProject = project; galleryIndex = Math.max(0,Math.min(projectPictures(project).length-1,Number(startIndex)||0));
     gallery.style.setProperty('--project-accent', project.accent);
     get('gallery-title').textContent = project.title;
     const url = safeUrl(project.url); get('gallery-launch').hidden = !url;
@@ -70,7 +76,7 @@
     paintGallery(); gallery.showModal(); window.portalEffects?.zoom(source, get('gallery-image'), gallery);
   }
   get('gallery-prev').onclick = () => moveGallery(-1); get('gallery-next').onclick = () => moveGallery(1);
-  gallery.addEventListener('keydown', event => { if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); moveGallery(event.key === 'ArrowRight' ? 1 : -1); } });
+  gallery.addEventListener('keydown', event => { if(event.target.closest('video'))return;if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); moveGallery(event.key === 'ArrowRight' ? 1 : -1); } });
   let swipe = null;
   get('gallery-image').addEventListener('pointerdown', event => { if (event.pointerType==='touch') swipe={x:event.clientX,y:event.clientY}; });
   get('gallery-image').addEventListener('pointerup', event => { if (!swipe) return; const dx=event.clientX-swipe.x,dy=event.clientY-swipe.y; swipe=null; if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.5) moveGallery(dx<0?1:-1); });
@@ -83,9 +89,9 @@
     const preview = el('button', '', 'project-preview'); preview.type = 'button'; preview.setAttribute('aria-label', words.preview + project.title);
     const chrome = el('span', '', 'preview-chrome'); chrome.append(el('span', '● ● ●', 'preview-dots'), el('span', project.title, 'preview-label'), el('span', '⤢', 'preview-arrow'));
     const image = el('img', ''); image.src = project.image; responsiveImage(image, project.image, '(max-width: 760px) 90vw, 180px'); image.alt = words.shot + project.title; image.loading = 'lazy'; image.decoding = 'async'; image.width = 1265; image.height = 712;
-    preview.append(chrome, image, el('span', words.zoom + ' ⤢', 'preview-hint')); preview.onclick = () => showGallery(project, image);
+    preview.append(chrome, image, el('span', words.zoom + ' ⤢', 'preview-hint')); preview.onclick = () => showGallery(project, image,Number(preview.dataset.galleryIndex)||0);
     card.append(preview, el('span', project.category, 'badge'), el('h3', project.title), el('p', project.description));
-    const actions = el('div', '', 'project-actions'); const more = el('button', words.details, 'project-details'); more.type = 'button'; more.onclick = () => showProject(project); actions.append(more);
+    const actions = el('div', '', 'project-actions');
     const url = safeUrl(project.url); if (url) actions.append(link(project.linkLabel || words.open, url, 'project-open'));
     card.append(actions); get('cards').append(card);
   });
@@ -213,7 +219,7 @@
       document.querySelectorAll('.card, .post-card, .about-section').forEach(node => { node.classList.add('reveal'); reveal.observe(node); });
     }
   }
-  dispatchEvent(new CustomEvent('portalready',{detail:{data,openProject:showProject,openGallery:showGallery,getGallery:()=>({projectId:galleryProject?.id,index:galleryIndex}),setGalleryIndex:index=>{const size=(galleryProject?.gallery||[galleryProject?.image]).length;galleryIndex=Math.max(0,Math.min(size-1,Number(index)||0));paintGallery();}}}));
+  dispatchEvent(new CustomEvent('portalready',{detail:{data,openProject:showProject,openGallery:showGallery,getGallery:()=>({projectId:galleryProject?.id,index:galleryIndex}),setGalleryIndex:index=>{const size=(galleryProject?projectPictures(galleryProject):[]).length;galleryIndex=Math.max(0,Math.min(size-1,Number(index)||0));paintGallery();}}}));
 })();
 (function () {
   const progress = document.querySelector('.reading-progress'); if (!progress) return;
