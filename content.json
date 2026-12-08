@@ -445,15 +445,15 @@
       "title": "Kod, AI i reszta — STUDIO",
       "category": "Opublikowane",
       "accent": "#39decf",
-      "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+      "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+          "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
           "caption": "Widok komputerowy",
           "captionEn": "Desktop view"
         },
         {
-          "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-mobile.jpg",
+          "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-mobile.jpg",
           "caption": "Widok telefonu",
           "captionEn": "Phone view"
         }
@@ -480,19 +480,23 @@
           "details": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.\n\nSTUDIO to aplikacja dla Windows do testowania i obsługi lokalnych modeli AI. Łączy się z Ollamą na tym samym komputerze. Po pobraniu modelu rozmowy i eksperymenty można prowadzić bez internetu.\n\n• Zainstaluj i uruchom Ollamę dla Windows.\n• W PowerShellu pobierz przynajmniej jeden model. Na początek możesz użyć Qwena w wersji 4B:\n• Uruchom STUDIO.exe i wybierz pobrany model z listy u góry. Jeśli lista jest pusta, upewnij się, że Ollama działa, i kliknij Odśwież."
         },
         "page": {
-          "title": "Kod, AI i reszta — STUDIO | kod-ai-i-reszta-studio",
-          "heading": "kod-ai-i-reszta-studio",
-          "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
-          "paragraphs": []
+          "title": "STUDIO — AI offline · Kod, AI i reszta",
+          "heading": "AI offline.Sprawdź, co potrafi.",
+          "description": "STUDIO to aplikacja Windows do testowania AI offline. Uruchamiaj lokalne modele przez Ollamę, sprawdzaj ich wydajność i testuj wygenerowane gry HTML.",
+          "paragraphs": [
+            "Testuj lokalne modele we własnym tempie. W STUDIO sprawdzisz odpowiedzi, zmierzysz szybkość i odpalisz wygenerowaną grę bez wychodzenia z aplikacji.",
+            "Wersja 0.9 · wymagane Ollama i pobrany model",
+            "Rozmawiaj z Qwenem, analizuj obrazy w zgodnym modelu albo zorganizuj pojedynek dwóch modeli."
+          ]
         },
         "screenshots": {
           "managed": true,
-          "fingerprint": "d6195e6904306c0c",
-          "capturedAt": "2026-12-08T19:45:27.112Z",
+          "fingerprint": "8420441f98a39556",
+          "capturedAt": "2026-12-08T23:04:31.030Z",
           "files": [
-            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
-            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-mobile.jpg",
-            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-thumb.jpg"
+            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
+            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-mobile.jpg",
+            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-thumb.jpg"
           ]
         }
       },
@@ -967,15 +971,15 @@
         "title": "Kod, AI i reszta — STUDIO",
         "category": "Published",
         "accent": "#39decf",
-        "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+        "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+            "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
             "caption": "Desktop view",
             "captionEn": "Desktop view"
           },
           {
-            "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-mobile.jpg",
+            "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-mobile.jpg",
             "caption": "Phone view",
             "captionEn": "Phone view"
           }
@@ -1504,13 +1508,13 @@
         "width": 1440
       }
     ],
-    "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg": [
+    "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg": [
       {
-        "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-thumb.jpg",
+        "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-thumb.jpg",
         "width": 640
       },
       {
-        "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+        "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
         "width": 1440
       }
     ]
