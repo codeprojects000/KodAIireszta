@@ -7,6 +7,7 @@
   }
   const english = document.documentElement.lang === 'en';
   if (english) data = {...data, ...data.en};
+  data={...data,projects:(data.projects||[]).filter(project=>project.portalHidden!==true)};
   // Small card images; original screenshots are requested only when a gallery opens.
   function responsiveImage(image, source, sizes) {
     const variants = data.imageVariants?.[source];

@@ -11,7 +11,7 @@
   'claudeos':'desktop',
   'systemos_web':'horizon'
  };
- function source(project){let repo;try{const u=new URL(project.repositoryUrl),parts=u.pathname.replace(/\/$/,'').split('/').filter(Boolean);if(u.hostname!=='github.com'||parts.length!==2||parts[0].toLowerCase()!=='codeprojects000')return null;repo=parts[1].toLowerCase();}catch{return null;}return clips[repo]?'assets/live-previews/'+clips[repo]+'.mp4':null;}
+ function source(project){let repo;try{const u=new URL(project.repositoryUrl),parts=u.pathname.replace(/\/$/,'').split('/').filter(Boolean);if(u.hostname!=='github.com'||parts.length!==2||parts[0].toLowerCase()!=='codeprojects000')return null;repo=parts[1].toLowerCase();}catch{return null;}const recorded=project.previewVideo;if(recorded?.version===1&&/^assets\/live-previews\/auto-[a-f\d]+-[a-f\d]{16}\.mp4$/.test(recorded.src||''))return recorded.src;return clips[repo]?'assets/live-previews/'+clips[repo]+'.mp4':null;}
  window.portalLivePreviews={source,pictures:project=>{const images=project.gallery?.length?project.gallery:[{image:project.image,caption:project.title}],video=source(project),en=document.documentElement.lang==='en';return video?[...images,{video,caption:en?'App in action':'Aplikacja w ruchu'}]:images;}};
  addEventListener('portalready',({detail:{data}})=>{
  const en=document.documentElement.lang==='en',items=[],reduced=matchMedia('(prefers-reduced-motion: reduce)');

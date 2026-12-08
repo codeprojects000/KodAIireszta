@@ -10,7 +10,7 @@
  async function start(){let project;const seed=get('project-page-data');
   if(seed){try{project=JSON.parse(seed.textContent);}catch{}}
   if(!project){const id=new URLSearchParams(location.search).get('id');if(!valid(id)){unavailable();return;}let data=window.PORTAL_CONTENT;try{const response=await fetch(new URL('content.json',document.baseURI));if(response.ok)data=await response.json();}catch{}project=(en?data?.en?.projects:data?.projects)?.find(p=>p.id===id);}
-  if(!project||!valid(project.id)){unavailable();return;}
+  if(!project||project.portalHidden===true||!valid(project.id)){unavailable();return;}
   document.title=project.title+' — Kod, AI i reszta';get('project-name').textContent=project.title;get('project-category').textContent=project.category||'';get('project-description').textContent=project.description||'';get('project-details').textContent=project.details||project.description||'';
   const appearance=window.PortalProjectIdentity?.get(project)||{style:'workshop',accent:'#39decf'};main.dataset.projectStyle=appearance.style;main.style.setProperty('--project-accent',appearance.accent);
   const launch=web(project.url);get('project-launch').hidden=!launch;if(launch)get('project-launch').href=launch;

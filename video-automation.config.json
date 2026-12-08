@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "maxProjectsPerRun": 2,
+  "timeoutMs": 12000,
+  "retryHours": 24,
+  "maxBytes": 3000000
+}
