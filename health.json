@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T18:44:07.586Z",
+  "checkedAt": "2026-12-08T18:47:08.869Z",
   "links": [
     {
       "url": "https://codeprojects000.github.io/angielski/",
@@ -65,68 +65,68 @@
     {
       "url": "https://www.youtube.com/watch?v=_bPFykfP2OU",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=4vsq5sc6vIc",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=Aw0Y_ClSRsg",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=b7xlaSZ8F4Y",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=FUAmWtsmXJ8",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=jUZHKZ9R0ko",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=LzdfsWps6Bw",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=NJQFsLPTyLI",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=P1q-vIFQEOI",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=tkLSmNXAuQM",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/watch?v=Y_R-0Sqd5U4",
       "status": "reachable",
-      "httpStatus": 200,
-      "frameBlocked": true
+      "httpStatus": 204,
+      "frameBlocked": false
     }
   ],
   "images": [
