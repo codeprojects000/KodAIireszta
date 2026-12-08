@@ -7,7 +7,9 @@
   'angielski':'english',
   'gra_skoczek':'jumper',
   'kalorie':'calories',
-  'pip-angielski':'pip'
+  'pip-angielski':'pip',
+  'claudeos':'desktop',
+  'systemos_web':'horizon'
  };
  function source(project){let repo;try{const u=new URL(project.repositoryUrl),parts=u.pathname.replace(/\/$/,'').split('/').filter(Boolean);if(u.hostname!=='github.com'||parts.length!==2||parts[0].toLowerCase()!=='codeprojects000')return null;repo=parts[1].toLowerCase();}catch{return null;}return clips[repo]?'assets/live-previews/'+clips[repo]+'.mp4':null;}
  window.portalLivePreviews={source,pictures:project=>{const images=project.gallery?.length?project.gallery:[{image:project.image,caption:project.title}],video=source(project),en=document.documentElement.lang==='en';return video?[...images,{video,caption:en?'App in action':'Aplikacja w ruchu'}]:images;}};
