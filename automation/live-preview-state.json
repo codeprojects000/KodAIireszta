@@ -12,6 +12,18 @@
       "capturedAt": "2026-12-08T23:13:34.544Z",
       "deployedSha": "",
       "previousSrc": null
+    },
+    "angielski": {
+      "fingerprint": "3846d59319396396",
+      "capturedAt": "2026-12-08T23:17:44.445Z",
+      "deployedSha": "",
+      "previousSrc": null
+    },
+    "gra_skoczek": {
+      "fingerprint": "bb64d386ac416e7f",
+      "capturedAt": "2026-12-08T23:17:44.445Z",
+      "deployedSha": "",
+      "previousSrc": null
     }
   }
 }

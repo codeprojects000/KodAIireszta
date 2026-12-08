@@ -179,7 +179,12 @@
           ]
         }
       },
-      "portalHidden": false
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-616e6769656c736b69-1bf7f9a451106f6a.mp4",
+        "recordedAt": "2026-12-08T23:17:44.445Z"
+      }
     },
     {
       "id": "skoczek",
@@ -237,7 +242,12 @@
           ]
         }
       },
-      "portalHidden": false
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-6772615f736b6f637a656b-27ac6c05c13497cc.mp4",
+        "recordedAt": "2026-12-08T23:17:44.445Z"
+      }
     },
     {
       "id": "krok-kcal",
@@ -850,7 +860,12 @@
         "linkLabel": "Open Mój angielski",
         "githubUpdatedAt": "2026-11-16T15:44:39Z",
         "githubDefaultBranch": "main",
-        "portalHidden": false
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-616e6769656c736b69-1bf7f9a451106f6a.mp4",
+          "recordedAt": "2026-12-08T23:17:44.445Z"
+        }
       },
       {
         "id": "skoczek",
@@ -877,7 +892,12 @@
         "linkLabel": "Open Skoczek",
         "githubUpdatedAt": "2026-11-16T15:10:08Z",
         "githubDefaultBranch": "main",
-        "portalHidden": false
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-6772615f736b6f637a656b-27ac6c05c13497cc.mp4",
+          "recordedAt": "2026-12-08T23:17:44.445Z"
+        }
       },
       {
         "id": "krok-kcal",
