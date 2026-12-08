@@ -33,6 +33,7 @@
     if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
   }));
   function showProject(project) {
+    if(window.portalNav&&!window.portalNav.applying){window.portalNav.openProject(project);return;}
     if(window.mobilePortal){window.mobilePortal.openDetail(project);return;}
     get('detail-category').textContent = project.category;
     get('detail-title').textContent = project.title;
@@ -52,6 +53,7 @@
     get('gallery-prev').disabled = pictures.length < 2; get('gallery-next').disabled = pictures.length < 2;
     get('gallery-dots').replaceChildren();
     pictures.forEach((item, index) => { const dot = el('button', '', 'gallery-dot'); dot.type = 'button'; dot.setAttribute('aria-label', words.screen + ' ' + (index+1) + ': ' + item.caption); dot.setAttribute('aria-pressed', String(index===galleryIndex)); dot.onclick = () => { galleryIndex = index; paintGallery(); }; get('gallery-dots').append(dot); });
+    dispatchEvent(new Event('portal-gallery-change'));
   }
   function moveGallery(step) {
     if (!galleryProject) return;
@@ -59,6 +61,7 @@
     galleryIndex = (galleryIndex + step + size) % size; paintGallery();
   }
   function showGallery(project, source) {
+    if(window.portalNav&&!window.portalNav.applying){window.portalNav.openGallery(project);return;}
     galleryProject = project; galleryIndex = 0;
     gallery.style.setProperty('--project-accent', project.accent);
     get('gallery-title').textContent = project.title;
@@ -175,7 +178,7 @@
   }
   document.querySelectorAll('.language-switch a').forEach(anchor => anchor.addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || anchor.hasAttribute('aria-current')) return;
-    const next = new URL(anchor.href, location.href);
+    const next = new URL(anchor.href, location.href); if(window.portalNav)next.hash=location.hash;
     if (next.origin !== location.origin) return;
     const header = document.querySelector('header');
     const inset = (header ? header.getBoundingClientRect().height : 80) + 16;
@@ -210,7 +213,7 @@
       document.querySelectorAll('.card, .post-card, .about-section').forEach(node => { node.classList.add('reveal'); reveal.observe(node); });
     }
   }
-  dispatchEvent(new CustomEvent('portalready',{detail:{data,openProject:showProject,openGallery:showGallery}}));
+  dispatchEvent(new CustomEvent('portalready',{detail:{data,openProject:showProject,openGallery:showGallery,getGallery:()=>({projectId:galleryProject?.id,index:galleryIndex}),setGalleryIndex:index=>{const size=(galleryProject?.gallery||[galleryProject?.image]).length;galleryIndex=Math.max(0,Math.min(size-1,Number(index)||0));paintGallery();}}}));
 })();
 (function () {
   const progress = document.querySelector('.reading-progress'); if (!progress) return;

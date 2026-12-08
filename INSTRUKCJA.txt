@@ -1,0 +1,32 @@
+AKTUALIZACJA: LINKI, PODGLĄDY, UDOSTĘPNIANIE I KONTROLA AUTOMATU
+
+Paczka jest dodatkiem do działającej wersji z Kontaktem, prywatnością i Shortsami. Nie zastępuje treści ani obrazków projektów. Porównano app.js, mobile.js, layout-polish.js i build-site.cjs z publicznym repozytorium — odpowiadały naszym plikom przed zmianą.
+
+CO DOSTAJESZ
+1. Link do konkretnego projektu: np. https://www.kodaiireszta.pl/#projekt=finanse. Otwiera opis. Galeria i ekran też mają własny adres. Stare linki #project-... i #video-... działają.
+2. Wypróbuj: otwiera okno z przyciskiem „Uruchom podgląd”. Dopiero ten przycisk ładuje aplikację. Zawsze dostępne otwarcie w nowej karcie. Podglądy ograniczone do własnych publicznych aplikacji codeprojects000.github.io na osobnym pochodzeniu. Nie obchodzimy blokady osadzania ustawionej przez aplikację ani nie obiecujemy, że wszystkie funkcje aplikacji zadziałają w iframe.
+3. Automat sprawdza adresy i lokalne obrazki. Przy 404/410 raportuje niedostępność, a 403, timeouty i problemy sieciowe oznacza jako niepewne. Niedostępny obrazek zastępuje ostatnim istniejącym poprawnym podglądem lub neutralnym obrazkiem. Nie kasuje projektu za jeden błąd sieci. Błędne dane zatrzymują publikację, więc GitHub nadal serwuje ostatnią pomyślną wersję.
+4. Wstecz/Dalej odtwarza opis, galerię i jej ekran, zakładkę mobilną oraz przewinięcie. Zamknięcie galerii wraca do widoku, z którego ją otwarto.
+5. Podgląd linku pokazuje tytuł, opis, obrazek i domenę bez automatycznego łączenia z zewnętrzną aplikacją. Na telefonie działa również przytrzymanie odnośnika; przycisk jest dostępny niezależnie od gestu.
+6. Udostępnianie strony, projektu, filmu i Shortsa: menu systemowe, kopiowanie, e-mail i QR. Przy filmie wybór YouTube lub materiał na stronie. Messenger/WhatsApp pojawiają się w menu systemowym, jeśli urządzenie i przeglądarka je udostępniają; nie ma fałszywych osobnych przycisków tych aplikacji. QR powstaje lokalnie bez zewnętrznego generatora.
+
+WGRANIE — NIE KASUJ CAŁEGO REPOZYTORIUM
+1. Rozpakuj ZIP.
+2. Pliki z głównego katalogu (HTML/JS/CSS i health.json) wgraj do głównego katalogu KodAIireszta, zastępując odpowiedniki. Instrukcji i plików TXT nie trzeba publikować.
+3. Do istniejącego scripts wgraj build-site.cjs i check-portal-health.cjs.
+4. Do assets/branding wgraj preview-unavailable.svg.
+5. Otwórz na GitHubie .github/workflows/sync-youtube.yml → ołówek Edit. Zastąp całą zawartość kodem z AUTOMAT-wklej-do-sync-youtube.txt i zatwierdź. To wygodniejsza alternatywa dla wgrywania ukrytego katalogu .github.
+6. Actions → Sync portal content → Run workflow → Run workflow. Nie trzeba zaznaczać odświeżania screenów, chyba że też chcesz nowe zdjęcia.
+7. Po zielonym przebiegu otwórz stronę i Ctrl+F5. Przy włączonym offline użyj „Nowa wersja — odśwież” lub zamknij wszystkie karty/aplikację i otwórz ponownie.
+
+GDZIE JEST RAPORT
+Actions → Sync portal content → najnowszy przebieg → Summary: sekcja „Kontrola linków i obrazków”. health.json zawiera ostatni wynik. automation/health-last-good.json zapisuje poprzednie dobre podglądy i jest tworzony automatycznie. Kontrola działa przy publikowaniu i dotychczasowym harmonogramie workflow. Samo odświeżenie przeglądarki nie uruchamia serwera testującego linki.
+
+OGRANICZENIA KONTROLI
+Kod HTTP 200 oznacza odpowiedź adresu, nie pełne sprawdzenie gry/aplikacji. Dotyczy to szczególnie YouTube: ogólna odpowiedź witryny nie dowodzi dostępności konkretnego filmu. Stan aplikacji, prywatne logowanie, mikrofon, kamera, schowek, wyskakujące okna i pobieranie plików mogą być ograniczone w podglądzie. Nie obniżamy izolacji, aby obchodzić te ograniczenia. Do pełnej pracy służy nowa karta.
+
+WERYFIKACJA
+Przeszły testy adresów i zgodności starych linków, niezależne dekodowanie kodów QR, izolacja iframe, blokowanie niebezpiecznych celów i przekierowań automatu, odtwarzanie starych obrazków i zachowanie angielskich podpisów. Przeszły też testy Kontaktu, prywatności, PWA, Shortsów i budowanie.
+W przeglądarce sprawdzono: bezpośredni projekt, galerię i Wstecz/Dalej, zamykanie galerii, podgląd Smart Finance z działającą zawartością, podgląd odnośnika, wybór YouTube/strona i QR oraz wersję EN. Użyto szerokości telefonu i komputera. Systemowego wysłania do Messengera/e-maila nie wykonywano. Wszystkie osiem aktualnych adresów aplikacji odpowiedziało HTTP 200 podczas kontroli.
+
+Zmiany nie zostały opublikowane na Twoim GitHubie. Paczka nie zawiera content.json, content.js ani prywatnych danych.
