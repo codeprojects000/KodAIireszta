@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "repos": {
+    "finanse-": {
+      "fingerprint": "329d0eebf409182e",
+      "capturedAt": "2026-12-08T23:13:34.544Z",
+      "deployedSha": "",
+      "previousSrc": null
+    },
+    "muzyczne-klocki": {
+      "fingerprint": "173906024daaaa06",
+      "capturedAt": "2026-12-08T23:13:34.544Z",
+      "deployedSha": "",
+      "previousSrc": null
+    }
+  }
+}

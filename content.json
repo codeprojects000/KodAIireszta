@@ -56,6 +56,12 @@
             "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-thumb.jpg"
           ]
         }
+      },
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-66696e616e73652d-a6ea2d62cd6a3a88.mp4",
+        "recordedAt": "2026-12-08T23:13:34.544Z"
       }
     },
     {
@@ -111,6 +117,12 @@
             "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-thumb.jpg"
           ]
         }
+      },
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-6d757a79637a6e652d6b6c6f636b69-883a9b00f1199e5c.mp4",
+        "recordedAt": "2026-12-08T23:13:34.544Z"
       }
     },
     {
@@ -166,7 +178,8 @@
             "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-thumb.jpg"
           ]
         }
-      }
+      },
+      "portalHidden": false
     },
     {
       "id": "skoczek",
@@ -223,7 +236,8 @@
             "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-thumb.jpg"
           ]
         }
-      }
+      },
+      "portalHidden": false
     },
     {
       "id": "krok-kcal",
@@ -257,7 +271,8 @@
           "description": "prosta apka kroki i kalorie",
           "details": "prosta apka kroki i kalorie"
         }
-      }
+      },
+      "portalHidden": false
     },
     {
       "id": "github-73797374656d6f735f776562",
@@ -313,7 +328,8 @@
             "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-thumb.jpg"
           ]
         }
-      }
+      },
+      "portalHidden": false
     },
     {
       "id": "github-636c617564656f73",
@@ -374,7 +390,8 @@
             "assets/github-projects/auto-636c617564656f73-11d136af083421c1-thumb.jpg"
           ]
         }
-      }
+      },
+      "portalHidden": false
     },
     {
       "id": "github-7069702d616e6769656c736b69",
@@ -438,7 +455,8 @@
       "url": "https://codeprojects000.github.io/pip-angielski/",
       "linkLabel": "Uruchom Pip uczy angielskiego 🐥",
       "githubUpdatedAt": "2026-11-27T16:03:06Z",
-      "githubDefaultBranch": "main"
+      "githubDefaultBranch": "main",
+      "portalHidden": false
     },
     {
       "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
@@ -503,7 +521,8 @@
       "url": "https://codeprojects000.github.io/kod-ai-i-reszta-studio/",
       "linkLabel": "Uruchom Kod, AI i reszta — STUDIO",
       "githubUpdatedAt": "2026-12-08T19:56:00Z",
-      "githubDefaultBranch": "main"
+      "githubDefaultBranch": "main",
+      "portalHidden": false
     }
   ],
   "posts": [
@@ -766,7 +785,13 @@
         "repositoryUrl": "https://github.com/codeprojects000/finanse-",
         "linkLabel": "Open Smart Finance",
         "githubUpdatedAt": "2026-11-16T15:51:24Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-66696e616e73652d-a6ea2d62cd6a3a88.mp4",
+          "recordedAt": "2026-12-08T23:13:34.544Z"
+        }
       },
       {
         "id": "muzyczne-klocki",
@@ -792,7 +817,13 @@
         "repositoryUrl": "https://github.com/codeprojects000/muzyczne-klocki",
         "linkLabel": "Open Muzyczne Klocki",
         "githubUpdatedAt": "2026-11-16T15:47:35Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-6d757a79637a6e652d6b6c6f636b69-883a9b00f1199e5c.mp4",
+          "recordedAt": "2026-12-08T23:13:34.544Z"
+        }
       },
       {
         "id": "angielski",
@@ -818,7 +849,8 @@
         "repositoryUrl": "https://github.com/codeprojects000/angielski",
         "linkLabel": "Open Mój angielski",
         "githubUpdatedAt": "2026-11-16T15:44:39Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       },
       {
         "id": "skoczek",
@@ -844,7 +876,8 @@
         "repositoryUrl": "https://github.com/codeprojects000/gra_skoczek",
         "linkLabel": "Open Skoczek",
         "githubUpdatedAt": "2026-11-16T15:10:08Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       },
       {
         "id": "krok-kcal",
@@ -865,7 +898,8 @@
         "repositoryUrl": "https://github.com/codeprojects000/kalorie",
         "linkLabel": "Open Krok & Kcal",
         "githubUpdatedAt": "2026-11-16T15:46:22Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       },
       {
         "id": "github-73797374656d6f735f776562",
@@ -892,7 +926,8 @@
         "url": "https://codeprojects000.github.io/systemOS_web/",
         "linkLabel": "Open Horizon",
         "githubUpdatedAt": "2026-11-16T16:15:18Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       },
       {
         "id": "github-636c617564656f73",
@@ -919,7 +954,8 @@
         "url": "https://codeprojects000.github.io/ClaudeOS/",
         "linkLabel": "Open Mój System",
         "githubUpdatedAt": "2026-11-16T18:01:18Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       },
       {
         "id": "github-7069702d616e6769656c736b69",
@@ -964,7 +1000,8 @@
         "url": "https://codeprojects000.github.io/pip-angielski/",
         "linkLabel": "Open Pip uczy angielskiego 🐥",
         "githubUpdatedAt": "2026-11-27T16:03:06Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       },
       {
         "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
@@ -1009,7 +1046,8 @@
         "url": "https://codeprojects000.github.io/kod-ai-i-reszta-studio/",
         "linkLabel": "Open Kod, AI i reszta — STUDIO",
         "githubUpdatedAt": "2026-12-08T19:56:00Z",
-        "githubDefaultBranch": "main"
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       }
     ],
     "posts": [
