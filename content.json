@@ -8,17 +8,17 @@
       "title": "Smart Finance",
       "category": "Opublikowane",
       "accent": "#39decf",
-      "image": "assets/public-projects/finanse-start.png",
+      "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/finanse-start.png",
-          "caption": "Przegląd budżetu",
-          "captionEn": "Budget overview"
+          "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/finanse-plan.png",
-          "caption": "Plan miesiąca",
-          "captionEn": "Monthly plan"
+          "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Domowy budżet w jednym miejscu: przychody, wydatki, plan miesiąca i majątek. Ekran startowy zbiera bilans, ostatnie transakcje oraz podsumowanie tego, na co przeznaczasz pieniądze.\n\nMożesz przechodzić między miesiącami, planować wpływy i rachunki, a także ukrywać kwoty na ekranie. Wszystko w przeglądarce.",
@@ -39,6 +39,22 @@
           "title": "Smart Finance",
           "description": "Prywatna aplikacja do budżetu domowego na telefon (PWA). Wersja 1.0.0. Dane zapisują się tylko w Twoim telefonie — nic nie trafia na serwer.",
           "details": "apka finansowa\n\nPrywatna aplikacja do budżetu domowego na telefon (PWA). Wersja 1.0.0. Dane zapisują się tylko w Twoim telefonie — nic nie trafia na serwer.\n\n• Start: bilans miesiąca, majątek netto, ile zostało do zapłaty, wydatki wg kategorii, ostatnie transakcje\n• Dodawanie przychodów, wydatków i transferów; szybki tekst („Paliwo 250 zł dzisiaj”); ostatnie operacje jednym dotknięciem\n• Zwroty, tagi, oznaczenie „cykliczna”, inne waluty (zapisywane osobno, bez przeliczania)\n• Kategorie i podkategorie (edycja, ukrywanie, słowa kluczowe)"
+        },
+        "page": {
+          "title": "Smart Finance",
+          "heading": "Start",
+          "description": "Prywatna aplikacja do budżetu domowego. Dane zostają w Twoim telefonie.",
+          "paragraphs": []
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "2933c7648b5d2220",
+          "capturedAt": "2026-12-08T18:53:02.096Z",
+          "files": [
+            "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
+            "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-mobile.jpg",
+            "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-thumb.jpg"
+          ]
         }
       }
     },
@@ -47,17 +63,17 @@
       "title": "Muzyczne Klocki",
       "category": "Opublikowane",
       "accent": "#c3a0f4",
-      "image": "assets/public-projects/muzyka-warsztat.png",
+      "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/muzyka-warsztat.png",
-          "caption": "Muzyczny warsztat",
-          "captionEn": "Music workshop"
+          "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/muzyka-pianino.png",
-          "caption": "Pianino i instrumenty",
-          "captionEn": "Piano and instruments"
+          "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Muzyczna zabawa dla dzieci, w której piosenkę układa się z dźwiękowych klocków. Łącz bębny, bas, melodie i odgłosy zwierząt, ustawiaj tempo i baw się z tańczącą postacią.\n\nDo odkrycia są pianino, mikser DJ-a oraz zabawy „Powtórz po mnie” i „Łap nutki”. Własne piosenki można zapisywać, a interfejs udostępnia pobieranie muzyki jako WAV.",
@@ -78,6 +94,22 @@
           "title": "Muzyczne Klocki",
           "description": "Aplikacja dla dzieci do tworzenia muzyki z kolorowych klocków, w stylu dawnego eJay. Działa w przeglądarce, można ją zainstalować na telefonie i używać bez internetu.",
           "details": "gra dla muzyczne klocki\n\nAplikacja dla dzieci do tworzenia muzyki z kolorowych klocków, w stylu dawnego eJay. Działa w przeglądarce, można ją zainstalować na telefonie i używać bez internetu.\n\n• Ekran powitalny: „Cześć, [imię]!”, tańcząca postać i awatar dziecka, losowy bit, losowa scena, przyśpiewka z imieniem i „Tworzymy razem, [imię]!”.\n• 164 klocki na 9 ścieżkach: Bębny, Bas, Akordy, Melodia, Instrumenty, Głosy, Zwierzaki, Efekty, Moje dźwięki. Każda ścieżka ma kategorie: spokojne, skoczne, śmieszne. Wszystko gra w\n• 8 tańczących postaci: robot, kot, dinozaur, jednorożec, kosmita, pingwin, panda, rakieta.\n• Wideo z piosenką: pionowe, poziome albo kwadratowe, 6 scen, tańcząca postać, klocki w rytm, konfetti na końcu."
+        },
+        "page": {
+          "title": "Muzyczne Klocki",
+          "heading": "Muzyczne Klocki",
+          "description": "Aplikacja dla dzieci do tworzenia muzyki z kolorowych klocków.",
+          "paragraphs": []
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "e26b5d89d098813a",
+          "capturedAt": "2026-12-08T18:53:02.096Z",
+          "files": [
+            "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
+            "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-mobile.jpg",
+            "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-thumb.jpg"
+          ]
         }
       }
     },
@@ -86,17 +118,17 @@
       "title": "Mój angielski",
       "category": "Opublikowane",
       "accent": "#93c8a6",
-      "image": "assets/public-projects/angielski-gramatyka.png",
+      "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/angielski-gramatyka.png",
-          "caption": "Gramatyka",
-          "captionEn": "Grammar"
+          "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/angielski-dodaj.png",
-          "caption": "Dodawanie słówek",
-          "captionEn": "Adding vocabulary"
+          "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Osobisty warsztat do nauki angielskiego: kolekcja słówek, wyszukiwanie, oznaczanie poznanych wyrazów i osobne zakładki nauki, gramatyki oraz testów.\n\nPrzy słowach można zapisać tłumaczenie, wymowę i przykładowe zdanie. Część ćwiczeń korzysta z AI i wymaga własnego klucza dostawcy w ustawieniach aplikacji.",
@@ -117,6 +149,22 @@
           "title": "Mój angielski",
           "description": "Aplikacja do nauki angielskiego: słówka i zdania z tłumaczeniem, wymową po polsku, fiszki z inteligentnym powtarzaniem, gramatyka, testy i pomoc AI.",
           "details": "apka do angielskiego\n\nAplikacja do nauki angielskiego: słówka i zdania z tłumaczeniem, wymową po polsku, fiszki z inteligentnym powtarzaniem, gramatyka, testy i pomoc AI.\n\n• index.html – cała aplikacja\n• manifest.webmanifest, sw.js, icon-.png, apple-touch-icon.png – instalacja na telefonie (ekran główny)"
+        },
+        "page": {
+          "title": "Mój angielski",
+          "heading": "Mój angielskisłówka z życia",
+          "description": "",
+          "paragraphs": []
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "9c7b6fafdcb2c438",
+          "capturedAt": "2026-12-08T18:53:02.096Z",
+          "files": [
+            "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
+            "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-mobile.jpg",
+            "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-thumb.jpg"
+          ]
         }
       }
     },
@@ -125,17 +173,17 @@
       "title": "Skoczek",
       "category": "Opublikowane",
       "accent": "#b5e36c",
-      "image": "assets/public-projects/skoczek-gra.png",
+      "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/skoczek-gra.png",
-          "caption": "Pierwsza kraina: Polana",
-          "captionEn": "First world: Meadow"
+          "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/skoczek-menu.png",
-          "caption": "Wybór krainy",
-          "captionEn": "World selection"
+          "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Kolorowa platformówka z żabką w roli głównej. Zbieraj monety, przeskakuj przeszkody i docieraj do flagi, zanim skończy się czas.\n\nDo przejścia jest dziesięć krain — od polany i lasu po wulkan oraz podniebne wyspy. Każda dokłada własne przeszkody i przeciwników.",
@@ -156,6 +204,24 @@
           "title": "Skoczek",
           "description": "Gra platformowa w przeglądarce. Żabka przechodzi 10 krain: Polana, Gęsty las, Słoneczna plaża, Wzgórza o zmierzchu, Mgliste bagno, Zimowa kraina, Kryształowa jaskinia, Nocna twierdza, Wulkan i Podniebne wyspy. Każda kraina ma własną muzykę.",
           "details": "prosta gra skoczek\n\nGra platformowa w przeglądarce. Żabka przechodzi 10 krain: Polana, Gęsty las, Słoneczna plaża, Wzgórza o zmierzchu, Mgliste bagno, Zimowa kraina, Kryształowa jaskinia, Nocna twierdza, Wulkan i Podniebne wyspy. Każda kraina ma własną muzykę.\n\n• Utwórz nowe repozytorium, np. skoczek (publiczne).\n• Add file → Upload files i przeciągnij całą zawartość tego folderu (razem z folderem icons).\n• Settings → Pages → Branch: main, folder: / (root) → Save.\n• Po minucie gra działa pod adresem https://TWOJA-NAZWA.github.io/skoczek/."
+        },
+        "page": {
+          "title": "Skoczek",
+          "heading": "Skoczek",
+          "description": "Skoczek – gra platformowa: żabka przechodzi 10 krain pełnych wrogów.",
+          "paragraphs": [
+            "Żabka wyrusza przez dziesięć krain. Zbieraj monety, skacz wrogom na głowy, uważaj na lód, lawę i przepaście, i dotrzyj do flagi, zanim skończy się czas."
+          ]
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "8b0e1b9c2e85bd81",
+          "capturedAt": "2026-12-08T18:53:02.096Z",
+          "files": [
+            "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+            "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
+            "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-thumb.jpg"
+          ]
         }
       }
     },
@@ -198,17 +264,17 @@
       "title": "Horizon Web OS",
       "category": "Opublikowane",
       "accent": "#a6a1ff",
-      "image": "assets/public-projects/horizon-desktop.png",
+      "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/horizon-desktop.png",
-          "caption": "Pulpit Horizon",
-          "captionEn": "Horizon desktop"
+          "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/horizon-login.png",
-          "caption": "Ekran logowania",
-          "captionEn": "Login screen"
+          "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Własny cyfrowy świat otwierany w karcie przeglądarki. Horizon łączy pulpit, okna, pasek zadań i widżety z futurystyczną oprawą oraz możliwością personalizacji.\n\nTo eksperyment z budowaniem interfejsu przypominającego system operacyjny. Zajrzyj na pulpit, odkryj dostępne moduły i sprawdź, ile można zmieścić w jednej webowej przestrzeni.",
@@ -230,6 +296,22 @@
           "title": "Horizon Custom Edition",
           "description": "Kod, AI i inne OS 8.2 • Personalization Pro",
           "details": "prosty system oparty na web\n\nKod, AI i inne OS 8.2 • Personalization Pro\n\n• 8 palet kolorów; oddzielny akcent, szkło, tekst i pasek zadań; do 20 własnych palet.\n• Okna: krycie 45–100%, rozmycie 0–40 px, narożniki 0–32 px i tekst 12–20 px.\n• 8 gradientów offline, 6 fotografii online, import do 12 zdjęć JPEG/PNG/WebP i pokaz slajdów.\n• Kadrowanie fotografii, wypełnienie / całe zdjęcie / kafelki, nasycenie, jasność, rozmycie i ruch tła."
+        },
+        "page": {
+          "title": "Kod, AI i inne OS 8.2 — Horizon Custom Edition",
+          "heading": "Kod, AI i inne OS 8.2",
+          "description": "",
+          "paragraphs": []
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "ce768d2f30df1e38",
+          "capturedAt": "2026-12-08T18:53:02.096Z",
+          "files": [
+            "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
+            "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-mobile.jpg",
+            "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-thumb.jpg"
+          ]
         }
       }
     },
@@ -600,17 +682,17 @@
         "title": "Smart Finance",
         "category": "Published",
         "accent": "#39decf",
-        "image": "assets/public-projects/finanse-start.png",
+        "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/public-projects/finanse-start.png",
-            "caption": "Budget overview",
-            "captionEn": "Budget overview"
+            "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
           },
           {
-            "image": "assets/public-projects/finanse-plan.png",
-            "caption": "Monthly plan",
-            "captionEn": "Monthly plan"
+            "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "Your household budget in one place: income, spending, monthly plans and assets. The dashboard brings together your balance, recent transactions and a spending overview.\n\nMove between months, plan income and bills, and hide amounts on screen. The app runs in your browser.",
@@ -626,17 +708,17 @@
         "title": "Muzyczne Klocki",
         "category": "Published",
         "accent": "#c3a0f4",
-        "image": "assets/public-projects/muzyka-warsztat.png",
+        "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/public-projects/muzyka-warsztat.png",
-            "caption": "Music workshop",
-            "captionEn": "Music workshop"
+            "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
           },
           {
-            "image": "assets/public-projects/muzyka-pianino.png",
-            "caption": "Piano and instruments",
-            "captionEn": "Piano and instruments"
+            "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "A musical playground for children where songs are built from sound blocks. Combine drums, bass, melodies and animal sounds, adjust the tempo and play with a dancing character.\n\nExplore the piano, DJ mixer, repeat-after-me and note-catching games. Songs can be saved, and the interface offers WAV downloads.",
@@ -652,17 +734,17 @@
         "title": "Mój angielski",
         "category": "Published",
         "accent": "#93c8a6",
-        "image": "assets/public-projects/angielski-gramatyka.png",
+        "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/public-projects/angielski-gramatyka.png",
-            "caption": "Grammar",
-            "captionEn": "Grammar"
+            "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
           },
           {
-            "image": "assets/public-projects/angielski-dodaj.png",
-            "caption": "Adding vocabulary",
-            "captionEn": "Adding vocabulary"
+            "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "A personal workspace for learning English: collect vocabulary, search entries, mark words you know and switch between study, grammar and test sections.\n\nAdd translations, pronunciation and example sentences to your words. Some exercises use AI and require your own provider API key in the app settings.",
@@ -678,17 +760,17 @@
         "title": "Skoczek",
         "category": "Published",
         "accent": "#b5e36c",
-        "image": "assets/public-projects/skoczek-gra.png",
+        "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/public-projects/skoczek-gra.png",
-            "caption": "First world: Meadow",
-            "captionEn": "First world: Meadow"
+            "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
           },
           {
-            "image": "assets/public-projects/skoczek-menu.png",
-            "caption": "World selection",
-            "captionEn": "World selection"
+            "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "A colourful platform game starring a little frog. Collect coins, jump over obstacles and reach the flag before the timer runs out.\n\nExplore ten worlds, from a meadow and forest to a volcano and floating islands, each bringing different hazards and enemies.",
@@ -725,17 +807,17 @@
         "title": "Horizon Web OS",
         "category": "Published",
         "accent": "#a6a1ff",
-        "image": "assets/public-projects/horizon-desktop.png",
+        "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/public-projects/horizon-desktop.png",
-            "caption": "Horizon desktop",
-            "captionEn": "Horizon desktop"
+            "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
           },
           {
-            "image": "assets/public-projects/horizon-login.png",
-            "caption": "Login screen",
-            "captionEn": "Login screen"
+            "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "A digital workspace that opens in a browser tab. Horizon brings together a desktop, windows, a taskbar and widgets, with a futuristic look and customisation options.\n\nIt is an experiment in building an operating-system-inspired interface. Explore the desktop, discover its modules and see what can fit into one web-based workspace.",
@@ -1263,6 +1345,56 @@
       },
       {
         "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
         "width": 1440
       }
     ]

@@ -1,62 +1,62 @@
 {
   "projects": {
     "finanse": {
-      "image": "assets/public-projects/finanse-start.png",
+      "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/finanse-start.png",
-          "caption": "Przegląd budżetu",
-          "captionEn": "Budget overview"
+          "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/finanse-plan.png",
-          "caption": "Plan miesiąca",
-          "captionEn": "Monthly plan"
+          "image": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ]
     },
     "muzyczne-klocki": {
-      "image": "assets/public-projects/muzyka-warsztat.png",
+      "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/muzyka-warsztat.png",
-          "caption": "Muzyczny warsztat",
-          "captionEn": "Music workshop"
+          "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/muzyka-pianino.png",
-          "caption": "Pianino i instrumenty",
-          "captionEn": "Piano and instruments"
+          "image": "assets/github-projects/auto-6d757a79637a6e652d6b6c6f636b69-c3e6d6ca4423b2d3-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ]
     },
     "angielski": {
-      "image": "assets/public-projects/angielski-gramatyka.png",
+      "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/angielski-gramatyka.png",
-          "caption": "Gramatyka",
-          "captionEn": "Grammar"
+          "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/angielski-dodaj.png",
-          "caption": "Dodawanie słówek",
-          "captionEn": "Adding vocabulary"
+          "image": "assets/github-projects/auto-616e6769656c736b69-57a42192444558dc-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ]
     },
     "skoczek": {
-      "image": "assets/public-projects/skoczek-gra.png",
+      "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/skoczek-gra.png",
-          "caption": "Pierwsza kraina: Polana",
-          "captionEn": "First world: Meadow"
+          "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/skoczek-menu.png",
-          "caption": "Wybór krainy",
-          "captionEn": "World selection"
+          "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ]
     },
@@ -71,17 +71,17 @@
       ]
     },
     "github-73797374656d6f735f776562": {
-      "image": "assets/public-projects/horizon-desktop.png",
+      "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/public-projects/horizon-desktop.png",
-          "caption": "Pulpit Horizon",
-          "captionEn": "Horizon desktop"
+          "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
         },
         {
-          "image": "assets/public-projects/horizon-login.png",
-          "caption": "Ekran logowania",
-          "captionEn": "Login screen"
+          "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ]
     },

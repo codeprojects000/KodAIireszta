@@ -1,1 +1,10 @@
-{"version":1,"failures":{}}
+{
+  "version": 1,
+  "failures": {
+    "kalorie": {
+      "fingerprint": "4140d1e5e9fd33f6",
+      "retryAfter": "2026-12-09T18:53:02.096Z",
+      "error": "App needs a public demo screen; login was not attempted"
+    }
+  }
+}
