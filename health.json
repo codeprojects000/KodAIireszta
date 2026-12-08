@@ -1,7 +1,168 @@
 {
   "version": 1,
-  "checkedAt": null,
-  "links": [],
-  "images": [],
-  "note": "No checks have run yet."
+  "checkedAt": "2026-12-08T13:14:35.284Z",
+  "links": [
+    {
+      "url": "https://codeprojects000.github.io/angielski/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/ClaudeOS/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/finanse-/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/gra_skoczek/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/kalorie/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/muzyczne-klocki/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/pip-angielski/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/systemOS_web/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://www.youtube.com/shorts/cSb9q4WLYhc",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/n_Wu4D5pG_M",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=_bPFykfP2OU",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4vsq5sc6vIc",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Aw0Y_ClSRsg",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=b7xlaSZ8F4Y",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FUAmWtsmXJ8",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jUZHKZ9R0ko",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LzdfsWps6Bw",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NJQFsLPTyLI",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=P1q-vIFQEOI",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tkLSmNXAuQM",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Y_R-0Sqd5U4",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": true
+    }
+  ],
+  "images": [
+    {
+      "id": "finanse",
+      "status": "available"
+    },
+    {
+      "id": "muzyczne-klocki",
+      "status": "available"
+    },
+    {
+      "id": "angielski",
+      "status": "available"
+    },
+    {
+      "id": "skoczek",
+      "status": "available"
+    },
+    {
+      "id": "krok-kcal",
+      "status": "available"
+    },
+    {
+      "id": "github-73797374656d6f735f776562",
+      "status": "available"
+    },
+    {
+      "id": "github-636c617564656f73",
+      "status": "available"
+    },
+    {
+      "id": "github-7069702d616e6769656c736b69",
+      "status": "available"
+    }
+  ],
+  "repairs": [],
+  "limitations": "HTTP availability only; reachable does not prove app functionality or YouTube video availability."
 }

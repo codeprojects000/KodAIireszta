@@ -1,0 +1,134 @@
+{
+  "projects": {
+    "finanse": {
+      "image": "assets/public-projects/finanse-start.png",
+      "gallery": [
+        {
+          "image": "assets/public-projects/finanse-start.png",
+          "caption": "Przegląd budżetu",
+          "captionEn": "Budget overview"
+        },
+        {
+          "image": "assets/public-projects/finanse-plan.png",
+          "caption": "Plan miesiąca",
+          "captionEn": "Monthly plan"
+        }
+      ]
+    },
+    "muzyczne-klocki": {
+      "image": "assets/public-projects/muzyka-warsztat.png",
+      "gallery": [
+        {
+          "image": "assets/public-projects/muzyka-warsztat.png",
+          "caption": "Muzyczny warsztat",
+          "captionEn": "Music workshop"
+        },
+        {
+          "image": "assets/public-projects/muzyka-pianino.png",
+          "caption": "Pianino i instrumenty",
+          "captionEn": "Piano and instruments"
+        }
+      ]
+    },
+    "angielski": {
+      "image": "assets/public-projects/angielski-gramatyka.png",
+      "gallery": [
+        {
+          "image": "assets/public-projects/angielski-gramatyka.png",
+          "caption": "Gramatyka",
+          "captionEn": "Grammar"
+        },
+        {
+          "image": "assets/public-projects/angielski-dodaj.png",
+          "caption": "Dodawanie słówek",
+          "captionEn": "Adding vocabulary"
+        }
+      ]
+    },
+    "skoczek": {
+      "image": "assets/public-projects/skoczek-gra.png",
+      "gallery": [
+        {
+          "image": "assets/public-projects/skoczek-gra.png",
+          "caption": "Pierwsza kraina: Polana",
+          "captionEn": "First world: Meadow"
+        },
+        {
+          "image": "assets/public-projects/skoczek-menu.png",
+          "caption": "Wybór krainy",
+          "captionEn": "World selection"
+        }
+      ]
+    },
+    "krok-kcal": {
+      "image": "assets/public-projects/kalorie-start.png",
+      "gallery": [
+        {
+          "image": "assets/public-projects/kalorie-start.png",
+          "caption": "Ekran startowy i profil lokalny",
+          "captionEn": "Welcome screen and local profile"
+        }
+      ]
+    },
+    "github-73797374656d6f735f776562": {
+      "image": "assets/public-projects/horizon-desktop.png",
+      "gallery": [
+        {
+          "image": "assets/public-projects/horizon-desktop.png",
+          "caption": "Pulpit Horizon",
+          "captionEn": "Horizon desktop"
+        },
+        {
+          "image": "assets/public-projects/horizon-login.png",
+          "caption": "Ekran logowania",
+          "captionEn": "Login screen"
+        }
+      ]
+    },
+    "github-636c617564656f73": {
+      "image": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
+        }
+      ]
+    },
+    "github-7069702d616e6769656c736b69": {
+      "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
+        }
+      ]
+    }
+  },
+  "videos": {
+    "jUZHKZ9R0ko": "assets/thumbnails/jUZHKZ9R0ko.jpg",
+    "cSb9q4WLYhc": "assets/thumbnails/cSb9q4WLYhc.jpg",
+    "_bPFykfP2OU": "assets/thumbnails/_bPFykfP2OU.jpg",
+    "P1q-vIFQEOI": "assets/thumbnails/P1q-vIFQEOI.jpg",
+    "4vsq5sc6vIc": "assets/thumbnails/4vsq5sc6vIc.jpg",
+    "n_Wu4D5pG_M": "assets/thumbnails/n_Wu4D5pG_M.jpg",
+    "b7xlaSZ8F4Y": "assets/thumbnails/b7xlaSZ8F4Y.jpg",
+    "NJQFsLPTyLI": "assets/thumbnails/NJQFsLPTyLI.jpg",
+    "LzdfsWps6Bw": "assets/thumbnails/LzdfsWps6Bw.jpg",
+    "Y_R-0Sqd5U4": "assets/thumbnails/Y_R-0Sqd5U4.jpg",
+    "FUAmWtsmXJ8": "assets/thumbnails/FUAmWtsmXJ8.jpg",
+    "Aw0Y_ClSRsg": "assets/thumbnails/Aw0Y_ClSRsg.jpg",
+    "tkLSmNXAuQM": "assets/thumbnails/tkLSmNXAuQM.jpg"
+  }
+}
