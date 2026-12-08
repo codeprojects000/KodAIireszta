@@ -153,9 +153,9 @@
   const transitionKey = 'portal-language-position';
   let savedPosition = null;
   try {
-    const value = sessionStorage.getItem(transitionKey);
+    const value = window.portalPrivacy.session.getItem(transitionKey);
     if (value) {
-      sessionStorage.removeItem(transitionKey);
+      window.portalPrivacy.session.removeItem(transitionKey);
       const candidate = JSON.parse(value);
       if (candidate.target === location.pathname && Date.now() - candidate.savedAt < 30000) savedPosition = candidate;
     }
@@ -182,7 +182,7 @@
     const items = Array.from(document.querySelectorAll('.post-card, .card, .about-section'));
     const visible = items.map(item => ({item,bounds:item.getBoundingClientRect()})).filter(({bounds}) => bounds.height > 0 && bounds.top <= inset && bounds.bottom > inset).sort((a,b) => b.bounds.top - a.bounds.top)[0];
     const position = {target:next.pathname,savedAt:Date.now(),y:scrollY,anchor:visible ? visible.item.id : null,ratio:visible ? Math.min(1,Math.max(0,(inset-visible.bounds.top)/visible.bounds.height)) : 0};
-    try { sessionStorage.setItem(transitionKey, JSON.stringify(position)); } catch { return; }
+    try { window.portalPrivacy.session.setItem(transitionKey, JSON.stringify(position)); } catch { return; }
     event.preventDefault();
     if (reducedMotion.matches || !preferences.allowMotion() || window.portalAdvanced?.get().transitions===false) { location.assign(next.href); return; }
     window.portalEffects?.scatter();

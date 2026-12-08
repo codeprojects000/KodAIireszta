@@ -1,0 +1,35 @@
+KONTAKT I UPROSZCZONA PRYWATNOŚĆ — kodaiireszta.pl
+
+W paczce jest pełna poprawka prywatności z poprzedniej wersji oraz nowy Kontakt. Nie trzeba najpierw instalować wcześniejszej paczki do przeglądu.
+
+CO ZMIENIONO
+- Kontakt w menu głównym i stopce; osobne strony contact.html i contact-en.html.
+- Widoczny adres kontakt@kodaiireszta.pl.
+- Formularz: e-mail do odpowiedzi, temat, wiadomość. Bez nazwiska i telefonu.
+- „Przygotuj e-mail” otwiera program pocztowy odwiedzającego z gotową treścią. Użytkownik sam klika tam Wyślij. To nie jest wysyłka ze strony ani potwierdzenie doręczenia.
+- „Skopiuj wiadomość” oraz ręczne kopiowanie, gdy przeglądarka nie pozwala użyć schowka.
+- Strona nie zapisuje treści formularza w swojej pamięci ani nie wysyła jej do pośrednika. Przeglądarka lub program pocztowy mogą mieć własne mechanizmy autouzupełniania i zapisu szkiców.
+- Bez JavaScript przygotowanie maila jest zablokowane; nadal działa bezpośredni adres e-mail. Formularz nie wysyła danych do adresu strony przez GET.
+- Krótki opis prywatności: nazwa kodaiireszta.pl i podany e-mail; pamięć ustawień, offline, hosting i korespondencja.
+- Panel zgód: odmowa, personalizacja i osobne offline; cofnięcie i usuwanie danych tej aplikacji.
+
+WGRANIE NA GITHUB
+1. Zachowaj kopię aktualnych plików repozytorium KodAIireszta.
+2. Rozpakuj ZIP. Wszystkie pliki poza katalogiem scripts i tą instrukcją wgraj do głównego katalogu repozytorium, zastępując odpowiedniki.
+3. scripts/build-site.cjs wgraj do katalogu scripts. Nie umieszczaj go w głównym katalogu.
+4. Workflow, treści i obrazków nie zmieniaj. Paczka nie zawiera content.json ani content.js.
+5. Actions → Sync portal content → Run workflow → Run workflow.
+6. Po publikacji Ctrl+F5. Przy starej aplikacji offline zamknij wszystkie jej karty i otwórz ponownie. Bez nowej zgody aplikacja odłączy wcześniejszy tryb offline.
+
+Paczka bazuje na ostatnim kodzie przygotowanym w tej rozmowie (z Shorts). Jeżeli później sam zmieniałeś pliki na GitHubie, najpierw porównaj je z paczką, aby zachować własne nowe zmiany.
+
+TEST PO WGRANIU
+Otwórz Kontakt na komputerze i telefonie. Wpisz własny adres, temat i krótką wiadomość testową. „Przygotuj e-mail” powinno otworzyć aplikację pocztową; sprawdź adres i tekst, a następnie sam zdecyduj o wysłaniu. Nie wysyłaliśmy wiadomości testowej ani nie sprawdziliśmy dostarczenia do skrzynki. Gdy nic się nie otworzy, użyj kopiowania i swojej poczty internetowej.
+
+Ochrona prywatności działa niezależnie od formularza. Wybranie „Tylko niezbędne” nie blokuje kontaktu. „Usuń dane tej strony” usuwa ustawienia, ulubione i pamięć offline, a nie wiadomości w Twojej skrzynce.
+
+ZAKRES INFORMACJI PRAWNEJ
+Na Twoje życzenie krótki opis przedstawia stronę nazwą kodaiireszta.pl i e-mailem, bez dopisywania nazwiska. Nie jest to potwierdzenie, że marka zastępuje wymaganą identyfikację administratora w każdym przypadku. Dodanie kontaktu oznacza, że po otrzymaniu wiadomości obsługujesz adres i treść korespondencji. Stosuj opisane ograniczenie celu i czasu przechowywania; pamięć strony nie zarządza Twoją skrzynką. Nie opisano nieistniejącego formularza serwerowego, newslettera ani statystyk.
+
+WERYFIKACJA
+Przeszły testy zgód i usuwania danych, przygotowania wiadomości PL/EN, kodowania znaków, blokady nieprawidłowych pól, kopiowania i ręcznego fallbacku, braku fałszywego komunikatu o wysyłce, linków i plików strony, PWA offline oraz budowania. Podgląd wizualny nie był dostępny — lokalne połączenie zablokowało środowisko. Zmian nie opublikowano na Twoim GitHubie.

@@ -23,7 +23,7 @@
  function stopParticles(){cancelAnimationFrame(particleFrame);canvas?.remove();canvas=null;}
  function particles(){
    if(!allowed()||document.hidden||window.portalAdvanced?.get().particles===false)return;
-   try{if(sessionStorage.getItem('portal-particles-seen'))return;sessionStorage.setItem('portal-particles-seen','1');}catch{}
+   try{if(window.portalPrivacy.session.getItem('portal-particles-seen'))return;window.portalPrivacy.session.setItem('portal-particles-seen','1');}catch{}
    canvas=document.createElement('canvas');canvas.className='particle-logo';canvas.width=640;canvas.height=140;canvas.setAttribute('aria-hidden','true');hero.append(canvas);const ctx=canvas.getContext('2d');if(!ctx){stopParticles();return;}
    const sample=document.createElement('canvas');sample.width=640;sample.height=140;const brush=sample.getContext('2d');brush.font='700 52px Segoe UI, sans-serif';brush.textAlign='center';brush.fillText('〈/〉 Kod, AI i reszta',320,85);const pixels=brush.getImageData(0,0,640,140).data,points=[];
    for(let y=30;y<100;y+=5)for(let x=10;x<630;x+=5)if(pixels[(y*640+x)*4+3]>100)points.push({x,y,dx:(Math.random()-.5)*600,dy:(Math.random()-.5)*240});
