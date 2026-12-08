@@ -72,13 +72,15 @@ jobs:
           echo "::warning::Screenshot tools unavailable; keeping previous project images."
           echo "## Podglądy projektów" >> "$GITHUB_STEP_SUMMARY"
           echo "Nie udało się zainstalować narzędzi zdjęć. Poprzednie obrazki pozostają; sprawdź kroki instalacji." >> "$GITHUB_STEP_SUMMARY"
+      - name: Check links and preserve valid images
+        run: node scripts/check-portal-health.cjs
       - name: Validate generated content
         run: |
           node --check content.js
           node -e "JSON.parse(require('fs').readFileSync('content.json','utf8'))"
       - name: Save content and generated project images
         run: |
-          git add -- content.json content.js assets automation/capture-state.json
+          git add -- content.json content.js assets automation/capture-state.json automation/health-last-good.json health.json
           if git diff --cached --quiet; then
             exit 0
           fi
@@ -95,3 +97,4 @@ jobs:
       - name: Publish website
         id: deployment
         uses: actions/deploy-pages@v4
+
