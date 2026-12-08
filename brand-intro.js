@@ -13,10 +13,10 @@
     function tick(now){
       if(!allowed()){finish();return;}
       const elapsed=now-began;
-      text.textContent=label.slice(0,Math.min(label.length,Math.max(0,Math.floor((elapsed-100)/25))));
-      const progress=Math.round(Math.min(1,Math.max(0,(elapsed-400)/700))*100);
+      text.textContent=label.slice(0,Math.min(label.length,Math.max(0,Math.floor((elapsed-200)/50))));
+      const progress=Math.round(Math.min(1,Math.max(0,(elapsed-800)/1600))*100);
       percent.textContent=progress+'%';
-      if(elapsed>=1400){finish();return;}
+      if(elapsed>=3000){finish();return;}
       frame=requestAnimationFrame(tick);
     }
     frame=requestAnimationFrame(tick);

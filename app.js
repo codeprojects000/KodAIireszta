@@ -39,7 +39,7 @@
     get('detail-title').textContent = project.title;
     get('detail-body').textContent = project.details;
     get('detail-link').replaceChildren();
-    const url = safeUrl(project.url); if (url) get('detail-link').append(link(project.linkLabel || words.open, url, 'project-open'));
+    const url = safeUrl(project.url); if (url) get('detail-link').append(link(english?'Launch':'Uruchom', url, 'project-open'));
     detail.showModal();
   }
   const projectPictures=project=>window.portalLivePreviews?.pictures(project)||(project.gallery||[{image:project.image,caption:project.title}]);
@@ -75,7 +75,7 @@
     if (url) get('gallery-launch').href = url;
     paintGallery(); gallery.showModal(); window.portalEffects?.zoom(source, get('gallery-image'), gallery);
   }
-  get('gallery-prev').onclick = () => moveGallery(-1); get('gallery-next').onclick = () => moveGallery(1);
+  window.portalPreviewArrow?.(get('gallery-prev'),false);window.portalPreviewArrow?.(get('gallery-next'),true);get('gallery-prev').onclick = () => moveGallery(-1); get('gallery-next').onclick = () => moveGallery(1);
   gallery.addEventListener('keydown', event => { if(event.target.closest('video'))return;if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); moveGallery(event.key === 'ArrowRight' ? 1 : -1); } });
   let swipe = null;
   get('gallery-image').addEventListener('pointerdown', event => { if (event.pointerType==='touch') swipe={x:event.clientX,y:event.clientY}; });
@@ -86,13 +86,13 @@
   if (!data.projects.length) { const empty = el('div', '', 'projects-empty'); empty.append(el('span', '⟨ / ⟩', 'empty-symbol'), el('h3', english ? 'Something new is coming' : 'Tu powstaje coś nowego'), el('p', english ? 'I am preparing the next projects to share. In the meantime, take a look at the videos.' : 'Przygotowuję kolejne projekty do pokazania. Tymczasem zajrzyj do filmów.')); get('cards').append(empty); }
   data.projects.forEach(project => {
     const card = el('article', '', 'card'); card.id = 'project-' + project.id; card.style.setProperty('--project-accent', project.accent);
-    const preview = el('button', '', 'project-preview'); preview.type = 'button'; preview.setAttribute('aria-label', words.preview + project.title);
-    const chrome = el('span', '', 'preview-chrome'); chrome.append(el('span', '● ● ●', 'preview-dots'), el('span', project.title, 'preview-label'), el('span', '⤢', 'preview-arrow'));
+    const pageUrl=window.portalProjectUrl(project);const preview = el('a', '', 'project-preview'); preview.href=pageUrl;preview.setAttribute('aria-label', (english?'About the project: ':'O projekcie: ') + project.title);
+    const chrome = el('span', '', 'preview-chrome'); chrome.append(el('span', '● ● ●', 'preview-dots'), el('span', project.title, 'preview-label'), el('span', '→', 'preview-arrow'));
     const image = el('img', ''); image.src = project.image; responsiveImage(image, project.image, '(max-width: 760px) 90vw, 180px'); image.alt = words.shot + project.title; image.loading = 'lazy'; image.decoding = 'async'; image.width = 1265; image.height = 712;
-    preview.append(chrome, image, el('span', words.zoom + ' ⤢', 'preview-hint')); preview.onclick = () => showGallery(project, image,Number(preview.dataset.galleryIndex)||0);
-    card.append(preview, el('span', project.category, 'badge'), el('h3', project.title), el('p', project.description));
+    preview.append(chrome, image);
+    const heading=el('h3',''),pageLink=el('a',project.title,'project-card-link');pageLink.href=pageUrl;heading.append(pageLink);card.append(preview, el('span', project.category, 'badge'), heading, el('p', project.description));
     const actions = el('div', '', 'project-actions');
-    const url = safeUrl(project.url); if (url) actions.append(link(project.linkLabel || words.open, url, 'project-open'));
+    const url = safeUrl(project.url); if (url) actions.append(link(english?'Launch':'Uruchom', url, 'project-open'));
     card.append(actions); get('cards').append(card);
   });
   const isShort = post => post.isShort === true || (post.isShort !== false && /^https:\/\/(?:www\.)?youtube\.com\/shorts\//.test(post.url || ''));

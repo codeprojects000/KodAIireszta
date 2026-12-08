@@ -8,7 +8,7 @@ addEventListener('portalready',({detail:api})=>{
  const projects=new Map((data.projects||[]).map(p=>[p.id,p])),videos=new Map((data.posts||[]).map(p=>[p.videoId,p]));
  const detail=$('detail'),gallery=$('gallery'),app=dialog(t('Podgląd aplikacji','App preview'),'app-tool-dialog');
  const appNote=node('p'),appActions=node('div',null,'portal-tool-actions'),frameSlot=node('div');frameSlot.style.cssText='display:flex;flex:1;min-height:0';app.append(appNote,appActions,frameSlot);let frame=null,frameTimer;
- const nav={applying:false,openProject:p=>navigate({kind:'project',id:p.id}),openGallery:(p,index=0)=>navigate({kind:'gallery',id:p.id,index}),section:i=>navigate({kind:'section',id:i===1?'projekty':'materialy'})};window.portalNav=nav;
+ const nav={applying:false,openProject:p=>location.assign(window.portalProjectUrl(p)),openGallery:(p,index=0)=>navigate({kind:'gallery',id:p.id,index}),section:i=>navigate({kind:'section',id:i===1?'projekty':'materialy'})};window.portalNav=nav;
  if('scrollRestoration'in history)history.scrollRestoration='manual';
  function snapshot(){if(nav.applying)return;history.replaceState({...history.state,portalNavigation:{...(history.state?.portalNavigation||{}),y:scrollY,detailScroll:detail.scrollTop,galleryScroll:gallery.scrollTop,view:window.mobilePortal?.getView?.()}},'',location.href);}
  function navigate(route,{replace=false}={}){snapshot();const next=C.hash(route);if(next===location.hash&&!replace)return;const previous=history.state?.portalNavigation;const sameGallery=C.parse(location.hash).kind==='gallery'&&route.kind==='gallery';const state={...history.state,portalNavigation:{y:scrollY,parent:!replace,closeDepth:sameGallery?(previous?.closeDepth||1)+1:1,view:previous?.view}};history[replace?'replaceState':'pushState'](state,'',next||location.pathname+location.search);applyRoute(route,state.portalNavigation,false);}
@@ -29,7 +29,7 @@ addEventListener('portalready',({detail:api})=>{
   if(['project','gallery','app'].includes(route.kind)){
    if(!p){navNotice(t('Tego projektu nie ma już w katalogu.','This project is no longer listed.'));return;}
    window.mobilePortal?.selectTab(1,false);
-   if(route.kind==='project'){if(!detail.open||$('detail-title').textContent!==p.title)api.openProject(p);decorateDetail(p);detail.scrollTop=state.detailScroll||0;}
+   if(route.kind==='project'){location.assign(window.portalProjectUrl(p));return;}
    if(route.kind==='gallery'){if(!gallery.open||api.getGallery().projectId!==p.id)api.openGallery(p);api.setGalleryIndex(route.index);gallery.scrollTop=state.galleryScroll||0;}
    if(route.kind==='app')openApp(p);
   }else if(route.kind==='video'){
