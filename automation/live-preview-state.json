@@ -20,10 +20,10 @@
       "previousSrc": null
     },
     "gra_skoczek": {
-      "fingerprint": "bb64d386ac416e7f",
-      "capturedAt": "2026-12-08T23:17:44.445Z",
-      "deployedSha": "",
-      "previousSrc": null
+      "fingerprint": "efcb0e14f4440776",
+      "capturedAt": "2026-12-08T23:44:35.137Z",
+      "deployedSha": "b1ba11c95ed9436ccdba62475038c7e9b8eee92a",
+      "previousSrc": "assets/live-previews/auto-6772615f736b6f637a656b-27ac6c05c13497cc.mp4"
     }
   }
 }

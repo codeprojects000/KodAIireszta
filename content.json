@@ -191,15 +191,15 @@
       "title": "Skoczek",
       "category": "Opublikowane",
       "accent": "#b5e36c",
-      "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+      "image": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+          "image": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
           "caption": "Widok komputerowy",
           "captionEn": "Desktop view"
         },
         {
-          "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
+          "image": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-mobile.jpg",
           "caption": "Widok telefonu",
           "captionEn": "Phone view"
         }
@@ -209,7 +209,7 @@
       "url": "https://codeprojects000.github.io/gra_skoczek/",
       "repositoryUrl": "https://github.com/codeprojects000/gra_skoczek",
       "linkLabel": "Uruchom Skoczek",
-      "githubUpdatedAt": "2026-11-16T15:10:08Z",
+      "githubUpdatedAt": "2026-12-08T23:42:46Z",
       "githubDefaultBranch": "main",
       "automation": {
         "locks": {},
@@ -233,20 +233,20 @@
         },
         "screenshots": {
           "managed": true,
-          "fingerprint": "8b0e1b9c2e85bd81",
-          "capturedAt": "2026-12-08T18:53:02.096Z",
+          "fingerprint": "eaca1330c7db0d72",
+          "capturedAt": "2026-12-08T23:44:28.793Z",
           "files": [
-            "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
-            "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
-            "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-thumb.jpg"
+            "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
+            "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-mobile.jpg",
+            "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-thumb.jpg"
           ]
         }
       },
       "portalHidden": false,
       "previewVideo": {
         "version": 1,
-        "src": "assets/live-previews/auto-6772615f736b6f637a656b-27ac6c05c13497cc.mp4",
-        "recordedAt": "2026-12-08T23:17:44.445Z"
+        "src": "assets/live-previews/auto-6772615f736b6f637a656b-4e3a94d2b7a39d25.mp4",
+        "recordedAt": "2026-12-08T23:44:35.137Z"
       }
     },
     {
@@ -872,15 +872,15 @@
         "title": "Skoczek",
         "category": "Published",
         "accent": "#b5e36c",
-        "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+        "image": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
+            "image": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
             "caption": "Desktop view",
             "captionEn": "Desktop view"
           },
           {
-            "image": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-mobile.jpg",
+            "image": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-mobile.jpg",
             "caption": "Phone view",
             "captionEn": "Phone view"
           }
@@ -890,13 +890,13 @@
         "url": "https://codeprojects000.github.io/gra_skoczek/",
         "repositoryUrl": "https://github.com/codeprojects000/gra_skoczek",
         "linkLabel": "Open Skoczek",
-        "githubUpdatedAt": "2026-11-16T15:10:08Z",
+        "githubUpdatedAt": "2026-12-08T23:42:46Z",
         "githubDefaultBranch": "main",
         "portalHidden": false,
         "previewVideo": {
           "version": 1,
-          "src": "assets/live-previews/auto-6772615f736b6f637a656b-27ac6c05c13497cc.mp4",
-          "recordedAt": "2026-12-08T23:17:44.445Z"
+          "src": "assets/live-previews/auto-6772615f736b6f637a656b-4e3a94d2b7a39d25.mp4",
+          "recordedAt": "2026-12-08T23:44:35.137Z"
         }
       },
       {
@@ -1546,16 +1546,6 @@
         "width": 1440
       }
     ],
-    "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg": [
-      {
-        "src": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-thumb.jpg",
-        "width": 640
-      },
-      {
-        "src": "assets/github-projects/auto-6772615f736b6f637a656b-d5bc4030b4a3edf7-desktop.jpg",
-        "width": 1440
-      }
-    ],
     "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg": [
       {
         "src": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-thumb.jpg",
@@ -1573,6 +1563,16 @@
       },
       {
         "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-cf1b04a675129277-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
         "width": 1440
       }
     ]
