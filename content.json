@@ -439,6 +439,67 @@
       "linkLabel": "Uruchom Pip uczy angielskiego 🐥",
       "githubUpdatedAt": "2026-11-27T16:03:06Z",
       "githubDefaultBranch": "main"
+    },
+    {
+      "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
+      "title": "Kod, AI i reszta — STUDIO",
+      "category": "Opublikowane",
+      "accent": "#39decf",
+      "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
+        }
+      ],
+      "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
+      "details": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.\n\nSTUDIO to aplikacja dla Windows do testowania i obsługi lokalnych modeli AI. Łączy się z Ollamą na tym samym komputerze. Po pobraniu modelu rozmowy i eksperymenty można prowadzić bez internetu.\n\n• Zainstaluj i uruchom Ollamę dla Windows.\n• W PowerShellu pobierz przynajmniej jeden model. Na początek możesz użyć Qwena w wersji 4B:\n• Uruchom STUDIO.exe i wybierz pobrany model z listy u góry. Jeśli lista jest pusta, upewnij się, że Ollama działa, i kliknij Odśwież.",
+      "repositoryUrl": "https://github.com/codeprojects000/kod-ai-i-reszta-studio",
+      "autoImported": true,
+      "automation": {
+        "locks": {},
+        "generated": {
+          "title": "Kod, AI i reszta — STUDIO",
+          "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
+          "details": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.\n\nSTUDIO to aplikacja dla Windows do testowania i obsługi lokalnych modeli AI. Łączy się z Ollamą na tym samym komputerze. Po pobraniu modelu rozmowy i eksperymenty można prowadzić bez internetu.\n\n• Zainstaluj i uruchom Ollamę dla Windows.\n• W PowerShellu pobierz przynajmniej jeden model. Na początek możesz użyć Qwena w wersji 4B:\n• Uruchom STUDIO.exe i wybierz pobrany model z listy u góry. Jeśli lista jest pusta, upewnij się, że Ollama działa, i kliknij Odśwież."
+        },
+        "sources": {
+          "about": true,
+          "readme": true,
+          "page": false
+        },
+        "readme": {
+          "title": "Kod, AI i reszta — STUDIO",
+          "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
+          "details": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.\n\nSTUDIO to aplikacja dla Windows do testowania i obsługi lokalnych modeli AI. Łączy się z Ollamą na tym samym komputerze. Po pobraniu modelu rozmowy i eksperymenty można prowadzić bez internetu.\n\n• Zainstaluj i uruchom Ollamę dla Windows.\n• W PowerShellu pobierz przynajmniej jeden model. Na początek możesz użyć Qwena w wersji 4B:\n• Uruchom STUDIO.exe i wybierz pobrany model z listy u góry. Jeśli lista jest pusta, upewnij się, że Ollama działa, i kliknij Odśwież."
+        },
+        "page": {
+          "title": "Kod, AI i reszta — STUDIO | kod-ai-i-reszta-studio",
+          "heading": "kod-ai-i-reszta-studio",
+          "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
+          "paragraphs": []
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "d6195e6904306c0c",
+          "capturedAt": "2026-12-08T19:45:27.112Z",
+          "files": [
+            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-mobile.jpg",
+            "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-thumb.jpg"
+          ]
+        }
+      },
+      "url": "https://codeprojects000.github.io/kod-ai-i-reszta-studio/",
+      "linkLabel": "Uruchom Kod, AI i reszta — STUDIO",
+      "githubUpdatedAt": "2026-12-08T19:37:40Z",
+      "githubDefaultBranch": "main"
     }
   ],
   "posts": [
@@ -899,6 +960,51 @@
         "url": "https://codeprojects000.github.io/pip-angielski/",
         "linkLabel": "Open Pip uczy angielskiego 🐥",
         "githubUpdatedAt": "2026-11-27T16:03:06Z",
+        "githubDefaultBranch": "main"
+      },
+      {
+        "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
+        "title": "Kod, AI i reszta — STUDIO",
+        "category": "Published",
+        "accent": "#39decf",
+        "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+        "gallery": [
+          {
+            "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
+          },
+          {
+            "image": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
+          }
+        ],
+        "description": "Explore “Kod, AI i reszta — STUDIO”, a project from my public GitHub profile.",
+        "details": "Open the app or browse its public source repository to find out more.",
+        "repositoryUrl": "https://github.com/codeprojects000/kod-ai-i-reszta-studio",
+        "autoImported": true,
+        "automation": {
+          "locks": {},
+          "generated": {
+            "title": "Kod, AI i reszta — STUDIO",
+            "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
+            "details": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.\n\nSTUDIO to aplikacja dla Windows do testowania i obsługi lokalnych modeli AI. Łączy się z Ollamą na tym samym komputerze. Po pobraniu modelu rozmowy i eksperymenty można prowadzić bez internetu.\n\n• Zainstaluj i uruchom Ollamę dla Windows.\n• W PowerShellu pobierz przynajmniej jeden model. Na początek możesz użyć Qwena w wersji 4B:\n• Uruchom STUDIO.exe i wybierz pobrany model z listy u góry. Jeśli lista jest pusta, upewnij się, że Ollama działa, i kliknij Odśwież."
+          },
+          "sources": {
+            "about": true,
+            "readme": true,
+            "page": false
+          },
+          "readme": {
+            "title": "Kod, AI i reszta — STUDIO",
+            "description": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.",
+            "details": "Aplikacja Windows do testowania i obsługi lokalnych modeli AI offline. Integracja z Ollamą, pomiary wydajności i podgląd wygenerowanego HTML.\n\nSTUDIO to aplikacja dla Windows do testowania i obsługi lokalnych modeli AI. Łączy się z Ollamą na tym samym komputerze. Po pobraniu modelu rozmowy i eksperymenty można prowadzić bez internetu.\n\n• Zainstaluj i uruchom Ollamę dla Windows.\n• W PowerShellu pobierz przynajmniej jeden model. Na początek możesz użyć Qwena w wersji 4B:\n• Uruchom STUDIO.exe i wybierz pobrany model z listy u góry. Jeśli lista jest pusta, upewnij się, że Ollama działa, i kliknij Odśwież."
+          }
+        },
+        "url": "https://codeprojects000.github.io/kod-ai-i-reszta-studio/",
+        "linkLabel": "Open Kod, AI i reszta — STUDIO",
+        "githubUpdatedAt": "2026-12-08T19:37:40Z",
         "githubDefaultBranch": "main"
       }
     ],
@@ -1395,6 +1501,16 @@
       },
       {
         "src": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-6b6f642d61692d692d7265737a74612d73747564696f-6f5cf1fadcac6808-desktop.jpg",
         "width": 1440
       }
     ]

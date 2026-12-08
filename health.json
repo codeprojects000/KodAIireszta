@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T19:26:11.011Z",
+  "checkedAt": "2026-12-08T19:45:31.767Z",
   "links": [
     {
       "url": "https://codeprojects000.github.io/angielski/",
@@ -28,6 +28,12 @@
     },
     {
       "url": "https://codeprojects000.github.io/kalorie/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/kod-ai-i-reszta-studio/",
       "status": "reachable",
       "httpStatus": 200,
       "frameBlocked": false
@@ -160,6 +166,10 @@
     },
     {
       "id": "github-7069702d616e6769656c736b69",
+      "status": "available"
+    },
+    {
+      "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
       "status": "available"
     }
   ],
