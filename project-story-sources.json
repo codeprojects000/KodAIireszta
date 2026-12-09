@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "repos": {
+    "finanse-": {
+      "updated": "2026-11-16T15:51:24Z",
+      "commit": "410db0a7e2d7368fd4475f8ccfa179164664b10f",
+      "excerpts": [
+        {
+          "name": "signedAmount",
+          "file": "app.js",
+          "line": 99,
+          "endLine": 103,
+          "code": "function signedAmount(t) {\n  if (t.type === 'income' || (t.type === 'expense' && t.refund)) return t.amount;\n  if (t.type === 'expense') return -t.amount;\n  return t.amount;\n}",
+          "sourceUrl": "https://github.com/codeprojects000/finanse-/blob/410db0a7e2d7368fd4475f8ccfa179164664b10f/app.js#L99",
+          "sha256": "7289bb705b45dbe87238a99f73386b26c9bb5022250ed692504334cd00575e89"
+        },
+        {
+          "name": "catLabel",
+          "file": "app.js",
+          "line": 75,
+          "endLine": 79,
+          "code": "function catLabel(id, cats = catById()) {\n  const c = cats[id];\n  if (!c) return 'Bez kategorii';\n  return c.parentId && cats[c.parentId] ? `${cats[c.parentId].name} › ${c.name}` : c.name;\n}",
+          "sourceUrl": "https://github.com/codeprojects000/finanse-/blob/410db0a7e2d7368fd4475f8ccfa179164664b10f/app.js#L75",
+          "sha256": "b4c3fe483be6b85a879b2553db1287a8ababbd4aa2321e9e99c3afbc5c7c8265"
+        }
+      ]
+    },
+    "muzyczne-klocki": {
+      "updated": "2026-11-16T15:47:35Z",
+      "commit": "469106a008a0163b29c550ec3a6797edae6a91f1",
+      "excerpts": [
+        {
+          "name": "schedule",
+          "file": "index.html",
+          "line": 1458,
+          "endLine": 1461,
+          "code": "function schedule(){if(!player.playing)return;const sd=stepDur();if(!player.once)player.lenSteps=songLen()*16;\n  while(player.nextT<ctx.currentTime+.12){\n    if(player.step>=player.lenSteps){if(player.once){if(!player.ended){player.ended=true;player.endT=player.nextT;}return;}player.step=0;}\n    stepEvents(player.step,player.nextT,sd,true);player.queue.push({step:player.step,t:player.nextT});player.nextT+=sd;player.step++;}}",
+          "sourceUrl": "https://github.com/codeprojects000/muzyczne-klocki/blob/469106a008a0163b29c550ec3a6797edae6a91f1/index.html#L1458",
+          "sha256": "a5ae13e46756755c5e1d67dda1de6b215ee635033a483d6fa320a883d275d40c"
+        },
+        {
+          "name": "play",
+          "file": "index.html",
+          "line": 1868,
+          "endLine": 1869,
+          "code": "    const play=()=>{busy=true;pos=0;msg.textContent=T('Słuchaj…');sim.expr='happy';const gap=Math.max(330,640-round*25)*slow;\n      seq.forEach((v,k)=>setTimeout(()=>flash(v,gap*.6),400+k*gap));setTimeout(()=>{busy=false;msg.textContent=T('Teraz ty!');},400+seq.length*gap);};",
+          "sourceUrl": "https://github.com/codeprojects000/muzyczne-klocki/blob/469106a008a0163b29c550ec3a6797edae6a91f1/index.html#L1868",
+          "sha256": "c891fb1be1b233d7e381099d18147fe35d9ec4e63ca4c67b3c2d400336c21192"
+        }
+      ]
+    },
+    "angielski": {
+      "updated": "2026-11-16T15:44:39Z",
+      "commit": "17d0c82fe3eaa00b68faed260d18dec8d128c4c5",
+      "excerpts": [
+        {
+          "name": "renderGrammar",
+          "file": "index.html",
+          "line": 1773,
+          "endLine": 1776,
+          "code": "function renderGrammar(){\n  const box = $(\"grammarBox\");\n  if(quiz) return renderQuiz();\n  if(gView.unit) return renderUnit(gView.unit);",
+          "sourceUrl": "https://github.com/codeprojects000/angielski/blob/17d0c82fe3eaa00b68faed260d18dec8d128c4c5/index.html#L1773",
+          "sha256": "3bc023bc5e3649695af99adca468a5a34df1dc0bc62855662da0ce81db588abc"
+        },
+        {
+          "name": "startDeck",
+          "file": "index.html",
+          "line": 1444,
+          "endLine": 1456,
+          "code": "function startDeck(){\n  fillLearnPos();\n  if(learnMode === \"hard\"){\n    deck = items.filter(i => hardScore(i) > 0 && posOk(i)).sort((a,b) => hardScore(b) - hardScore(a)).slice(0, 20).map(i => i.id);\n    deck = shuffleArr(deck);\n  } else if(learnMode === \"all\"){\n    deck = shuffleArr(items.filter(posOk).map(i => i.id));\n  } else {\n    // „Do nauki”: nieznane + znane, którym minął termin powtórki — trudniejsze i zaległe częściej na początku\n    const now = new Date().toISOString();\n    deck = items.filter(i => posOk(i) && (!i.known || (i.due && i.due <= now)))\n      .map(i => ({ id: i.id, w: Math.random() * (1 + 2 * (i.miss || 0) + (i.almost || 0) + (i.known ? 1.5 : 0) + (i.lvl ? 0 : .5)) }))\n      .sort((a, b) => b.w - a.w).map(x => x.id);",
+          "sourceUrl": "https://github.com/codeprojects000/angielski/blob/17d0c82fe3eaa00b68faed260d18dec8d128c4c5/index.html#L1444",
+          "sha256": "350186ede22402990bcfb1956724121f0efd5f77016c80f400fdf7a787867762"
+        }
+      ]
+    },
+    "gra_skoczek": {
+      "updated": "2026-11-16T15:10:08Z",
+      "commit": "b1ba11c95ed9436ccdba62475038c7e9b8eee92a",
+      "excerpts": [
+        {
+          "name": "loop",
+          "file": "index.html",
+          "line": 1557,
+          "endLine": 1563,
+          "code": "function loop(now){\n  acc+=Math.min(100,now-last);last=now;\n  while(acc>=1000/60){step();acc-=1000/60;}\n  render();requestAnimationFrame(loop);\n}\nrequestAnimationFrame(loop);\n})();",
+          "sourceUrl": "https://github.com/codeprojects000/gra_skoczek/blob/b1ba11c95ed9436ccdba62475038c7e9b8eee92a/index.html#L1557",
+          "sha256": "6d21dd510974945f0394bf51c5767cfc8c03d3503bb41c490589e066549ab4ff"
+        },
+        {
+          "name": "press",
+          "file": "index.html",
+          "line": 1522,
+          "endLine": 1532,
+          "code": "function press(k,on){if(k==='jump'&&on&&!input.jump)input.jumpQueued=true;input[k]=on;}\naddEventListener('keydown',e=>{\n  if(e.code==='KeyP'||e.code==='Escape'){if(state==='play')pause();else if(state==='paused')resume();e.preventDefault();return;}\n  const k=KEYMAP[e.code];\n  if(k&&state==='play'){e.preventDefault();if(!e.repeat)press(k,true);else input[k]=true;}\n  else if(k)input[k]=true;\n});\naddEventListener('keyup',e=>{const k=KEYMAP[e.code];if(k)input[k]=false;});\naddEventListener('blur',()=>{for(const k of['left','right','jump','down'])input[k]=false;if(state==='play')pause();});\ndocument.querySelectorAll('#pad button').forEach(b=>{\n  const k=b.dataset.k;",
+          "sourceUrl": "https://github.com/codeprojects000/gra_skoczek/blob/b1ba11c95ed9436ccdba62475038c7e9b8eee92a/index.html#L1522",
+          "sha256": "f58ba45b5dc95d086ba9a2b961229820d34005041828cbb90303d69c7c82a7d2"
+        }
+      ]
+    },
+    "kalorie": {
+      "updated": "2026-11-16T15:46:22Z",
+      "commit": "ee32ac155258b29ad82b7a9ce98592b16318770b",
+      "excerpts": [
+        {
+          "name": "streak",
+          "file": "index.html",
+          "line": 833,
+          "endLine": 837,
+          "code": "function streak(){\n  let n=0,start=(today().steps>=P().goal)?0:1;\n  for(let i=start;i<400;i++){const x=dayAt(i).d;if(x&&x.steps>=P().goal)n++;else break;}\n  return n;\n}",
+          "sourceUrl": "https://github.com/codeprojects000/kalorie/blob/ee32ac155258b29ad82b7a9ce98592b16318770b/index.html#L833",
+          "sha256": "c9c490ea1586852d966b92512b3dc614b9067fd45b9065e54b120a0f210981ea"
+        },
+        {
+          "name": "bestStreak",
+          "file": "index.html",
+          "line": 838,
+          "endLine": 843,
+          "code": "function bestStreak(){\n  const keys=Object.keys(U.days).sort();let best=0,cur=0,prev=null;\n  keys.forEach(k=>{const ok=U.days[k].steps>=P().goal;const dt=new Date(k+\"T12:00\");\n    if(ok){cur=(prev&&(dt-prev)/864e5<1.5)?cur+1:1;prev=dt;best=Math.max(best,cur);}else{cur=0;prev=null;}});\n  return best;\n}",
+          "sourceUrl": "https://github.com/codeprojects000/kalorie/blob/ee32ac155258b29ad82b7a9ce98592b16318770b/index.html#L838",
+          "sha256": "faf5eb10003d4c84c3be2d6637454fce3fc5f3ed3c117c0930a522199da84e18"
+        }
+      ]
+    },
+    "systemos_web": {
+      "updated": "2026-11-16T16:15:18Z",
+      "commit": "35cfc55c685c3f6a33f54ef8ce4fc26c9035f579",
+      "excerpts": [
+        {
+          "name": "apply",
+          "file": "index.html",
+          "line": 274,
+          "endLine": 275,
+          "code": "function apply(){document.body.classList.toggle('h8eco',state.quality==='Eco');desktop.classList.toggle('h8aurora',state.aurora);avatar.style.display=state.avatar&&state.quality!=='Eco'&&!desktop.classList.contains('hide')?'block':'none';cursor.style.display='none';quality.querySelectorAll('button').forEach(b=>{b.style.outline=b.textContent===state.quality?'2px solid #76eaff':'none'});by('h8Aurora').style.opacity=state.aurora?1:.45;by('h8Sound').textContent=state.sound?'🔊 Dźwięk: ON':'🔇 Dźwięk: OFF';by('h8AvatarBtn').style.opacity=state.avatar?1:.45;by('h8CursorBtn').style.opacity=state.cursor?1:.45}apply();\ntoggle.onclick=()=>{panel.style.display=panel.style.display==='block'?'none':'block';audio(690,.09)};by('h8Close').onclick=()=>panel.style.display='none';",
+          "sourceUrl": "https://github.com/codeprojects000/systemOS_web/blob/35cfc55c685c3f6a33f54ef8ce4fc26c9035f579/index.html#L274",
+          "sha256": "112871fdc2a2c74c18e716323550bc4dd4ca31ffbfd75bc346e37f962f755a5f"
+        },
+        {
+          "name": "createEl",
+          "file": "index.html",
+          "line": 112,
+          "endLine": 112,
+          "code": "function createEl(tag,attrs={},text){const e=document.createElement(tag);Object.assign(e,attrs);if(text!==undefined)e.textContent=text;return e}",
+          "sourceUrl": "https://github.com/codeprojects000/systemOS_web/blob/35cfc55c685c3f6a33f54ef8ce4fc26c9035f579/index.html#L112",
+          "sha256": "e5b0da340421b24e603661c8f2d9cd7da3d999ba90d178df25aeff2bd0f843e0"
+        }
+      ]
+    },
+    "claudeos": {
+      "updated": "2026-11-16T18:01:18Z",
+      "commit": "2ec14cc6da6931ca53d56f6731d8bc645bf62861",
+      "excerpts": [
+        {
+          "name": "focus",
+          "file": "app.js",
+          "line": 182,
+          "endLine": 187,
+          "code": "function focus(w){\n  if(!w||w.minimized)return;\n  focused=w; w.el.style.zIndex=++zTop;\n  wins.forEach(x=>x.el.classList.toggle('inactive',x!==w));\n  tkUpdate();\n}",
+          "sourceUrl": "https://github.com/codeprojects000/ClaudeOS/blob/2ec14cc6da6931ca53d56f6731d8bc645bf62861/app.js#L182",
+          "sha256": "c35987fcfa5abc85907d906fdf2bb76b6d160da39745e3a55578edbf2375f6d8"
+        },
+        {
+          "name": "openApp",
+          "file": "app.js",
+          "line": 212,
+          "endLine": 224,
+          "code": "function openApp(id,args){\n  const app=APPS[id]; if(!app)return null;\n  args=args||{};\n  if(app.single){const ex=wins.find(w=>w.app===app);if(ex){restore(ex);focus(ex);closeMenus();return ex}}\n  if(id==='notes'&&args.path){const ex=wins.find(w=>w.app===app&&w.path===args.path);if(ex){restore(ex);focus(ex);closeMenus();return ex}}\n  closeMenus();\n  const layer=$('#wins'), ow=layer.clientWidth, oh=layer.clientHeight;\n  const w=Math.min(app.w,ow-16), hh=Math.min(app.h,oh-16), off=(wins.length%6)*28;\n  const left=Math.max(0,Math.min(ow-w,48+off)), top=Math.max(0,Math.min(oh-hh,28+off));\n  const el=h('div',{class:'win',role:'dialog','aria-label':app.name,style:`left:${left}px;top:${top}px;width:${w}px;height:${hh}px`});\n  const titleEl=h('span',{class:'tt'},app.name);\n  const bmin=h('button',{class:'min',title:'Minimalizuj','aria-label':'Minimalizuj',html:ICO.min});\n  const bmax=h('button',{class:'mx',title:'Powiększ / przywróć','aria-label':'Powiększ lub przywróć',html:ICO.max});",
+          "sourceUrl": "https://github.com/codeprojects000/ClaudeOS/blob/2ec14cc6da6931ca53d56f6731d8bc645bf62861/app.js#L212",
+          "sha256": "e23b978e77c836e2498a7c7e2c43035f91325d176d607ddc22bbf82dd5b3bcab"
+        }
+      ]
+    },
+    "pip-angielski": {
+      "updated": "2026-11-27T16:03:06Z",
+      "commit": "64a451598333a08a5d0ed5885236deefd5b1ed50",
+      "excerpts": [
+        {
+          "name": "flip",
+          "file": "index.html",
+          "line": 1775,
+          "endLine": 1787,
+          "code": "function flip(b, c){\n  if (mLock || b.classList.contains('open') || b.classList.contains('done')) return;\n  b.classList.add('open'); mOpen.push({ b, c });\n  if (c.k === 'en') speak(c.w.en);\n  if (mOpen.length < 2) return;\n  mMoves++; mLock = true;\n  const a = mOpen[0], d = mOpen[1]; mOpen = [];\n  if (a.c.w === d.c.w && a.c.k !== d.c.k) {\n    a.b.classList.add('done'); d.b.classList.add('done');\n    mFound++; mLock = false; beep(GOOD); pipAct('jump'); say(pick(PRAISE)); grade(a.c.w, true);\n    setTimeout(() => speak(a.c.w.en + '.'), 300); mInfo();\n    if (mFound === 6) setTimeout(() => {\n      addStar(2);",
+          "sourceUrl": "https://github.com/codeprojects000/pip-angielski/blob/64a451598333a08a5d0ed5885236deefd5b1ed50/index.html#L1775",
+          "sha256": "fdc21bfebeccaa8638ffe9b8d52f6f407868fa437b235201879614228903d0ab"
+        },
+        {
+          "name": "shuffle",
+          "file": "index.html",
+          "line": 630,
+          "endLine": 630,
+          "code": "const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };",
+          "sourceUrl": "https://github.com/codeprojects000/pip-angielski/blob/64a451598333a08a5d0ed5885236deefd5b1ed50/index.html#L630",
+          "sha256": "2715b0b7644a891eec99fd715c6700d634416efec1a7aaab30dd057e064212ae"
+        }
+      ]
+    }
+  }
+}
