@@ -110,6 +110,14 @@ jobs:
         run: |
           echo '::warning::Narzędzia podglądów są niedostępne. Poprzednie zdjęcia i filmy pozostają.'
           echo '## Podglądy: poprzednie pliki pozostawiono; sprawdź instalację narzędzi.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Collect real public source excerpts for project stories
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/collect-story-sources.cjs
+      - name: Prepare project story trailers and stills
+        continue-on-error: true
+        run: node scripts/build-story-media.cjs
       - name: Check links and preserve valid images
         run: node scripts/check-portal-health.cjs
       - name: Validate content
@@ -120,7 +128,7 @@ jobs:
         run: node scripts/build-site.cjs
       - name: Save generated content, visibility and previews
         run: |
-          for file in content.json content.js assets portal-admin.config.json automation/capture-state.json automation/live-preview-state.json automation/health-last-good.json health.json; do
+          for file in content.json content.js assets project-story-media.json project-story-sources.json portal-admin.config.json automation/capture-state.json automation/live-preview-state.json automation/health-last-good.json health.json; do
             if test -e "$file"; then git add -A -- "$file"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
