@@ -678,6 +678,11 @@
           "image": "assets/public-projects/kalorie-start.png",
           "caption": "Ekran startowy i profil lokalny",
           "captionEn": "Welcome screen and local profile"
+        },
+        {
+          "image": "assets/project-stories/calories-24f1b1d31b0575a5-2.jpg",
+          "caption": "Kroki i podsumowanie dnia",
+          "captionEn": "Steps and the daily overview"
         }
       ],
       "relatedRepos": [
@@ -1077,8 +1082,13 @@
       "screenshots": [
         {
           "image": "assets/project-stories/pip-overview.png",
-          "caption": "Gra Memory",
-          "captionEn": "Memory game"
+          "caption": "Quiz obrazkowy",
+          "captionEn": "Picture quiz"
+        },
+        {
+          "image": "assets/project-stories/pip-300fea2fbab84ca6-2.jpg",
+          "caption": "Memory w trakcie rundy",
+          "captionEn": "A Memory round in progress"
         }
       ],
       "relatedRepos": [

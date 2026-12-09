@@ -62,7 +62,7 @@
       ]
     },
     "gra_skoczek": {
-      "updated": "2026-12-08T23:42:46Z",
+      "updated": "2026-11-16T15:10:08Z",
       "createdAt": "2026-11-16T15:08:28Z",
       "entries": [
         {
@@ -148,30 +148,6 @@
           "date": "2026-11-27T16:03:03Z",
           "title": "Add files via upload",
           "url": "https://github.com/codeprojects000/pip-angielski/commit/64a451598333a08a5d0ed5885236deefd5b1ed50"
-        }
-      ]
-    },
-    "kod-ai-i-reszta-studio": {
-      "updated": "2026-12-08T19:56:00Z",
-      "createdAt": "2026-12-08T19:36:34Z",
-      "entries": [
-        {
-          "sha": "bf99eb299de0cf4eea224d59d3c44c5df57ed068",
-          "date": "2026-12-08T19:36:36Z",
-          "title": "Initial commit",
-          "url": "https://github.com/codeprojects000/kod-ai-i-reszta-studio/commit/bf99eb299de0cf4eea224d59d3c44c5df57ed068"
-        },
-        {
-          "sha": "106824ecca20ab5f79bfd25f627e7954e2fb4fb1",
-          "date": "2026-12-08T19:37:33Z",
-          "title": "Add files via upload",
-          "url": "https://github.com/codeprojects000/kod-ai-i-reszta-studio/commit/106824ecca20ab5f79bfd25f627e7954e2fb4fb1"
-        },
-        {
-          "sha": "b76141da1c3b75d7334eedbcfe944855e2a405c2",
-          "date": "2026-12-08T19:55:55Z",
-          "title": "Add files via upload",
-          "url": "https://github.com/codeprojects000/kod-ai-i-reszta-studio/commit/b76141da1c3b75d7334eedbcfe944855e2a405c2"
         }
       ]
     }
