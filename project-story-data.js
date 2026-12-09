@@ -5,25 +5,25 @@
     "finanse-": {
       "clip": "finance",
       "pl": {
-        "eyebrow": "Eksperyment z codziennością",
-        "headline": "Cały miesiąc. Jeden czytelny obraz.",
-        "lead": "Wydatki nie przychodzą w uporządkowanych tabelkach. Pojawiają się między zakupami, rachunkami i kolejnym planem na miesiąc. Smart Finance zbiera ten rozproszony świat w jeden interfejs, który można otworzyć w przeglądarce.",
+        "eyebrow": "Pieniądze pod kontrolą. Przynajmniej na ekranie.",
+        "headline": "Gdzie się podziała ta wypłata?",
+        "lead": "Zakupy, paliwo, jakiś rachunek i nagle miesiąc robi się podejrzanie długi. Smart Finance zbiera te wszystkie kwoty w jednym miejscu. Jest bilans, plan i lista operacji — można wreszcie sprawdzić, co się stało, zamiast prowadzić dochodzenie przy bankomacie.",
         "chapters": [
           [
-            "Od pojedynczego zakupu do obrazu całości",
-            "Najciekawsze zaczyna się wtedy, gdy pojedyncze kwoty zamieniają się w informację. Ekran startowy zestawia przychody, wydatki, majątek i ostatnie operacje. Zamiast pamiętać każdą transakcję, można przejść od ogólnego bilansu do konkretnego wpisu. To ten sam miesiąc oglądany z kilku perspektyw: co już się wydarzyło, co jeszcze trzeba zapłacić i jak wygląda plan."
+            "Zaczynamy od pytania: ile właściwie zostało?",
+            "Na start dostajesz bilans, przychody, wydatki i ostatnie operacje. Bez zgadywania, co autor miał na myśli. Możesz zostać przy ogólnym obrazie albo zejść do pojedynczego zakupu. Fajne jest właśnie to przejście: jedna mała kwota staje się częścią całego miesiąca. I nagle „przecież prawie nic nie kupowałem” ma szansę spotkać się z rzeczywistością."
           ],
           [
-            "Budżet, który ma kilka perspektyw",
-            "Lista transakcji opowiada o przeszłości, a plan miesiąca pozwala spojrzeć do przodu. Osobny widok majątku porządkuje konta i zobowiązania. Przełączanie miesięcy sprawia, że aplikacja nie kończy się na jednym podsumowaniu. Przycisk ukrywania kwot jest drobnym, praktycznym elementem: można obejrzeć interfejs bez wystawiania wszystkich liczb na widok."
+            "Plan jest. Teraz jeszcze życie musi go przeczytać.",
+            "Historia transakcji pokazuje to, co już się wydarzyło. Plan miesiąca dotyczy tego, co dopiero nadchodzi: wpływów, opłat i kolejnych zobowiązań. Do tego jest osobny widok majątku i kont. Można przełączać miesiące i porównywać perspektywy, zamiast upychać wszystko w jednej tabeli z przewijaniem do przyszłego czwartku."
           ],
           [
-            "Co dzieje się pod interfejsem",
-            "Każda operacja musi trafić do odpowiedniego miejsca i wpłynąć na podsumowania. Pod atrakcyjnymi kafelkami kryje się porządkowanie danych, obsługa formularzy oraz przeliczanie widoków. Fragmenty źródeł poniżej pozwalają zajrzeć do prawdziwej implementacji. To właśnie połączenie danych z interfejsem sprawia, że po dodaniu przykładowego wydatku zmienia się cały obraz budżetu."
+            "Kafelki są ładne, ale ktoś musi policzyć wynik",
+            "Pod spodem są formularze, kategorie i reguły przeliczania operacji. Wydatek ma obniżyć bilans, zwrot zachować się inaczej, a nazwa kategorii być czytelna. Niżej pokazuję prawdziwe fragmenty tego kodu. To małe kawałki, ale właśnie z takich rzeczy powstaje aplikacja, która po kliknięciu robi coś więcej niż zmianę koloru przycisku."
           ],
           [
-            "Najlepiej zobaczyć to w ruchu",
-            "W nagraniu pojawiają się demonstracyjne zakupy, paliwo i rozrywka. Można zobaczyć, jak formularz transakcji przechodzi w podsumowanie, a potem porównać nagranie ze zdjęciami interfejsu. Po uruchomieniu aplikacji warto zacząć od ekranu głównego, zajrzeć do planu miesiąca i sprawdzić, jak zorganizowano dodawanie operacji."
+            "Najlepiej po prostu chwilę poklikać",
+            "Na filmie są przykładowe zakupy, paliwo i kino. Żadnych prywatnych finansów — to demonstracja przepływu. Obejrzyj, jak wpis trafia do podsumowania, a potem otwórz apkę i zajrzyj do planu miesiąca. Nie trzeba poznawać każdej zakładki. Wystarczy sprawdzić, czy taki sposób ogarniania budżetu w ogóle Ci pasuje."
           ]
         ],
         "features": [
@@ -32,12 +32,41 @@
           "Majątek i konta",
           "Przegląd kategorii"
         ],
-        "closing": "Sprawdź, jak wygląda budżet zebrany w jednym miejscu."
+        "closing": "Dobra, zobaczmy, co z tym budżetem.",
+        "author": "Chciałem zebrać budżet w jednym miejscu: co wpada, co wychodzi i ile jeszcze czeka na zapłacenie. Bez podróży przez pięć arkuszy. Apka nie zarobi za mnie pieniędzy, ale przynajmniej pokaże, gdzie sobie poszły.",
+        "bestTitle": "Dodajesz wydatek. Reszta ekranu łapie temat.",
+        "bestBody": "W nagraniu wpisuję przykładową transakcję. Po zapisaniu zmieniają się kwoty i podsumowanie. Niby zwykłe dodawanie, ale dopiero taki przepływ pokazuje, czy całość trzyma się kupy.",
+        "discoveries": [
+          [
+            "Kwoty można schować",
+            "Przydatne, kiedy chcesz pokazać aplikację, ale już niekoniecznie stan konta. Interfejs zostaje, liczby nie muszą robić za publiczne ogłoszenie."
+          ],
+          [
+            "Miesiąc nie jest przyspawany na stałe",
+            "Możesz przechodzić między miesiącami. Historia i plan dostają dzięki temu sensowny kontekst."
+          ],
+          [
+            "Kategoria ma swoje miejsce",
+            "Transakcje nie są tylko listą kwot. Kategorie pomagają zobaczyć, z czego składają się wydatki."
+          ]
+        ],
+        "aiBrief": "Zrób przeglądarkową apkę do domowego budżetu: przychody, wydatki, plan miesiąca i czytelne podsumowanie. Ma się dać normalnie z tego korzystać.",
+        "aiComment": "Patrzę przede wszystkim na to, czy jedna operacja sensownie zmienia resztę widoków. Ładny wykres jest miły. Ładny wykres liczący bzdury już trochę mniej.",
+        "galleryNotes": [
+          "Tu widać bilans po kilku przykładowych wydatkach. Kwoty są demonstracyjne — chodzi o zachowanie interfejsu.",
+          "Kolejna operacja zmienia podsumowanie. Warto porównać kwoty i układ kategorii z poprzednim kadrem.",
+          "Lista pokazuje, z jakich wpisów składa się wynik. Dopiero tutaj ogólna liczba dostaje konkretne zakupy."
+        ],
+        "trailerCaptions": [
+          "Dodajemy wydatek",
+          "Zapis i zmiana bilansu",
+          "Transakcje w podsumowaniu"
+        ]
       },
       "en": {
-        "eyebrow": "An experiment with everyday life",
-        "headline": "A whole month. One clear picture.",
-        "lead": "Expenses arrive between shopping trips, bills and plans for the next month. Smart Finance brings that scattered picture into a browser interface with an overview, transactions and a monthly plan.",
+        "eyebrow": "Money under control. On screen, at least.",
+        "headline": "Where did that pay cheque go?",
+        "lead": "Shopping, fuel, a bill or two, and suddenly the month feels very long. Smart Finance puts those numbers together so you can follow what happened without launching a full investigation.",
         "chapters": [
           [
             "From a purchase to the bigger picture",
@@ -49,7 +78,7 @@
           ],
           [
             "Behind the interface",
-            "Every operation has to find its place and affect the summaries. Beneath the cards are data handling, forms and calculations that connect an entry with the rest of the interface. The actual source excerpts below provide a closer look at that implementation."
+            "Every operation has to find its place and affect the summaries. Beneath the cards are data handling, forms and calculations that connect an entry with the rest of the interface. The code below below provide a closer look at that implementation."
           ],
           [
             "See the flow in motion",
@@ -62,7 +91,36 @@
           "Assets and accounts",
           "Spending categories"
         ],
-        "closing": "Explore a budget brought together in one place."
+        "closing": "All right. Let us look at that budget.",
+        "author": "I wanted one place for money coming in, money going out and bills still waiting. The app will not earn money for me. At least it can show where it went.",
+        "bestTitle": "Add an expense. Watch the dashboard catch up.",
+        "bestBody": "The recording follows a sample transaction into the summaries. A small interaction, but a useful test of whether the whole app works together.",
+        "discoveries": [
+          [
+            "Hide the amounts",
+            "Show the interface without making your account balance part of the presentation."
+          ],
+          [
+            "Move between months",
+            "History and planning have somewhere useful to live."
+          ],
+          [
+            "Categories add context",
+            "An amount tells you how much. A category helps explain what happened."
+          ]
+        ],
+        "aiBrief": "Build a browser-based household budget app with income, expenses, a monthly plan and readable summaries. Make the everyday flow usable.",
+        "aiComment": "I care about whether one transaction updates the other views sensibly. A pretty chart is nice. A pretty chart showing nonsense is less helpful.",
+        "galleryNotes": [
+          "The balance after a few sample expenses. These are demonstration amounts.",
+          "Another entry changes the summary. Compare it with the previous frame.",
+          "The list puts actual sample purchases behind the total."
+        ],
+        "trailerCaptions": [
+          "Adding an expense",
+          "Saving changes the balance",
+          "Transactions in the overview"
+        ]
       },
       "screenshots": [
         {
@@ -75,30 +133,34 @@
           "caption": "Plan miesiąca",
           "captionEn": "Monthly plan"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "kalorie"
+      ],
+      "coverName": "Smart Finance"
     },
     "muzyczne-klocki": {
       "clip": "music",
       "pl": {
-        "eyebrow": "Zabawa zamieniona w instrument",
-        "headline": "Z kilku klocków robi się własny rytm.",
-        "lead": "Nie trzeba zaczynać od nut ani pustej partytury. Tutaj muzyka powstaje z kolorowych elementów: bębny spotykają bas, melodia dostaje towarzystwo, a postać na ekranie zaczyna tańczyć. To projekt, który najlepiej poznaje się przez eksperyment.",
+        "eyebrow": "Trochę klocków. Nagle jest impreza.",
+        "headline": "Miały być klocki. Wyszła piosenka.",
+        "lead": "Bębny tu, bas obok, do tego jakaś melodia. Muzyczne Klocki pozwalają złożyć utwór bez zaczynania od teorii muzyki. Czasem wychodzi piosenka, czasem bardzo odważna decyzja artystyczna. Najważniejsze, że można od razu próbować dalej.",
         "chapters": [
           [
-            "Muzykę można najpierw poukładać",
-            "Klocek jest małym pomysłem na dźwięk. Położony obok kolejnych zaczyna tworzyć większą całość. Taki interfejs pozwala zobaczyć konstrukcję piosenki, zanim zacznie się analizować teorię muzyki. Poszczególne ścieżki oddzielają role instrumentów, a tempo zmienia charakter utworu. Można zacząć od prostego rytmu i stopniowo dokładać kolejne warstwy."
+            "Najpierw układamy. Teoria może chwilę poczekać.",
+            "Każdy klocek dokłada dźwięk do większej całości. Ścieżki rozdzielają instrumenty, więc widać, co właściwie buduje utwór. Można zacząć od samych bębnów i stopniowo dorzucać kolejne warstwy. To dobry sposób, żeby usłyszeć różnicę między „jeszcze jeden fajny dźwięk” a „chyba już wystarczy”."
           ],
           [
-            "Warsztat pełen małych odkryć",
-            "Główny sekwencer to początek. Pianino pozwala próbować melodii, mikser zaprasza do zabawy brzmieniem, a dodatkowe aktywności zmieniają sposób kontaktu z muzyką. Tańczące postacie dodają utworowi ruchu. Galeria pokazuje różne części tej samej aplikacji: układanie piosenki i granie na instrumentach, zamiast wielokrotnie pokazywać jeden ekran."
+            "Pianino też się zmieściło",
+            "Poza warsztatem ze ścieżkami są instrumenty i dodatkowe zabawy. Można spróbować melodii na pianinie, zajrzeć do miksera albo zmienić sposób zabawy. Tańcząca postać pilnuje, żeby nie zrobiło się zbyt poważnie. Zdjęcia pokazują różne miejsca w aplikacji, a nie ten sam ekran przestawiony o trzy piksele."
           ],
           [
-            "Kiedy obraz musi spotkać się z dźwiękiem",
-            "Interfejs muzyczny ma dwa rytmy: to, co słychać, i to, co widzi użytkownik. Zmiany na ścieżkach muszą znaleźć odbicie w odtwarzaniu, a elementy sterowania muszą zachować czytelność. Kod źródłowy pokazuje, jak zorganizowano fragmenty tej zabawy. W samym projekcie warto obserwować zależność między rozmieszczeniem klocków, tempem i przebiegiem utworu."
+            "Rytm musi się zgadzać także w kodzie",
+            "Odtwarzacz musi wiedzieć, kiedy uruchomić kolejny dźwięk. Układ klocków, tempo i czas odtwarzania muszą się spotkać. W kodzie można zobaczyć kawałek tego planowania. Bez tego mielibyśmy kolorową planszę i bardzo luźne podejście do rytmu. Ciekawe jako sztuka, trochę gorzej jako sekwencer."
           ],
           [
-            "Najpierw posłuchaj własnego pomysłu",
-            "Zwiastun i nagranie przedstawiają demonstracyjny utwór oraz prawdziwy interfejs. Po uruchomieniu wybierz postać, zajrzyj do warsztatu i spróbuj połączyć kilka ścieżek. Wystarczy niewielka zmiana w układzie, żeby piosenka nabrała innego charakteru. Nagrania na tej stronie są bez dźwięku — brzmienia odkryjesz w aplikacji."
+            "Twoja piosenka nie musi nikogo pytać o zgodę",
+            "Wybierz postać, otwórz warsztat i połącz kilka ścieżek. Potem usuń jeden element albo zmień tempo. Taka mała zmiana potrafi całkiem przestawić charakter utworu. Galeria i zwiastun dają przedsmak, ale sedno jest w aplikacji: kliknąć, posłuchać i zdecydować, czy dokładamy kolejną warstwę."
           ]
         ],
         "features": [
@@ -107,12 +169,41 @@
           "Tempo i ścieżki",
           "Tańczące postacie"
         ],
-        "closing": "Ułóż kilka klocków i sprawdź, co z nich zabrzmi."
+        "closing": "Dobra, kto dzisiaj robi za producenta?",
+        "author": "W tym projekcie chodzi mi o zabawę: dokładam dźwięk i od razu słyszę, co zrobiłem. Bez egzaminu z nut na wejściu. A jeśli bas trochę przesadzi z ambicjami, zawsze można go zdjąć ze ścieżki.",
+        "bestTitle": "Naciskasz odtwarzanie i klocki zaczynają grać",
+        "bestBody": "To prawdziwy demonstracyjny utwór w aplikacji. Nagranie na stronie jest bez dźwięku, ale pokazuje odtwarzanie i układ ścieżek. Brzmienia sprawdzisz już po uruchomieniu.",
+        "discoveries": [
+          [
+            "Tempo zmienia więcej, niż się wydaje",
+            "Ten sam układ klocków może nabrać zupełnie innego charakteru. Sprawdź to przed dokładaniem następnych instrumentów."
+          ],
+          [
+            "Pianino to osobny plac zabaw",
+            "Możesz wyjść poza układanie gotowych elementów i popróbować własnych melodii."
+          ],
+          [
+            "Postać też ma swoje zdanie",
+            "Tańczący bohater jest częścią wizualnej zabawy. Projekt nie udaje poważnego studia nagrań."
+          ]
+        ],
+        "aiBrief": "Zbuduj kolorowy muzyczny warsztat: ścieżki z klocków, odtwarzanie, tempo i instrumenty. Dziecko ma móc coś stworzyć przez zabawę.",
+        "aiComment": "Tutaj sam wygląd nie wystarczy. Klocki muszą sensownie łączyć się z odtwarzaniem. I o ten moment mi chodzi: dokładam element, a utwór naprawdę się zmienia.",
+        "galleryNotes": [
+          "Demonstracyjny utwór jest już ułożony. Widać, jak poszczególne ścieżki składają się na całość.",
+          "Trwa odtwarzanie. To zapis działającego sekwencera, nie animowana makieta.",
+          "Dalszy fragment tego samego utworu. Dźwięk pozostawiam aplikacji — tutaj materiał jest niemy."
+        ],
+        "trailerCaptions": [
+          "Gotowy układ ścieżek",
+          "Odtwarzanie utworu",
+          "Przewijamy warsztat"
+        ]
       },
       "en": {
-        "eyebrow": "Play becomes an instrument",
-        "headline": "A handful of blocks. Your own rhythm.",
-        "lead": "Start with colourful pieces rather than an empty score. Drums meet a bass line, melodies gain another layer and a character starts dancing. This project is made for trying things out.",
+        "eyebrow": "A few blocks. Suddenly there is a party.",
+        "headline": "It started with blocks. Now it is a song.",
+        "lead": "Drums here, bass over there, maybe a melody. Build a track without starting with music theory. Sometimes it becomes a song; sometimes a bold artistic decision. Either way, you can try again.",
         "chapters": [
           [
             "Build a song before studying the theory",
@@ -137,7 +228,36 @@
           "Tempo and tracks",
           "Dancing characters"
         ],
-        "closing": "Arrange a few blocks and discover their sound."
+        "closing": "Right. Who is producing today?",
+        "author": "I like the immediate response: add a sound and hear what changed. No music exam at the door. If the bass gets too ambitious, take it off the track.",
+        "bestTitle": "Press play. The blocks become a track.",
+        "bestBody": "Actual playback of a demonstration arrangement. The recording here is silent; open the app to hear the sounds.",
+        "discoveries": [
+          [
+            "Try the tempo first",
+            "The same blocks can feel surprisingly different at another speed."
+          ],
+          [
+            "The piano has its own playground",
+            "Try making melodies rather than only arranging blocks."
+          ],
+          [
+            "Your character joins in",
+            "The dancing character keeps this firmly in the world of play."
+          ]
+        ],
+        "aiBrief": "Build a colourful music workshop with block tracks, playback, tempo and instruments. Let children create by playing.",
+        "aiComment": "Good looks alone will not do the job. A block has to change what plays. That immediate connection is the interesting part.",
+        "galleryNotes": [
+          "A demonstration arrangement shows how the tracks fit together.",
+          "Playback in the actual sequencer, rather than a mockup.",
+          "A later moment in the same track. Open the app for sound."
+        ],
+        "trailerCaptions": [
+          "An arranged set of tracks",
+          "Playing the song",
+          "Exploring the workshop"
+        ]
       },
       "screenshots": [
         {
@@ -150,30 +270,35 @@
           "caption": "Pianino i instrumenty",
           "captionEn": "Piano and instruments"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "pip-angielski",
+        "angielski"
+      ],
+      "coverName": "Muzyczne Klocki"
     },
     "angielski": {
       "clip": "english",
       "pl": {
-        "eyebrow": "Język z własnego świata",
-        "headline": "Angielski, który zbiera się po drodze.",
-        "lead": "Nowe słowo z filmu, zdanie z rozmowy, konstrukcja gramatyczna do sprawdzenia. Mój angielski porządkuje takie znaleziska w osobistym warsztacie nauki, z listą, powtórkami, gramatyką i testami.",
+        "eyebrow": "Słówka, które miały nie uciec z pamięci",
+        "headline": "Znam to słowo. Tylko jeszcze go nie pamiętam.",
+        "lead": "Słowo z filmu, coś z rozmowy i kolejna konstrukcja, którą wypadałoby wreszcie ogarnąć. Mój angielski daje temu wspólne miejsce: lista, powtórki, gramatyka i testy. Bez udawania, że po jednym kliknięciu człowiek zacznie śnić po angielsku.",
         "chapters": [
           [
-            "Punktem wyjścia jest własne słownictwo",
-            "Najbardziej osobista część nauki zaczyna się od rzeczy, na które trafia się naprawdę. Aplikacja daje miejsce na własne słowa i pomaga oddzielić te już znane od tych, które wymagają powtórki. Lista nie musi być przypadkową kolekcją. Wyszukiwanie i porządkowanie pozwalają wrócić do konkretnego fragmentu materiału, gdy właśnie jest potrzebny."
+            "Zbieramy słowa z normalnego życia",
+            "Nie każde nowe słowo trzeba od razu wrzucać do wielkiego kursu. Czasem wystarczy je zapisać i mieć do czego wrócić. W aplikacji można porządkować własny materiał, oddzielać znane słowa i szukać konkretnych wpisów. Z luźnej kolekcji zaczyna robić się coś, co da się normalnie przeglądać."
           ],
           [
-            "Jedna aplikacja, kilka sposobów nauki",
-            "Dodawanie, przeglądanie, nauka, gramatyka i testy mają osobne miejsca w interfejsie. Dzięki temu można zmienić zadanie bez zmiany całego narzędzia. Sekcja gramatyczna daje punkt zaczepienia, kiedy sama znajomość słówek nie wystarcza do zbudowania zdania. Zdjęcia pokazują tę część oraz formularz dodawania materiału."
+            "Jeden temat, kilka podejść",
+            "Dodawanie, lista, nauka, gramatyka i testy mają swoje miejsca. Można zmienić sposób pracy bez przenoszenia się do innej aplikacji. Gdy same słówka nie wystarczają, jest gdzie zajrzeć po konstrukcję zdania. A gdy teoria zaczyna mieszać się w głowie, można sprawdzić ją w innym trybie."
           ],
           [
-            "Małe interakcje robią różnicę",
-            "W nagraniu wyszukiwanie zawęża listę zagadnień gramatycznych. To prosta czynność, ale dobrze pokazuje relację między polem tekstowym a treścią ekranu. W kodzie warto szukać właśnie takich połączeń: zdarzenie, zmiana stanu, nowy widok. Za spokojnym interfejsem stoją konkretne reguły organizujące materiał do nauki."
+            "Wyszukiwanie ma oszczędzać klikania",
+            "Na nagraniu widać prosty filtr tematów. Wpisujesz tekst i zmienia się zawartość widoku. W kodzie pod spodem są podobne zależności: wybór użytkownika, stan aplikacji i to, co ostatecznie pojawia się na ekranie. Brzmi niepozornie, ale bez tego mielibyśmy bardzo ładną listę, którą trzeba czytać od początku za każdym razem."
           ],
           [
-            "Otwórz i wybierz własną ścieżkę",
-            "Możesz najpierw zajrzeć do gramatyki, sprawdzić organizację listy albo przejść do dodawania słów. To nie jest obietnica nauczenia języka jednym kliknięciem, tylko eksperyment z budową własnego narzędzia. Poniższe materiały pozwalają obejrzeć jego charakter przed uruchomieniem i zdecydować, która część jest najciekawsza."
+            "Nie obiecuję językowego objawienia",
+            "To narzędzie do sprawdzenia i pomysł na własny warsztat nauki. Możesz zacząć od gramatyki, obejrzeć listę albo dodać kilka słów. Najlepiej wybrać jedną czynność i zobaczyć, czy pasuje Ci taki przepływ. Reszta zakładek nigdzie nie ucieknie. W przeciwieństwie do słówka, którego człowiek nie zapisał."
           ]
         ],
         "features": [
@@ -182,12 +307,41 @@
           "Zagadnienia gramatyczne",
           "Testy"
         ],
-        "closing": "Zajrzyj do środka i sprawdź swój sposób na naukę."
+        "closing": "Zajrzyj. Może akurat to słówko zostanie na dłużej.",
+        "author": "Lubię pomysł nauki z rzeczy, na które faktycznie trafiam. Stąd własna lista i różne sposoby wracania do materiału. A zakładka „znam” brzmi przyjemnie — dobrze jeszcze, żeby pamięć była tego samego zdania.",
+        "bestTitle": "Wpisujesz temat i gramatyka robi się mniej straszna",
+        "bestBody": "W nagraniu filtruję zagadnienia słowem „present”. Zostają konkretne pozycje, zamiast całej ściany tematów. Mała rzecz, ale właśnie takie rzeczy ułatwiają korzystanie.",
+        "discoveries": [
+          [
+            "Nie tylko lista",
+            "Osobne tryby pomagają wracać do materiału w różny sposób."
+          ],
+          [
+            "Gramatykę można zawęzić",
+            "Wyszukiwanie pozwala przejść od dużej kolekcji zagadnień do konkretnego tematu."
+          ],
+          [
+            "Własne słowa mają sens",
+            "Materiał może pochodzić z tego, co czytasz i oglądasz, zamiast z przypadkowej listy."
+          ]
+        ],
+        "aiBrief": "Zrób osobisty warsztat do angielskiego: własne słówka, powtórki, gramatyka i testy. Poszczególne widoki mają się ze sobą dogadywać.",
+        "aiComment": "Najbardziej interesuje mnie przejście od zapisanej informacji do użytecznej nauki. Sama długa lista słówek byłaby łatwa. Pytanie, czy chce się do niej wrócić.",
+        "galleryNotes": [
+          "Widok zagadnień gramatycznych w działającej aplikacji.",
+          "Filtr zawęża tematykę — można skupić się na konkretnej konstrukcji.",
+          "Dalszy widok listy po interakcji. To rzeczywista zawartość aplikacji."
+        ],
+        "trailerCaptions": [
+          "Lista zagadnień",
+          "Szukamy: present",
+          "Wracamy do listy"
+        ]
       },
       "en": {
-        "eyebrow": "Language from your own world",
-        "headline": "English collected along the way.",
-        "lead": "A word from a video, a phrase from a conversation, a grammar question worth checking. This personal learning workshop brings vocabulary, practice, grammar and tests into one interface.",
+        "eyebrow": "Words that were supposed to stick",
+        "headline": "I know this word. I just cannot remember it.",
+        "lead": "A word from a video, a phrase from a conversation and some grammar worth revisiting. Vocabulary, practice and tests get one home. Fluent dreams are not included.",
         "chapters": [
           [
             "Start with your own vocabulary",
@@ -199,11 +353,11 @@
           ],
           [
             "Small interactions matter",
-            "The recording shows a search narrowing the grammar topics. It is a simple interaction that reveals how an input changes what the screen displays. The actual source excerpts below give another perspective on the rules behind that interface."
+            "The recording shows a search narrowing the grammar topics. It is a simple interaction that reveals how an input changes what the screen displays. The code below below give another perspective on the rules behind that interface."
           ],
           [
             "Choose your own starting point",
-            "Open the grammar section, explore the list or add a word. This is an experiment in building a personal tool for learning. The images and recording help you explore its character before opening the application."
+            "Open the grammar section, explore the list or add a word. A personal tool is worth trying, even without a promise of instant fluency. The images and recording help you explore its character before opening the application."
           ]
         ],
         "features": [
@@ -212,7 +366,36 @@
           "Grammar topics",
           "Tests"
         ],
-        "closing": "Explore a different way to organise your learning."
+        "closing": "Take a look. Maybe this word will stick.",
+        "author": "I like learning from things I actually encounter. That is the idea behind a personal list and different ways to revisit it. The “known” label sounds good; hopefully memory agrees.",
+        "bestTitle": "Type a topic. Make the grammar list manageable.",
+        "bestBody": "The recording filters topics with “present”. A small interaction that saves a lot of browsing.",
+        "discoveries": [
+          [
+            "More than a list",
+            "Different modes give you different ways back into the material."
+          ],
+          [
+            "Narrow the grammar topics",
+            "Search for something specific rather than browsing everything."
+          ],
+          [
+            "Use words from your own life",
+            "Collect things you actually read or hear."
+          ]
+        ],
+        "aiBrief": "Create a personal English workshop with vocabulary, revision, grammar and tests, with views that work together.",
+        "aiComment": "The interesting bit is turning saved information into something worth practising. A long list alone is not much of a reason to return.",
+        "galleryNotes": [
+          "Grammar topics in the working app.",
+          "The search narrows the available topics.",
+          "Another view after interacting with the grammar list."
+        ],
+        "trailerCaptions": [
+          "Grammar topics",
+          "Searching for: present",
+          "Back to the list"
+        ]
       },
       "screenshots": [
         {
@@ -225,30 +408,35 @@
           "caption": "Dodawanie słówek",
           "captionEn": "Adding vocabulary"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "pip-angielski",
+        "muzyczne-klocki"
+      ],
+      "coverName": "Mój angielski"
     },
     "gra_skoczek": {
       "clip": "jumper",
       "pl": {
-        "eyebrow": "Przeglądarka staje się planszą",
-        "headline": "Jeszcze jeden skok. Jeszcze jedna próba.",
-        "lead": "Niewielka postać, platformy i ten moment, kiedy trzeba zdecydować: skakać już czy poczekać? Skoczek zamienia stronę internetową w grę, w której obraz reaguje na każdy ruch gracza.",
+        "eyebrow": "Jeszcze jedna próba. Serio, ostatnia.",
+        "headline": "To tylko jedna platforma. Dasz radę, nie?",
+        "lead": "Postać, przepaść i odwieczny pomysł: „teraz na pewno przeskoczę”. Skoczek zamienia przeglądarkę w planszę. Jest ruch, skakanie i bardzo szybka weryfikacja własnej pewności siebie.",
         "chapters": [
           [
-            "Najważniejsze dzieje się między platformami",
-            "Platformówka potrafi opowiedzieć wiele samym ruchem. Odległość do krawędzi, wysokość przeszkody i chwila oderwania od ziemi tworzą prosty, czytelny język. W Skoczku nie trzeba długo czekać, żeby zobaczyć tę zależność. Wybór poziomu prowadzi do planszy, a kolejne próby pozwalają wyczuć zachowanie postaci."
+            "Cała zabawa mieści się między dwiema krawędziami",
+            "Odległość, wysokość i moment skoku robią tu większą robotę niż długi samouczek. Wybierasz poziom, ruszasz i zaczynasz wyczuwać postać. Po kilku próbach wiadomo już więcej niż po przeczytaniu całego opisu. Ale skoro tu jesteś, pokażę jeszcze, z czego ten mały świat się składa."
           ],
           [
-            "Świat, który nie jest nieruchomym obrazkiem",
-            "Tło, teren, bohater i przeszkody muszą razem tworzyć przestrzeń do gry. Dopiero nagranie pokazuje, jak poszczególne elementy zachowują się podczas przechodzenia planszy. Dlatego obok zdjęć jest prawdziwy fragment rozgrywki. Widać w nim sterowanie, skoki i zmianę widoku, a nie przesuwanie gotowej ilustracji."
+            "Świat musi działać także wtedy, gdy ruszysz z miejsca",
+            "Teren, tło, bohater i przeszkody razem budują planszę. Na zdjęciu można obejrzeć wygląd, ale dopiero ruch zdradza, czy elementy faktycznie ze sobą współpracują. Dlatego jest tu nagranie rozgrywki. Bez teatralnego przesuwania jednej grafiki w lewo i nazywania tego silnikiem gry."
           ],
           [
-            "Pod spodem pracuje pętla gry",
-            "Każda kolejna klatka wymaga ustalenia, co się zmieniło i co trzeba narysować. Ruch, kontakt z terenem i pozycja kamery muszą zgadzać się ze sobą, żeby gracz rozumiał rezultat swojego działania. Fragmenty kodu pokazują kawałek tej konstrukcji: funkcje i reguły, z których powstaje grywalny ekran."
+            "Pod spodem ktoś ciągle przelicza następną klatkę",
+            "Pętla gry aktualizuje stan, rysuje scenę i zaczyna od nowa. Sterowanie musi trafić do postaci, a pozycja bohatera zgadzać się z terenem i kamerą. Niżej można zajrzeć do prawdziwego kodu tej konstrukcji. Kilka linijek wygląda niewinnie, dopóki nie przypomnisz sobie, ile razy na sekundę wracają do pracy."
           ],
           [
-            "Zobacz zwiastun, a potem spróbuj sam",
-            "Zdjęcia pozwalają przyjrzeć się wyglądowi planszy, ale rytm gry ujawnia się dopiero po uruchomieniu. W nagraniu demonstracyjnym postać porusza się i wykonuje serię skoków. Otwórz grę, wybierz poziom i sprawdź, jak szybko uda Ci się wyczuć ruch. Najciekawszy moment jest już po drugiej stronie przycisku."
+            "Opis się kończy. Platformy niestety nie.",
+            "Galeria pokazuje świat, a zwiastun daje krótką próbkę ruchu. Najważniejszy jest jednak przycisk uruchomienia. Wybierz poziom i sprawdź, czy postać zachowuje się tak, jak oczekujesz. Zawsze można powiedzieć, że to była próba techniczna. Nawet przy piątym podejściu."
           ]
         ],
         "features": [
@@ -257,12 +445,41 @@
           "Ruch i skoki",
           "Świat rysowany w przeglądarce"
         ],
-        "closing": "Twoja kolej. Sprawdź, gdzie wylądujesz."
+        "closing": "Twoja kolej. Tylko bez „ostatniej próby” przez godzinę.",
+        "author": "W platformówce lubię to, że niczego nie trzeba długo tłumaczyć. Widać krawędź, jest przycisk skoku — reszta wychodzi w praktyce. Chciałem mieć coś, co można po prostu odpalić i sprawdzić. Najlepiej samemu, bo oglądanie cudzych skoków jest podejrzanie łatwe.",
+        "bestTitle": "Tutaj nie rusza się obrazek. Tutaj ktoś naprawdę skacze.",
+        "bestBody": "To fragment faktycznej rozgrywki: postać porusza się po planszy i wykonuje skoki. Widać, jak zmienia się położenie bohatera i widok świata.",
+        "discoveries": [
+          [
+            "Sterowanie ma własny stan",
+            "Gra pamięta naciśnięcia, zamiast traktować klawiaturę jak przypadkową serię kliknięć."
+          ],
+          [
+            "Każda klatka to kolejna decyzja",
+            "Ruch i rysowanie muszą iść razem, żeby świat nie rozjeżdżał się z bohaterem."
+          ],
+          [
+            "Poziom wybierasz przed wejściem na planszę",
+            "Można rozejrzeć się po dostępnej strukturze gry, zanim zacznie się skakanie."
+          ]
+        ],
+        "aiBrief": "Zrób działającą platformówkę w przeglądarce: postać, plansze, sterowanie, skoki i świat, który reaguje na gracza.",
+        "aiComment": "Tu można mieć piękne tło i nadal zrobić kiepską grę. Patrzę na to, co się dzieje po naciśnięciu przycisku. Postać ma reagować, a nie prowadzić negocjacje.",
+        "galleryNotes": [
+          "Początek demonstracyjnej rozgrywki. Postać jest już na planszy.",
+          "Kolejny moment ruchu i skoków — porównaj pozycję bohatera.",
+          "Dalszy fragment tego samego przejścia. Całość pochodzi z działającej gry."
+        ],
+        "trailerCaptions": [
+          "Ruszamy na planszę",
+          "Skok za skokiem",
+          "Jeszcze kawałek dalej"
+        ]
       },
       "en": {
-        "eyebrow": "The browser becomes a playground",
-        "headline": "One more jump. One more try.",
-        "lead": "A small character, a platform and a decision: jump now or wait? Skoczek turns a web page into a game where each movement changes what happens on screen.",
+        "eyebrow": "One more try. Last one, honestly.",
+        "headline": "It is only one platform. How hard can it be?",
+        "lead": "A character, a gap and the familiar thought: this jump will definitely work. Skoczek turns a browser tab into a quick test of timing and confidence.",
         "chapters": [
           [
             "Between the platforms",
@@ -274,7 +491,7 @@
           ],
           [
             "The game loop underneath",
-            "Each frame requires an update and a new drawing. Movement, terrain contact and camera position need to work together so that actions make sense. The real source excerpts show some of the rules behind the playable screen."
+            "Each frame requires an update and a new drawing. Movement, terrain contact and camera position need to work together so that actions make sense. The code below shows some of the rules behind the action."
           ],
           [
             "Watch, then take a turn",
@@ -287,7 +504,36 @@
           "Movement and jumping",
           "A browser-rendered world"
         ],
-        "closing": "Your turn. Find your next landing."
+        "closing": "Your turn. Try to make that last attempt the last one.",
+        "author": "A platform game does not need a long introduction. There is an edge and a jump button. I wanted something you could launch and try, because other people’s jumps always look suspiciously easy.",
+        "bestTitle": "Actual jumps. Actual gameplay.",
+        "bestBody": "The character moves and jumps through a real level. Watch the position and the view change together.",
+        "discoveries": [
+          [
+            "Controls have their own state",
+            "Button presses become part of the game state."
+          ],
+          [
+            "Every frame needs another update",
+            "Movement and drawing have to agree."
+          ],
+          [
+            "Choose a level first",
+            "Explore the level selection before jumping in."
+          ]
+        ],
+        "aiBrief": "Make a working browser platform game with levels, controls, jumping and a world that responds to the player.",
+        "aiComment": "A lovely background cannot rescue bad controls. I care about what happens after a button press. The character should move, not negotiate.",
+        "galleryNotes": [
+          "The demonstration run is underway.",
+          "Another moment of movement and jumping. Compare the character position.",
+          "A later frame from the same real play session."
+        ],
+        "trailerCaptions": [
+          "Into the level",
+          "Jump after jump",
+          "A little further"
+        ]
       },
       "screenshots": [
         {
@@ -300,30 +546,35 @@
           "caption": "Wybór krainy",
           "captionEn": "World selection"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "pip-angielski",
+        "systemos_web"
+      ],
+      "coverName": "Skoczek"
     },
     "kalorie": {
       "clip": "calories",
       "pl": {
-        "eyebrow": "Codzienność w kilku liczbach",
-        "headline": "Małe działania. Widoczny postęp.",
-        "lead": "Kroki, woda i codzienny rytm — Krok & Kcal przenosi te drobne elementy do jednego interfejsu. To eksperyment z aplikacją, która pokazuje dzień za pomocą prostych zapisów i czytelnych podsumowań.",
+        "eyebrow": "Kroki same się nie zrobią. Kliknięcia już tak.",
+        "headline": "Trochę ruchu, trochę wody, trochę porządku.",
+        "lead": "Krok & Kcal zbiera codzienne zapisy w jednym widoku. Kroki, woda i podsumowanie dnia mają swoje miejsce. Nie zrobi spaceru za użytkownika — tę funkcję technologia nadal bezczelnie zostawia człowiekowi.",
         "chapters": [
           [
-            "Dzień można zobaczyć inaczej",
-            "Nie każdy zapis musi być wielkim raportem. Czasem wystarczy szybkie dodanie kolejnej porcji wody lub liczby kroków, żeby ekran zaczął opowiadać o aktywności. Aplikacja skupia takie czynności w jednym miejscu. Zamiast wielu rozproszonych notatek pojawia się wspólny widok, do którego można wrócić w ciągu dnia."
+            "Nie każdy zapis potrzebuje wielkiego raportu",
+            "Czasem chodzi po prostu o to, żeby dodać informację i wiedzieć, gdzie później jej szukać. Aplikacja zbiera drobne czynności w jeden ekran dnia. Zamiast rozrzuconych notatek jest wspólny punkt odniesienia. Mała rzecz, ale właśnie takie rzeczy potrafią ułatwić codzienne korzystanie."
           ],
           [
-            "Interfejs reaguje na małe kroki",
-            "Nagranie pokazuje ręczne dodawanie demonstracyjnych kroków i wody. Widać, jak kolejne naciśnięcia przycisków wpływają na ekran. To celowo prosty scenariusz: pozwala obejrzeć działanie bez wpisywania prywatnych danych zdrowotnych. Galeria zatrzymuje kilka momentów tego procesu i pokazuje wygląd gotowego interfejsu."
+            "Przycisk ma dawać widoczny rezultat",
+            "Dodajesz wodę albo kroki i interfejs powinien od razu to pokazać. Na nagraniu widać ręczne wpisy demonstracyjne, bez prywatnych danych zdrowotnych. Można spokojnie obejrzeć reakcję aplikacji i porównać kolejne kadry. To dużo ciekawsze niż samo zapewnienie, że „wszystko jest interaktywne”."
           ],
           [
-            "Od zdarzenia do podsumowania",
-            "Przycisk jest tylko początkiem. Po jego naciśnięciu trzeba zaktualizować dane i odzwierciedlić je w odpowiednich elementach widoku. Właśnie ta ciągłość sprawia, że mała aplikacja sprawia wrażenie kompletnego narzędzia. Prawdziwy kod poniżej pozwala zobaczyć fragmenty obsługi interfejsu bez potrzeby czytania całego repozytorium."
+            "Liczby nie biorą się z ozdobnego kafelka",
+            "Pod spodem jest stan dnia, aktualizacja zapisów i reguły podsumowań. W kodzie widać też liczenie serii dni z osiągniętym celem. Wygląda to jak mały wskaźnik, ale ktoś musi ustalić, co właściwie liczy. Inaczej zostaje tylko ładny numerek i bardzo duża wiara w jego sens."
           ],
           [
-            "Sprawdź organizację codziennych zapisów",
-            "Po uruchomieniu warto obejrzeć ekran startowy i dostępne sposoby wprowadzania danych. To projekt interfejsu do zapisywania aktywności, a prezentowane liczby są przykładami, nie pomiarami ani poradami zdrowotnymi. Najlepiej potraktować go jako gotowy eksperyment: obejrzeć, przeklikać i sprawdzić, jak zaprojektowano codzienny przepływ."
+            "Sprawdź, czy taki układ Ci pasuje",
+            "Po uruchomieniu obejrzyj ekran startowy i sposób dodawania danych. To gotowy projekt do przeklikania, nie obietnica zdrowotnego cudu. Liczby w materiałach są przykładami. Można dzięki nim zobaczyć mechanikę, a potem samemu ocenić, czy interfejs jest wygodny i co od razu rzuca się w oczy."
           ]
         ],
         "features": [
@@ -332,12 +583,41 @@
           "Dodawanie wody",
           "Czytelne wskaźniki"
         ],
-        "closing": "Zobacz, jak kilka prostych zapisów zmienia ekran."
+        "closing": "Zajrzyj. Spacer nadal trzeba zrobić samemu.",
+        "author": "Chciałem czytelnego miejsca na kilka codziennych zapisów. Bez wyprawy przez dziesięć ekranów, żeby dodać wodę. W demonstracji wpisuję przykładowe wartości ręcznie. Gdyby od kliknięcia naprawdę przybywało kroków, byłoby już po problemie.",
+        "bestTitle": "Kilka kliknięć i dzień wygląda inaczej",
+        "bestBody": "W nagraniu dodaję demonstracyjne kroki i wodę. Wskaźniki reagują na wpisy, więc można prześledzić zwykły codzienny przepływ.",
+        "discoveries": [
+          [
+            "Woda ma szybki przycisk",
+            "Mały wpis nie musi oznaczać otwierania dużego formularza."
+          ],
+          [
+            "Seria dni jest liczona",
+            "W źródłach widać regułę sprawdzania kolejnych dni z osiągniętym celem."
+          ],
+          [
+            "Dzień ma wspólne podsumowanie",
+            "Poszczególne zapisy spotykają się w jednym widoku zamiast żyć osobno."
+          ]
+        ],
+        "aiBrief": "Zbuduj prostą apkę do zapisywania kroków i wody, z podsumowaniem dnia oraz widoczną reakcją na nowe wpisy.",
+        "aiComment": "Oceniam przede wszystkim wygodę drobnych czynności. Jeśli zapisanie szklanki wody wymaga więcej wysiłku niż jej przyniesienie, coś poszło nie tak.",
+        "galleryNotes": [
+          "Stan aplikacji z demonstracyjnymi danymi.",
+          "Po kolejnych wpisach zmieniają się wskaźniki. Warto porównać ten kadr z poprzednim.",
+          "Dalszy etap pokazu kroków i wody. To wpisy ręczne, nie odczyt z czujników."
+        ],
+        "trailerCaptions": [
+          "Dodajemy kroki",
+          "Wskaźniki reagują",
+          "Dokładamy wodę"
+        ]
       },
       "en": {
-        "eyebrow": "An everyday dashboard",
-        "headline": "Small actions. Visible progress.",
-        "lead": "Steps, water and a daily rhythm come together in Krok & Kcal. This experiment presents everyday activity through simple entries and readable summaries.",
+        "eyebrow": "Clicks are easy. Steps still take a little effort.",
+        "headline": "Some movement, some water, a bit of order.",
+        "lead": "Steps, water and a daily summary get one home in Krok & Kcal. Walking is still the user’s job. Technology has been oddly stubborn about that.",
         "chapters": [
           [
             "A different view of a day",
@@ -362,7 +642,36 @@
           "Water entries",
           "Readable indicators"
         ],
-        "closing": "See how a few small entries change the dashboard."
+        "closing": "Take a look. The walk is still up to you.",
+        "author": "I wanted a readable place for a few daily entries, without a tour of ten screens just to add water. The recording uses manual demonstration values. If clicks actually counted as steps, we would be done.",
+        "bestTitle": "A few entries change the day view.",
+        "bestBody": "Manually added sample steps and water update the indicators. Follow the everyday interaction directly.",
+        "discoveries": [
+          [
+            "A quick water button",
+            "A small entry does not need a large form."
+          ],
+          [
+            "Streaks follow a rule",
+            "The source checks successive days against the goal."
+          ],
+          [
+            "One daily overview",
+            "Individual entries meet in the same view."
+          ]
+        ],
+        "aiBrief": "Build a simple steps-and-water log with a daily overview and clear responses to new entries.",
+        "aiComment": "Small tasks should be easy. Logging a glass of water should not take more effort than fetching it.",
+        "galleryNotes": [
+          "The app with demonstration values.",
+          "The indicators change after more entries.",
+          "Later in the demonstration. These are manual entries, not sensor readings."
+        ],
+        "trailerCaptions": [
+          "Adding steps",
+          "Indicators respond",
+          "Adding water"
+        ]
       },
       "screenshots": [
         {
@@ -370,30 +679,34 @@
           "caption": "Ekran startowy i profil lokalny",
           "captionEn": "Welcome screen and local profile"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "finanse-"
+      ],
+      "coverName": "Krok & Kcal"
     },
     "systemos_web": {
       "clip": "horizon",
       "pl": {
-        "eyebrow": "Pulpit po drugiej stronie karty",
-        "headline": "Otwierasz stronę. Trafiasz do innego świata.",
-        "lead": "Horizon Web OS bawi się przyzwyczajeniami z normalnego komputera. Zamiast klasycznej strony pojawia się pulpit, okna, ustawienia i własny charakter wizualny. Wszystko mieści się w karcie przeglądarki.",
+        "eyebrow": "Miała być strona. Zrobił się pulpit.",
+        "headline": "Windowsa nie instalujemy. Okna już tak.",
+        "lead": "Horizon Web OS otwierasz w zwykłej karcie, a potem trafiasz na pulpit z oknami i ustawieniami. Trochę znajomo, trochę po swojemu. Przeglądarka udaje tutaj znacznie większy świat, niż sugerowałby zwykły adres strony.",
         "chapters": [
           [
-            "Strona, która udaje środowisko pracy",
-            "Pulpit jest znajomym punktem wyjścia. Użytkownik rozpoznaje okna i elementy sterowania, ale odkrywa ich nową interpretację. Ten projekt wykorzystuje właśnie tę znajomość: zwykła karta przeglądarki zaczyna zachowywać się jak osobne środowisko. To webowa symulacja pulpitu, zbudowana z elementów strony, a nie osobny system instalowany na komputerze."
+            "Karta przeglądarki dostała większe ambicje",
+            "Zamiast zwykłego układu strony jest pulpit. Znajome okna i elementy sterowania pomagają się rozejrzeć bez czytania instrukcji. To nadal webowa symulacja, nie nowy system operacyjny do instalacji. Właśnie na tym polega zabawa: użyć zwykłych technologii strony, żeby zbudować wrażenie osobnego miejsca."
           ],
           [
-            "Charakter można zmienić jednym wyborem",
-            "Jednym z najbardziej widocznych elementów jest personalizacja. W nagraniu Horizon Studio przełącza motywy Amethyst i Ocean, pokazując różne oblicza tego samego interfejsu. Zmiana dotyczy wyglądu środowiska, więc efekt dobrze widać na zdjęciach i w ruchu. Można porównać stylistykę pulpitu, okien i ich otoczenia."
+            "Zmiana motywu robi całkiem sporą różnicę",
+            "Nagranie pokazuje Horizon Studio i przełączanie wyglądu. Można porównać, jak ten sam pulpit prezentuje się w różnych kolorach. To dobry przykład funkcji, którą łatwiej pokazać niż długo opisywać. Dlatego obok tekstu są kadry i film. Tu akurat „zobacz sam” ma konkretny rezultat."
           ],
           [
-            "Dużo małych reguł tworzy jeden pulpit",
-            "Praca z oknami wymaga zarządzania ich widocznością, położeniem i aktywnością. Do tego dochodzą ustawienia i zdarzenia interfejsu. Z perspektywy odbiorcy to jeden spójny świat; od strony kodu to wiele współpracujących fragmentów. Poniżej można obejrzeć autentyczne wycinki implementacji i przejść do wskazanego miejsca w źródłach."
+            "Okna muszą wiedzieć, które jest na wierzchu",
+            "Otwieranie, zamykanie, ustawienia, pozycje i widoczność — mały pulpit potrzebuje całego zestawu zasad. Z zewnątrz wygląda to jak jeden świat. W środku są funkcje, które muszą się dogadywać. Można niżej obejrzeć prawdziwy kawałek tej konstrukcji, zamiast wierzyć na słowo, że pod spodem odbywa się magia."
           ],
           [
-            "Najlepiej wejść do środka",
-            "Zwiastun jest zaproszeniem do obejrzenia środowiska, a pełny podgląd pokazuje wybrany scenariusz personalizacji. Po uruchomieniu przejdź przez ekran wejściowy, rozejrzyj się po pulpicie i sprawdź dostępne okna. Wrażenie odkrywania powstaje z normalnych działań: otwierania, przełączania i zmiany ustawień."
+            "Najwięcej widać po otwarciu pierwszego okna",
+            "Przejdź przez ekran wejściowy i rozejrzyj się po pulpicie. Sprawdź dostępne narzędzia i ustawienia wyglądu. Nie trzeba robić z tego nowego miejsca pracy. Wystarczy chwilę pobawić się pomysłem, że zwykła strona internetowa postanowiła zostać całym środowiskiem."
           ]
         ],
         "features": [
@@ -402,12 +715,41 @@
           "Horizon Studio",
           "Motywy wyglądu"
         ],
-        "closing": "Wejdź na pulpit i rozejrzyj się po swojemu."
+        "closing": "Wejdź na pulpit. Zobacz, co się otwiera.",
+        "author": "W tym pomyśle bawi mnie samo odwrócenie sytuacji: wchodzisz na stronę, a ona zachowuje się jak osobne środowisko. Można otwierać okna, zmieniać wygląd i się rozejrzeć. Spokojnie, niczego nie instalujemy na partycji z ważnymi zdjęciami.",
+        "bestTitle": "Ten sam pulpit, dwa różne nastroje",
+        "bestBody": "W Horizon Studio przełączam motywy Amethyst i Ocean. Widać prawdziwą zmianę wyglądu środowiska, a nie podmianę zdjęcia w prezentacji.",
+        "discoveries": [
+          [
+            "Studio wyglądu",
+            "Motywy zmieniają charakter tego samego pulpitu. Nagranie pokazuje konkretną zmianę."
+          ],
+          [
+            "Okna są elementami strony",
+            "To webowy interfejs reagujący na normalne działania użytkownika."
+          ],
+          [
+            "Znajomy język sterowania",
+            "Otwieranie i zamykanie nie wymagają uczenia się wszystkiego od zera."
+          ]
+        ],
+        "aiBrief": "Zrób webowe środowisko z pulpitem, oknami, narzędziami i personalizacją. Ma przypominać osobny świat, ale działać jako strona.",
+        "aiComment": "Patrzę na to, czy pulpit daje coś poza tapetą. Okna i ustawienia muszą reagować. Sama ładna plansza byłaby prostsza — ale po co wtedy te wszystkie ikony?",
+        "galleryNotes": [
+          "Horizon Studio w demonstracyjnym środowisku.",
+          "Motyw zmienia wygląd pulpitu i okien.",
+          "Kolejny moment tej samej sesji personalizacji."
+        ],
+        "trailerCaptions": [
+          "Horizon Studio",
+          "Zmieniamy motyw",
+          "Pulpit w nowej odsłonie"
+        ]
       },
       "en": {
-        "eyebrow": "A desktop inside a browser tab",
-        "headline": "Open a page. Enter another world.",
-        "lead": "Horizon Web OS plays with familiar desktop conventions. Windows, settings and a distinctive visual environment take the place of a conventional website, all inside a browser tab.",
+        "eyebrow": "A web page with desktop ambitions",
+        "headline": "No operating system installation required.",
+        "lead": "Open a normal tab and find a desktop with windows and settings. Familiar conventions, a different interpretation and rather more ambition than a plain page.",
         "chapters": [
           [
             "A page becomes an environment",
@@ -419,7 +761,7 @@
           ],
           [
             "Many small rules, one desktop",
-            "Windows need visibility, position and focus management. Settings and interface events add more behaviour. What appears to be one coherent environment consists of many cooperating pieces of code. The actual excerpts below reveal a few of those pieces."
+            "Windows need visibility, position and focus management. Settings and interface events add more behaviour. What appears to be one coherent environment consists of many cooperating pieces of code. The excerpts below reveal a few of those pieces."
           ],
           [
             "Step inside",
@@ -432,7 +774,36 @@
           "Horizon Studio",
           "Visual themes"
         ],
-        "closing": "Step onto the desktop and look around."
+        "closing": "Step inside. See what opens.",
+        "author": "I like the reversal: you open a website and it behaves like its own environment. Open windows, change the look, explore a little. Your photo partition can relax.",
+        "bestTitle": "One desktop. Two different moods.",
+        "bestBody": "Horizon Studio switches between Amethyst and Ocean in the actual environment.",
+        "discoveries": [
+          [
+            "A visual studio",
+            "Themes change the character of the same desktop."
+          ],
+          [
+            "Windows are page elements",
+            "This is a web interface responding to your actions."
+          ],
+          [
+            "Familiar controls",
+            "Opening and closing do not need a new manual."
+          ]
+        ],
+        "aiBrief": "Build a browser desktop with windows, tools and personalisation. Give it the feeling of a separate environment while keeping it a website.",
+        "aiComment": "A desktop needs more than wallpaper. The windows and settings have to respond. Otherwise those icons are making rather big promises.",
+        "galleryNotes": [
+          "Horizon Studio in the demonstration environment.",
+          "A theme changes the desktop and windows.",
+          "Another moment from the same personalisation session."
+        ],
+        "trailerCaptions": [
+          "Horizon Studio",
+          "Changing the theme",
+          "A different desktop mood"
+        ]
       },
       "screenshots": [
         {
@@ -445,30 +816,34 @@
           "caption": "Ekran logowania",
           "captionEn": "Login screen"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "claudeos"
+      ],
+      "coverName": "Horizon Web OS"
     },
     "claudeos": {
       "clip": "desktop",
       "pl": {
-        "eyebrow": "Eksperyment z własnym pulpitem",
-        "headline": "Znajome okna. Całkiem własna interpretacja.",
-        "lead": "Pliki, notatnik, kalkulator i pulpit, po którym można się rozejrzeć. MójSystem / ClaudeOS bierze dobrze znany język komputera i składa z niego działający eksperyment w przeglądarce.",
+        "eyebrow": "Pulpit z kategorii: a czemu nie?",
+        "headline": "Kalkulator, pliki i małe komputerowe zamieszanie.",
+        "lead": "MójSystem / ClaudeOS bierze znajomy pulpit i składa go jeszcze raz w przeglądarce. Są narzędzia, okna i miejsce na trochę odkrywania. Takie „a zobaczmy, czy da się to zrobić” w działającej formie.",
         "chapters": [
           [
-            "Ciekawość zaczyna się od ikony",
-            "Pulpit obiecuje, że każda ikona prowadzi do czegoś konkretnego. W tym projekcie można otworzyć narzędzia i zobaczyć, jak współistnieją w jednym środowisku. Notatnik, pliki czy kalkulator są rozpoznawalne od pierwszego spojrzenia. Dzięki temu odbiorca może od razu przejść do odkrywania, zamiast uczyć się całkiem nowego sposobu nawigacji."
+            "Ikona obiecuje, że coś za nią jest",
+            "Notatnik, pliki, kalkulator — nazwy są znajome, więc można od razu zacząć klikać. Interfejs nie wymaga uczenia się wszystkiego od początku. Ciekawe jest to, czy kolejne narzędzia naprawdę tworzą wspólne środowisko. Jedna działająca ikona to początek. Kilka okien obok siebie robi już zupełnie inne wrażenie."
           ],
           [
-            "Okna muszą ze sobą współpracować",
-            "Otwarcie jednego narzędzia jest proste do pokazania. Ciekawiej robi się wtedy, gdy pojawia się następne, zmienia się aktywne okno i trzeba uporządkować przestrzeń. Nagranie pokazuje działanie kalkulatora, otwarcie plików i przesuwanie okna. To rzeczywista interakcja z aplikacją, a zdjęcia pozwalają zatrzymać jej poszczególne momenty."
+            "Otwarte okno chce być najważniejsze",
+            "Gdy pojawia się drugie narzędzie, trzeba ustalić, które jest aktywne i co dzieje się z resztą. Nagranie pokazuje tę codzienną komputerową choreografię: działanie w kalkulatorze, otwarcie plików i zmianę miejsca okna. Bez udawania zaawansowanej pracy. Po prostu kilka normalnych czynności, które mają działać razem."
           ],
           [
-            "Komputer zbudowany z elementów strony",
-            "Pod spodem nadal działa przeglądarka. Elementy interfejsu, obsługa zdarzeń i zarządzanie stanem tworzą wrażenie osobnego pulpitu. Nie jest to instalowany system operacyjny, lecz webowy eksperyment. Fragmenty źródeł pokazują prawdziwe instrukcje odpowiedzialne za jego części — z nazwą pliku i odnośnikiem do kodu."
+            "To nadal przeglądarka, tylko dostała przebranie",
+            "Okna są elementami interfejsu, a ich zachowaniem zarządza JavaScript. Fokus, kolejność i przywracanie narzędzi muszą mieć swoje reguły. Niżej jest oryginalny kod odpowiedzialny za część tej logiki. Widać, jak z kilku instrukcji robi się zachowanie, które znamy z normalnego pulpitu."
           ],
           [
-            "Sprawdź zwykłe rzeczy w niezwykłym miejscu",
-            "Po wejściu rozejrzyj się po ikonach, otwórz kilka narzędzi i sprawdź zachowanie okien. Najciekawsza jest suma małych interakcji: rachunek w kalkulatorze, zmiana aktywnego programu, przesunięcie elementu. Zwiastun i galeria pokazują, czego można się spodziewać, ale właściwy eksperyment zaczyna się po uruchomieniu."
+            "Sprawdź, czy ręka sama wie, gdzie kliknąć",
+            "Otwórz narzędzie, potem następne, przesuń okno i zobacz, jak zmienia się aktywny program. W tym projekcie przyjemność jest właśnie w małych reakcjach. Nie trzeba tworzyć wielkiego dokumentu. Wystarczy sprawdzić, czy ten przeglądarkowy komputer potrafi przez chwilę przekonać do swojego pomysłu."
           ]
         ],
         "features": [
@@ -477,12 +852,41 @@
           "Kalkulator",
           "Ruchome okna"
         ],
-        "closing": "Otwórz kilka okien i poznaj ten eksperyment."
+        "closing": "Otwórz okno. Potem drugie. Wiesz, jak to idzie.",
+        "author": "Najbardziej lubię tu zwykłe czynności w trochę niezwykłym miejscu. Otwieram kalkulator, obok pliki, przesuwam okno — i nagle strona zaczyna przypominać komputer. Prawdziwego systemu tym nie zastępuję. Bawię się tym, jak daleko można pociągnąć sam interfejs.",
+        "bestTitle": "Kalkulator liczy, pliki się otwierają, okno wędruje",
+        "bestBody": "W pokazie wpisuję działanie 7 × 8, otwieram pliki i przesuwam okno. Proste czynności, które razem pokazują charakter całego pulpitu.",
+        "discoveries": [
+          [
+            "Aktywne okno trafia na wierzch",
+            "W źródłach widać zmianę kolejności i oznaczenia nieaktywnych okien."
+          ],
+          [
+            "Nie każde narzędzie otwiera się w nieskończoność",
+            "Obsługa pojedynczej instancji pozwala wrócić do już istniejącego okna."
+          ],
+          [
+            "Małe narzędzia tworzą większą całość",
+            "Kalkulator i pliki stają się ciekawsze, kiedy korzystasz z nich obok siebie."
+          ]
+        ],
+        "aiBrief": "Zbuduj przeglądarkowy pulpit z prostymi narzędziami, ruchomymi oknami i wspólnym sposobem obsługi.",
+        "aiComment": "Najważniejsze, żeby zwykłe klikanie nie rozbijało iluzji po dwóch sekundach. Otwieram okno i oczekuję okna. Niby niewiele, a już jest co programować.",
+        "galleryNotes": [
+          "Narzędzie na uruchomionym pulpicie demonstracyjnym.",
+          "Kalkulator i praca z oknami w tej samej sesji.",
+          "Dalszy moment pokazu: środowisko reaguje na otwieranie i przesuwanie."
+        ],
+        "trailerCaptions": [
+          "7 razy 8",
+          "Otwieramy pliki",
+          "Przesuwamy okno"
+        ]
       },
       "en": {
-        "eyebrow": "An experiment with a personal desktop",
-        "headline": "Familiar windows. A different interpretation.",
-        "lead": "Files, a notepad, a calculator and a desktop to explore. ClaudeOS brings familiar computer conventions together in a working browser experiment.",
+        "eyebrow": "A desktop from the “why not?” department",
+        "headline": "Files, a calculator and a little desktop chaos.",
+        "lead": "ClaudeOS rebuilds familiar desktop ideas inside a browser. Tools, windows and a reason to explore: a working version of “let us see if this is possible”.",
         "chapters": [
           [
             "An icon invites curiosity",
@@ -507,7 +911,36 @@
           "Calculator",
           "Movable windows"
         ],
-        "closing": "Open a few windows and explore the experiment."
+        "closing": "Open a window. Then another. You know how it goes.",
+        "author": "Ordinary actions in an unusual place are the fun part. A calculator here, files there, move a window, and the page starts feeling like a computer. I am exploring the interface, not replacing an operating system.",
+        "bestTitle": "Calculate, open files, move the window.",
+        "bestBody": "The demonstration enters 7 × 8, opens files and drags a window. Small actions reveal the environment.",
+        "discoveries": [
+          [
+            "The active window comes forward",
+            "Focus changes both order and visual state."
+          ],
+          [
+            "Some tools reuse their window",
+            "Single-instance handling restores an existing window."
+          ],
+          [
+            "Small tools make a bigger environment",
+            "Files and a calculator get more interesting side by side."
+          ]
+        ],
+        "aiBrief": "Build a browser desktop with small tools, movable windows and a consistent way to use them.",
+        "aiComment": "Ordinary clicks should not break the illusion immediately. I open a window and expect a window. A small expectation, with quite a bit of code behind it.",
+        "galleryNotes": [
+          "A tool on the running demonstration desktop.",
+          "Calculator use and window interaction in the same session.",
+          "Later in the demonstration: opening and moving windows."
+        ],
+        "trailerCaptions": [
+          "7 times 8",
+          "Opening files",
+          "Moving a window"
+        ]
       },
       "screenshots": [
         {
@@ -515,30 +948,34 @@
           "caption": "Pulpit po uruchomieniu",
           "captionEn": "The running desktop"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "systemos_web"
+      ],
+      "coverName": "MójSystem / ClaudeOS"
     },
     "pip-angielski": {
       "clip": "pip",
       "pl": {
-        "eyebrow": "Nauka przez odkrywanie",
-        "headline": "Angielski zaczyna się od zabawy.",
-        "lead": "Pip łączy język z kolorowym światem małych aktywności. Zamiast zaczynać od długiej listy reguł, można wejść do gry, odkrywać elementy i wracać do słów w innym kontekście.",
+        "eyebrow": "Angielski bez miny jak przed kartkówką",
+        "headline": "Odkryj kartę. Słówko przyjdzie przy okazji.",
+        "lead": "Pip łączy angielski z małymi grami i kolorowym światem. Najpierw jest coś do zrobienia: odkryć, dopasować, zapamiętać. Język nie stoi w drzwiach z dziennikiem i nie pyta od razu o wszystkie czasy.",
         "chapters": [
           [
-            "Mała aktywność daje powód, żeby wrócić",
-            "Zadanie w grze jest konkretne: wybierz, dopasuj, zapamiętaj. Język pojawia się przy okazji działania i staje się częścią zabawy. W Pip interfejs pomaga przechodzić między aktywnościami, a kolor i ilustracje budują przyjazny charakter. To inny punkt wyjścia niż osobista lista słówek: najpierw ciekawość, potem kolejne odkrycie."
+            "Najpierw dajmy powód, żeby kliknąć",
+            "W małej grze zadanie jest jasne: wybierz, odkryj, dopasuj. Słówko pojawia się w kontekście działania. Kolor i ilustracje pomagają wejść w ten świat bez poczucia, że właśnie zaczyna się sprawdzian. Można się pomylić, wrócić i spróbować jeszcze raz. Tak po prostu."
           ],
           [
-            "Memory pokazuje charakter projektu",
-            "Nagranie skupia się na odkrywaniu kart. Zasada jest znajoma, więc można szybko zrozumieć scenariusz i skupić się na reakcji aplikacji. Galeria pokazuje kilka chwil rzeczywistej zabawy. Zdjęcia nie są makietami: pochodzą z działającej wersji i pozwalają przyjrzeć się układowi kart oraz elementom sterowania."
+            "Memory nie potrzebuje wielkiego wstępu",
+            "Odkrywanie kart jest znajome, więc odbiorca szybko łapie zasady. Potem liczy się reakcja aplikacji: co zostaje odkryte, kiedy sprawdzana jest para i co można wybrać dalej. Na filmie i kadrach jest rzeczywista zabawa. Nic nie udaje kliknięcia, które ma dopiero kiedyś powstać."
           ],
           [
-            "Prosta zabawa potrzebuje jasnych reguł",
-            "Gra pamięciowa musi wiedzieć, które elementy są odkryte, kiedy sprawdzić dopasowanie i co pokazać po kolejnym wyborze. Takie zależności najlepiej widać w źródłach. Zamieszczone niżej fragmenty pochodzą z projektu i pozwalają zajrzeć pod kolorowy interfejs, bez udawania, że sam wygląd jest całą aplikacją."
+            "Kolorowe karty mają całkiem konkretne zasady",
+            "W kodzie trzeba pamiętać stan odkrytych kart, zablokować niektóre ruchy i sprawdzić dopasowanie. Jest też losowanie kolejności. Z zewnątrz to lekka zabawa, ale pod spodem nie wystarczy napisać „niech się dzieje”. Niżej pokazuję kawałki implementacji, które nadają temu porządek."
           ],
           [
-            "Wybierz aktywność i sprawdź reakcję",
-            "Po uruchomieniu warto zajrzeć do Memory i wypróbować kilka kart. Potem można rozejrzeć się po pozostałych dostępnych aktywnościach. Zwiastun jest krótkim zaproszeniem, a pełne nagranie pokazuje konkretną sekwencję działań. Własne kliknięcia najlepiej ujawniają rytm i sposób prowadzenia użytkownika."
+            "Sprawdź, co zapamiętasz po kilku kartach",
+            "Po uruchomieniu możesz zajrzeć do Memory i wybrać kilka elementów. Potem rozejrzeć się po innych dostępnych aktywnościach. Zwiastun tylko otwiera drzwi. Najważniejsza jest własna próba i to, czy po jednej rundzie ma się ochotę kliknąć jeszcze raz. Oczywiście tylko raz."
           ]
         ],
         "features": [
@@ -547,12 +984,41 @@
           "Kolorowy interfejs",
           "Krótkie aktywności"
         ],
-        "closing": "Odkryj pierwszą kartę i zobacz, co będzie dalej."
+        "closing": "Dobra, odkryjmy jeszcze jedną kartę.",
+        "author": "W Pip chodzi mi o ciekawość. Najpierw chcę zobaczyć, co kryje karta, a dopiero potem orientuję się, że po drodze pojawiło się słowo. Taki kierunek podoba mi się znacznie bardziej niż wielka lista do wykucia na wejściu.",
+        "bestTitle": "Jeszcze ta karta. Może tutaj jest para?",
+        "bestBody": "Nagranie pokazuje prawdziwą rundę Memory i odkrywanie kolejnych elementów. Znajome zasady pozwalają od razu skupić się na zabawie.",
+        "discoveries": [
+          [
+            "Losowa kolejność robi robotę",
+            "Karty nie muszą czekać za każdym razem w tych samych miejscach."
+          ],
+          [
+            "Podczas sprawdzania pary są zasady",
+            "Nie każde kliknięcie powinno od razu odkrywać następny element."
+          ],
+          [
+            "Język jest częścią działania",
+            "Słowa spotykasz przy okazji aktywności, zamiast zaczynać od samej listy."
+          ]
+        ],
+        "aiBrief": "Zbuduj przyjazną apkę do angielskiego dla dzieci: krótkie aktywności, kolorowe elementy i nauka przez zabawę.",
+        "aiComment": "Interesuje mnie, czy zabawa daje powód do następnego kliknięcia. Same słówka z kolorowym tłem to jeszcze nie gra. Karty muszą mieć zasady, a aplikacja reagować.",
+        "galleryNotes": [
+          "Memory podczas rzeczywistej demonstracji.",
+          "Kolejne odkryte elementy pokazują stan rozgrywki.",
+          "Następny moment tej samej rundy. Można porównać, co pozostało na planszy."
+        ],
+        "trailerCaptions": [
+          "Pierwsze odkryte karty",
+          "Szukamy pary",
+          "Jeszcze jedno odkrycie"
+        ]
       },
       "en": {
-        "eyebrow": "Learning through discovery",
-        "headline": "English starts with play.",
-        "lead": "Pip brings language into a colourful collection of small activities. Start with a game, discover its elements and encounter words through interaction.",
+        "eyebrow": "English without the surprise-test face",
+        "headline": "Turn a card. Meet a word along the way.",
+        "lead": "Small games bring English into a colourful world. There is something to discover, match and remember before anyone starts listing grammar rules at the door.",
         "chapters": [
           [
             "A small activity invites another try",
@@ -564,7 +1030,7 @@
           ],
           [
             "Simple play needs clear rules",
-            "A memory game needs to track open cards, check matches and respond to another choice. The actual source excerpts provide a look beneath the colourful interface and show part of that implementation."
+            "A memory game needs to track open cards, check matches and respond to another choice. The code below provide a look beneath the colourful interface and show part of that implementation."
           ],
           [
             "Choose an activity",
@@ -577,7 +1043,36 @@
           "Colourful interface",
           "Small activities"
         ],
-        "closing": "Turn over the first card and see what happens next."
+        "closing": "All right. Just one more card.",
+        "author": "Curiosity comes first for me here. I want to see the card, and a word arrives along the way. I like that direction much more than a huge list to memorise before starting.",
+        "bestTitle": "One more card. Maybe the match is here?",
+        "bestBody": "Actual Memory play with successive cards being revealed. Familiar rules let you get straight to the activity.",
+        "discoveries": [
+          [
+            "Shuffle changes the round",
+            "Cards do not need to occupy the same positions every time."
+          ],
+          [
+            "Pair checks need rules",
+            "Not every click should reveal another card immediately."
+          ],
+          [
+            "Words join the activity",
+            "Language becomes part of doing something."
+          ]
+        ],
+        "aiBrief": "Build a friendly children’s English app with short activities, colourful elements and learning through play.",
+        "aiComment": "A game needs a reason for the next click. Words on a colourful background are only a start; the cards need rules and the app needs to respond.",
+        "galleryNotes": [
+          "Memory during the actual demonstration.",
+          "More cards reveal the state of the round.",
+          "Another moment from the same round. Compare the board."
+        ],
+        "trailerCaptions": [
+          "The first cards",
+          "Looking for a pair",
+          "One more card"
+        ]
       },
       "screenshots": [
         {
@@ -585,7 +1080,12 @@
           "caption": "Gra Memory",
           "captionEn": "Memory game"
         }
-      ]
+      ],
+      "relatedRepos": [
+        "muzyczne-klocki",
+        "angielski"
+      ],
+      "coverName": "Pip"
     }
   }
 };});

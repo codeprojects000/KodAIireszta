@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "repos": {
+    "finanse-": {
+      "updated": "2026-11-16T15:51:24Z",
+      "createdAt": "2026-11-16T15:48:03Z",
+      "entries": [
+        {
+          "sha": "854e9f0ee72e2ec89696c08db27c1326202b20f1",
+          "date": "2026-11-16T15:48:05Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/finanse-/commit/854e9f0ee72e2ec89696c08db27c1326202b20f1"
+        },
+        {
+          "sha": "7dc42f579f99df2a26b151d3b893f80b2e72dfcc",
+          "date": "2026-11-16T15:50:33Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/finanse-/commit/7dc42f579f99df2a26b151d3b893f80b2e72dfcc"
+        },
+        {
+          "sha": "410db0a7e2d7368fd4475f8ccfa179164664b10f",
+          "date": "2026-11-16T15:51:12Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/finanse-/commit/410db0a7e2d7368fd4475f8ccfa179164664b10f"
+        }
+      ]
+    },
+    "muzyczne-klocki": {
+      "updated": "2026-11-16T15:47:35Z",
+      "createdAt": "2026-11-16T15:47:04Z",
+      "entries": [
+        {
+          "sha": "32ef4d08d74f15ebfd696a899bd44c791bbd7b50",
+          "date": "2026-11-16T15:47:06Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/muzyczne-klocki/commit/32ef4d08d74f15ebfd696a899bd44c791bbd7b50"
+        },
+        {
+          "sha": "469106a008a0163b29c550ec3a6797edae6a91f1",
+          "date": "2026-11-16T15:47:31Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/muzyczne-klocki/commit/469106a008a0163b29c550ec3a6797edae6a91f1"
+        }
+      ]
+    },
+    "angielski": {
+      "updated": "2026-11-16T15:44:39Z",
+      "createdAt": "2026-11-16T15:44:02Z",
+      "entries": [
+        {
+          "sha": "0008ae830cf7b89fa3ec0cd626d02ea2ca92a809",
+          "date": "2026-11-16T15:44:04Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/angielski/commit/0008ae830cf7b89fa3ec0cd626d02ea2ca92a809"
+        },
+        {
+          "sha": "17d0c82fe3eaa00b68faed260d18dec8d128c4c5",
+          "date": "2026-11-16T15:44:36Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/angielski/commit/17d0c82fe3eaa00b68faed260d18dec8d128c4c5"
+        }
+      ]
+    },
+    "gra_skoczek": {
+      "updated": "2026-11-16T15:10:08Z",
+      "createdAt": "2026-11-16T15:08:28Z",
+      "entries": [
+        {
+          "sha": "dde456f9145977ee15c449d4df1d5d7a46f9074b",
+          "date": "2026-11-16T15:08:30Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/gra_skoczek/commit/dde456f9145977ee15c449d4df1d5d7a46f9074b"
+        },
+        {
+          "sha": "c658d6cd17958ae4355ce069ef545b58e0f4dbb8",
+          "date": "2026-11-16T15:10:04Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/gra_skoczek/commit/c658d6cd17958ae4355ce069ef545b58e0f4dbb8"
+        },
+        {
+          "sha": "b1ba11c95ed9436ccdba62475038c7e9b8eee92a",
+          "date": "2026-12-08T23:42:46Z",
+          "title": "Add workflow to notify portal after deployment",
+          "url": "https://github.com/codeprojects000/gra_skoczek/commit/b1ba11c95ed9436ccdba62475038c7e9b8eee92a"
+        }
+      ]
+    },
+    "kalorie": {
+      "updated": "2026-11-16T15:46:22Z",
+      "createdAt": "2026-11-16T15:45:13Z",
+      "entries": [
+        {
+          "sha": "ee32ac155258b29ad82b7a9ce98592b16318770b",
+          "date": "2026-11-16T15:46:19Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/kalorie/commit/ee32ac155258b29ad82b7a9ce98592b16318770b"
+        }
+      ]
+    },
+    "systemos_web": {
+      "updated": "2026-11-16T16:15:18Z",
+      "createdAt": "2026-11-16T16:10:38Z",
+      "entries": [
+        {
+          "sha": "6fd3d4db252db4747e119896698bac9dd8dfb308",
+          "date": "2026-11-16T16:10:40Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/systemOS_web/commit/6fd3d4db252db4747e119896698bac9dd8dfb308"
+        },
+        {
+          "sha": "35cfc55c685c3f6a33f54ef8ce4fc26c9035f579",
+          "date": "2026-11-16T16:15:12Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/systemOS_web/commit/35cfc55c685c3f6a33f54ef8ce4fc26c9035f579"
+        }
+      ]
+    },
+    "claudeos": {
+      "updated": "2026-11-16T18:01:18Z",
+      "createdAt": "2026-11-16T18:00:48Z",
+      "entries": [
+        {
+          "sha": "9c2148125cdc2abf30c26f55fd42255d6f356bdf",
+          "date": "2026-11-16T18:00:50Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/ClaudeOS/commit/9c2148125cdc2abf30c26f55fd42255d6f356bdf"
+        },
+        {
+          "sha": "2ec14cc6da6931ca53d56f6731d8bc645bf62861",
+          "date": "2026-11-16T18:01:16Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/ClaudeOS/commit/2ec14cc6da6931ca53d56f6731d8bc645bf62861"
+        }
+      ]
+    },
+    "pip-angielski": {
+      "updated": "2026-11-27T16:03:06Z",
+      "createdAt": "2026-11-27T16:01:37Z",
+      "entries": [
+        {
+          "sha": "4e3ef0721d0607b3dc927cf741912123bb8f04f2",
+          "date": "2026-11-27T16:01:39Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/pip-angielski/commit/4e3ef0721d0607b3dc927cf741912123bb8f04f2"
+        },
+        {
+          "sha": "64a451598333a08a5d0ed5885236deefd5b1ed50",
+          "date": "2026-11-27T16:03:03Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/pip-angielski/commit/64a451598333a08a5d0ed5885236deefd5b1ed50"
+        }
+      ]
+    }
+  }
+}
