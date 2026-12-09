@@ -24,6 +24,18 @@
       "capturedAt": "2026-12-08T23:44:35.137Z",
       "deployedSha": "b1ba11c95ed9436ccdba62475038c7e9b8eee92a",
       "previousSrc": "assets/live-previews/auto-6772615f736b6f637a656b-27ac6c05c13497cc.mp4"
+    },
+    "kalorie": {
+      "fingerprint": "7821783195ea0b00",
+      "capturedAt": "2026-12-09T00:51:41.588Z",
+      "deployedSha": "",
+      "previousSrc": null
+    },
+    "systemos_web": {
+      "fingerprint": "525e579c43abee68",
+      "capturedAt": "2026-12-09T00:51:41.588Z",
+      "deployedSha": "",
+      "previousSrc": null
     }
   }
 }

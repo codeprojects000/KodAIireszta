@@ -282,7 +282,12 @@
           "details": "prosta apka kroki i kalorie"
         }
       },
-      "portalHidden": false
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-6b616c6f726965-ac00653e1a81186a.mp4",
+        "recordedAt": "2026-12-09T00:51:41.588Z"
+      }
     },
     {
       "id": "github-73797374656d6f735f776562",
@@ -339,7 +344,12 @@
           ]
         }
       },
-      "portalHidden": false
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-73797374656d6f735f776562-06264c97f6e9809a.mp4",
+        "recordedAt": "2026-12-09T00:51:41.588Z"
+      }
     },
     {
       "id": "github-636c617564656f73",
@@ -919,7 +929,12 @@
         "linkLabel": "Open Krok & Kcal",
         "githubUpdatedAt": "2026-11-16T15:46:22Z",
         "githubDefaultBranch": "main",
-        "portalHidden": false
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-6b616c6f726965-ac00653e1a81186a.mp4",
+          "recordedAt": "2026-12-09T00:51:41.588Z"
+        }
       },
       {
         "id": "github-73797374656d6f735f776562",
@@ -947,7 +962,12 @@
         "linkLabel": "Open Horizon",
         "githubUpdatedAt": "2026-11-16T16:15:18Z",
         "githubDefaultBranch": "main",
-        "portalHidden": false
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-73797374656d6f735f776562-06264c97f6e9809a.mp4",
+          "recordedAt": "2026-12-09T00:51:41.588Z"
+        }
       },
       {
         "id": "github-636c617564656f73",

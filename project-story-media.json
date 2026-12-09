@@ -2,63 +2,63 @@
   "version": 1,
   "repos": {
     "finanse-": {
-      "fingerprint": "c39f8b8b5e67e1a2",
-      "source": "assets/live-previews/finance.mp4",
-      "trailer": "assets/project-stories/finance-c39f8b8b5e67e1a2-trailer.mp4",
+      "fingerprint": "c666a85877f7dd2f",
+      "source": "assets/live-previews/auto-66696e616e73652d-a6ea2d62cd6a3a88.mp4",
+      "trailer": "assets/project-stories/finance-c666a85877f7dd2f-trailer.mp4",
       "frames": [
-        "assets/project-stories/finance-c39f8b8b5e67e1a2-1.jpg",
-        "assets/project-stories/finance-c39f8b8b5e67e1a2-2.jpg",
-        "assets/project-stories/finance-c39f8b8b5e67e1a2-3.jpg"
+        "assets/project-stories/finance-c666a85877f7dd2f-1.jpg",
+        "assets/project-stories/finance-c666a85877f7dd2f-2.jpg",
+        "assets/project-stories/finance-c666a85877f7dd2f-3.jpg"
       ]
     },
     "muzyczne-klocki": {
-      "fingerprint": "6d0ef4b847bb70bb",
-      "source": "assets/live-previews/music.mp4",
-      "trailer": "assets/project-stories/music-6d0ef4b847bb70bb-trailer.mp4",
+      "fingerprint": "bb488fa6eb95716e",
+      "source": "assets/live-previews/auto-6d757a79637a6e652d6b6c6f636b69-883a9b00f1199e5c.mp4",
+      "trailer": "assets/project-stories/music-bb488fa6eb95716e-trailer.mp4",
       "frames": [
-        "assets/project-stories/music-6d0ef4b847bb70bb-1.jpg",
-        "assets/project-stories/music-6d0ef4b847bb70bb-2.jpg",
-        "assets/project-stories/music-6d0ef4b847bb70bb-3.jpg"
+        "assets/project-stories/music-bb488fa6eb95716e-1.jpg",
+        "assets/project-stories/music-bb488fa6eb95716e-2.jpg",
+        "assets/project-stories/music-bb488fa6eb95716e-3.jpg"
       ]
     },
     "angielski": {
-      "fingerprint": "c7ea7113f142845c",
-      "source": "assets/live-previews/english.mp4",
-      "trailer": "assets/project-stories/english-c7ea7113f142845c-trailer.mp4",
+      "fingerprint": "688db8ff42ee5b52",
+      "source": "assets/live-previews/auto-616e6769656c736b69-1bf7f9a451106f6a.mp4",
+      "trailer": "assets/project-stories/english-688db8ff42ee5b52-trailer.mp4",
       "frames": [
-        "assets/project-stories/english-c7ea7113f142845c-1.jpg",
-        "assets/project-stories/english-c7ea7113f142845c-2.jpg",
-        "assets/project-stories/english-c7ea7113f142845c-3.jpg"
+        "assets/project-stories/english-688db8ff42ee5b52-1.jpg",
+        "assets/project-stories/english-688db8ff42ee5b52-2.jpg",
+        "assets/project-stories/english-688db8ff42ee5b52-3.jpg"
       ]
     },
     "gra_skoczek": {
-      "fingerprint": "d6d818d9b98bf27d",
-      "source": "assets/live-previews/jumper.mp4",
-      "trailer": "assets/project-stories/jumper-d6d818d9b98bf27d-trailer.mp4",
+      "fingerprint": "775f7a6f4166cd1e",
+      "source": "assets/live-previews/auto-6772615f736b6f637a656b-4e3a94d2b7a39d25.mp4",
+      "trailer": "assets/project-stories/jumper-775f7a6f4166cd1e-trailer.mp4",
       "frames": [
-        "assets/project-stories/jumper-d6d818d9b98bf27d-1.jpg",
-        "assets/project-stories/jumper-d6d818d9b98bf27d-2.jpg",
-        "assets/project-stories/jumper-d6d818d9b98bf27d-3.jpg"
+        "assets/project-stories/jumper-775f7a6f4166cd1e-1.jpg",
+        "assets/project-stories/jumper-775f7a6f4166cd1e-2.jpg",
+        "assets/project-stories/jumper-775f7a6f4166cd1e-3.jpg"
       ]
     },
     "kalorie": {
-      "fingerprint": "ddcfb5c5b224b1b8",
-      "source": "assets/live-previews/calories.mp4",
-      "trailer": "assets/project-stories/calories-ddcfb5c5b224b1b8-trailer.mp4",
+      "fingerprint": "297c2ab3e07ca071",
+      "source": "assets/live-previews/auto-6b616c6f726965-ac00653e1a81186a.mp4",
+      "trailer": "assets/project-stories/calories-297c2ab3e07ca071-trailer.mp4",
       "frames": [
-        "assets/project-stories/calories-ddcfb5c5b224b1b8-1.jpg",
-        "assets/project-stories/calories-ddcfb5c5b224b1b8-2.jpg",
-        "assets/project-stories/calories-ddcfb5c5b224b1b8-3.jpg"
+        "assets/project-stories/calories-297c2ab3e07ca071-1.jpg",
+        "assets/project-stories/calories-297c2ab3e07ca071-2.jpg",
+        "assets/project-stories/calories-297c2ab3e07ca071-3.jpg"
       ]
     },
     "systemos_web": {
-      "fingerprint": "2bbc36f2210e597a",
-      "source": "assets/live-previews/horizon.mp4",
-      "trailer": "assets/project-stories/horizon-2bbc36f2210e597a-trailer.mp4",
+      "fingerprint": "0bfaf034d7c547c8",
+      "source": "assets/live-previews/auto-73797374656d6f735f776562-06264c97f6e9809a.mp4",
+      "trailer": "assets/project-stories/horizon-0bfaf034d7c547c8-trailer.mp4",
       "frames": [
-        "assets/project-stories/horizon-2bbc36f2210e597a-1.jpg",
-        "assets/project-stories/horizon-2bbc36f2210e597a-2.jpg",
-        "assets/project-stories/horizon-2bbc36f2210e597a-3.jpg"
+        "assets/project-stories/horizon-0bfaf034d7c547c8-1.jpg",
+        "assets/project-stories/horizon-0bfaf034d7c547c8-2.jpg",
+        "assets/project-stories/horizon-0bfaf034d7c547c8-3.jpg"
       ]
     },
     "claudeos": {
