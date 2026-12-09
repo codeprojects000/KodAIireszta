@@ -36,6 +36,18 @@
       "capturedAt": "2026-12-09T00:51:41.588Z",
       "deployedSha": "",
       "previousSrc": null
+    },
+    "claudeos": {
+      "fingerprint": "2651cae1e2ac9d32",
+      "capturedAt": "2026-12-09T00:54:38.569Z",
+      "deployedSha": "",
+      "previousSrc": null
+    },
+    "pip-angielski": {
+      "fingerprint": "d4749158a5f1968d",
+      "capturedAt": "2026-12-09T00:54:38.569Z",
+      "deployedSha": "",
+      "previousSrc": null
     }
   }
 }

@@ -62,23 +62,23 @@
       ]
     },
     "claudeos": {
-      "fingerprint": "3867a39dc2b58885",
-      "source": "assets/live-previews/desktop.mp4",
-      "trailer": "assets/project-stories/desktop-3867a39dc2b58885-trailer.mp4",
+      "fingerprint": "f02f39fef1964972",
+      "source": "assets/live-previews/auto-636c617564656f73-551bb2ff5c8c2627.mp4",
+      "trailer": "assets/project-stories/desktop-f02f39fef1964972-trailer.mp4",
       "frames": [
-        "assets/project-stories/desktop-3867a39dc2b58885-1.jpg",
-        "assets/project-stories/desktop-3867a39dc2b58885-2.jpg",
-        "assets/project-stories/desktop-3867a39dc2b58885-3.jpg"
+        "assets/project-stories/desktop-f02f39fef1964972-1.jpg",
+        "assets/project-stories/desktop-f02f39fef1964972-2.jpg",
+        "assets/project-stories/desktop-f02f39fef1964972-3.jpg"
       ]
     },
     "pip-angielski": {
-      "fingerprint": "88c4c9e77c710138",
-      "source": "assets/live-previews/pip.mp4",
-      "trailer": "assets/project-stories/pip-88c4c9e77c710138-trailer.mp4",
+      "fingerprint": "c0432b3036cbef12",
+      "source": "assets/live-previews/auto-7069702d616e6769656c736b69-5cbd74fc667b3b28.mp4",
+      "trailer": "assets/project-stories/pip-c0432b3036cbef12-trailer.mp4",
       "frames": [
-        "assets/project-stories/pip-88c4c9e77c710138-1.jpg",
-        "assets/project-stories/pip-88c4c9e77c710138-2.jpg",
-        "assets/project-stories/pip-88c4c9e77c710138-3.jpg"
+        "assets/project-stories/pip-c0432b3036cbef12-1.jpg",
+        "assets/project-stories/pip-c0432b3036cbef12-2.jpg",
+        "assets/project-stories/pip-c0432b3036cbef12-3.jpg"
       ]
     }
   }

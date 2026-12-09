@@ -411,7 +411,12 @@
           ]
         }
       },
-      "portalHidden": false
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-636c617564656f73-551bb2ff5c8c2627.mp4",
+        "recordedAt": "2026-12-09T00:54:38.569Z"
+      }
     },
     {
       "id": "github-7069702d616e6769656c736b69",
@@ -476,7 +481,12 @@
       "linkLabel": "Uruchom Pip uczy angielskiego 🐥",
       "githubUpdatedAt": "2026-11-27T16:03:06Z",
       "githubDefaultBranch": "main",
-      "portalHidden": false
+      "portalHidden": false,
+      "previewVideo": {
+        "version": 1,
+        "src": "assets/live-previews/auto-7069702d616e6769656c736b69-5cbd74fc667b3b28.mp4",
+        "recordedAt": "2026-12-09T00:54:38.569Z"
+      }
     },
     {
       "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
@@ -995,7 +1005,12 @@
         "linkLabel": "Open Mój System",
         "githubUpdatedAt": "2026-11-16T18:01:18Z",
         "githubDefaultBranch": "main",
-        "portalHidden": false
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-636c617564656f73-551bb2ff5c8c2627.mp4",
+          "recordedAt": "2026-12-09T00:54:38.569Z"
+        }
       },
       {
         "id": "github-7069702d616e6769656c736b69",
@@ -1041,7 +1056,12 @@
         "linkLabel": "Open Pip uczy angielskiego 🐥",
         "githubUpdatedAt": "2026-11-27T16:03:06Z",
         "githubDefaultBranch": "main",
-        "portalHidden": false
+        "portalHidden": false,
+        "previewVideo": {
+          "version": 1,
+          "src": "assets/live-previews/auto-7069702d616e6769656c736b69-5cbd74fc667b3b28.mp4",
+          "recordedAt": "2026-12-09T00:54:38.569Z"
+        }
       },
       {
         "id": "github-6b6f642d61692d692d7265737a74612d73747564696f",
