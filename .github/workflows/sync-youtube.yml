@@ -115,6 +115,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/collect-story-sources.cjs
+      - name: Collect factual project history
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/collect-story-history.cjs
       - name: Prepare project story trailers and stills
         continue-on-error: true
         run: node scripts/build-story-media.cjs
@@ -128,7 +133,7 @@ jobs:
         run: node scripts/build-site.cjs
       - name: Save generated content, visibility and previews
         run: |
-          for file in content.json content.js assets project-story-media.json project-story-sources.json portal-admin.config.json automation/capture-state.json automation/live-preview-state.json automation/health-last-good.json health.json; do
+          for file in content.json content.js assets project-story-media.json project-story-sources.json project-story-history.json portal-admin.config.json automation/capture-state.json automation/live-preview-state.json automation/health-last-good.json health.json; do
             if test -e "$file"; then git add -A -- "$file"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
