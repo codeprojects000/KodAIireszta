@@ -553,6 +553,70 @@
       "githubUpdatedAt": "2026-12-08T19:56:00Z",
       "githubDefaultBranch": "main",
       "portalHidden": false
+    },
+    {
+      "id": "github-6b61692d656e67696e65",
+      "title": "KAI Game Engine 1.22",
+      "category": "Opublikowane",
+      "accent": "#39decf",
+      "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
+        }
+      ],
+      "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
+      "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/.",
+      "repositoryUrl": "https://github.com/codeprojects000/KAI-engine",
+      "autoImported": true,
+      "automation": {
+        "locks": {},
+        "generated": {
+          "title": "KAI Game Engine 1.22",
+          "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
+          "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/."
+        },
+        "sources": {
+          "about": true,
+          "readme": true,
+          "page": false
+        },
+        "readme": {
+          "title": "KAI Game Engine 1.22",
+          "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
+          "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/."
+        },
+        "page": {
+          "title": "KAI Game Engine 1.22",
+          "heading": "",
+          "description": "",
+          "paragraphs": [
+            "Dziesiątki gotowych pomysłów, światów i dodatków z obrazkami. Wybierz kafelek i buduj."
+          ]
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "448b31479502d305",
+          "capturedAt": "2026-12-11T11:59:28.206Z",
+          "files": [
+            "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+            "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-mobile.jpg",
+            "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-thumb.jpg"
+          ]
+        }
+      },
+      "url": "https://codeprojects000.github.io/KAI-engine/",
+      "linkLabel": "Uruchom KAI Game Engine 1.22",
+      "githubUpdatedAt": "2026-12-11T11:50:19Z",
+      "githubDefaultBranch": "main",
+      "portalHidden": false
     }
   ],
   "posts": [
@@ -1108,6 +1172,52 @@
         "githubUpdatedAt": "2026-12-08T19:56:00Z",
         "githubDefaultBranch": "main",
         "portalHidden": false
+      },
+      {
+        "id": "github-6b61692d656e67696e65",
+        "title": "KAI Game Engine 1.22",
+        "category": "Published",
+        "accent": "#39decf",
+        "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+        "gallery": [
+          {
+            "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
+          },
+          {
+            "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
+          }
+        ],
+        "description": "Explore “KAI Game Engine 1.22”, a project from my public GitHub profile.",
+        "details": "Open the app or browse its public source repository to find out more.",
+        "repositoryUrl": "https://github.com/codeprojects000/KAI-engine",
+        "autoImported": true,
+        "automation": {
+          "locks": {},
+          "generated": {
+            "title": "KAI Game Engine 1.22",
+            "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
+            "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/."
+          },
+          "sources": {
+            "about": true,
+            "readme": true,
+            "page": false
+          },
+          "readme": {
+            "title": "KAI Game Engine 1.22",
+            "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
+            "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/."
+          }
+        },
+        "url": "https://codeprojects000.github.io/KAI-engine/",
+        "linkLabel": "Open KAI Game Engine 1.22",
+        "githubUpdatedAt": "2026-12-11T11:50:19Z",
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       }
     ],
     "posts": [
@@ -1613,6 +1723,16 @@
       },
       {
         "src": "assets/github-projects/auto-6772615f736b6f637a656b-510db1c97e68a8dc-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
         "width": 1440
       }
     ]

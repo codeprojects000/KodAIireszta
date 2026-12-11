@@ -192,6 +192,30 @@
           "sha256": "2715b0b7644a891eec99fd715c6700d634416efec1a7aaab30dd057e064212ae"
         }
       ]
+    },
+    "kai-engine": {
+      "updated": "2026-12-11T11:50:19Z",
+      "commit": "7375452df62c6799eed4fff3b42db9cf1541e913",
+      "excerpts": [
+        {
+          "name": "__load",
+          "file": "index.html",
+          "line": 1373,
+          "endLine": 1385,
+          "code": "function __load(k) { if (!(k in __cache)) { if (!__defs[k]) throw new Error(\"Brak modułu \" + k); __cache[k] = __defs[k](); } return __cache[k]; }\n__defs[\"js/editor/app.js\"] = () => {\n// Główna logika edytora KAI: panele, inspektor, hierarchia, zasoby, teren, reguły, tryb gry.\n  const { openHub } = __load(\"js/editor/hub.js\");\n  const { playtest } = __load(\"js/shared/gen/bot.js\");\n  const { autoBalance } = __load(\"js/shared/auto-balance.js\");\n  const { OBJECT_TYPES, COMPONENTS, TRIGGERS, ACTIONS, PALETTE, QUALITY, PATTERNS, ENGINE_NAME, ENGINE_VERSION } = __load(\"js/shared/config.js\");\n  const { createProject, createObject, getObject, childrenOf, deleteObjects, duplicateObjects, groupObjects, normalizeProject, uid, collectWithDescendants } = __load(\"js/shared/project.js\");\n  const { regenerate, sculpt, paint, sampleHeight } = __load(\"js/shared/terrain.js\");\n  const { TRIGGER_TYPES, ACTION_TYPES } = __load(\"js/shared/rules.js\");\n  const { createGame } = __load(\"js/runtime/game.js\");\n  const { Viewport } = __load(\"js/editor/viewport.js\");\n  const { History } = __load(\"js/editor/history.js\");",
+          "sourceUrl": "https://github.com/codeprojects000/KAI-engine/blob/7375452df62c6799eed4fff3b42db9cf1541e913/index.html#L1373",
+          "sha256": "cebbee0d3889c5d8bcb3dc33e61a6ee1c2821892de7c086fe4d5ba49af1630ac"
+        },
+        {
+          "name": "icon",
+          "file": "index.html",
+          "line": 1430,
+          "endLine": 1430,
+          "code": "const icon = (name) => `<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">${ICONS[name] || ''}</svg>`;",
+          "sourceUrl": "https://github.com/codeprojects000/KAI-engine/blob/7375452df62c6799eed4fff3b42db9cf1541e913/index.html#L1430",
+          "sha256": "45aaebbe7a2712e69443bcf7c12fc9eae0b35e1ee093589fc30932a33ffe1ded"
+        }
+      ]
     }
   }
 }

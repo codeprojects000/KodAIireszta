@@ -174,6 +174,24 @@
           "url": "https://github.com/codeprojects000/kod-ai-i-reszta-studio/commit/b76141da1c3b75d7334eedbcfe944855e2a405c2"
         }
       ]
+    },
+    "kai-engine": {
+      "updated": "2026-12-11T11:50:19Z",
+      "createdAt": "2026-12-11T11:38:29Z",
+      "entries": [
+        {
+          "sha": "cd364796a116862ce6f13092fac70904b5bd4412",
+          "date": "2026-12-11T11:38:31Z",
+          "title": "Initial commit",
+          "url": "https://github.com/codeprojects000/KAI-engine/commit/cd364796a116862ce6f13092fac70904b5bd4412"
+        },
+        {
+          "sha": "7375452df62c6799eed4fff3b42db9cf1541e913",
+          "date": "2026-12-11T11:50:16Z",
+          "title": "Add files via upload",
+          "url": "https://github.com/codeprojects000/KAI-engine/commit/7375452df62c6799eed4fff3b42db9cf1541e913"
+        }
+      ]
     }
   }
 }
