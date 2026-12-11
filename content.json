@@ -556,18 +556,18 @@
     },
     {
       "id": "github-6b61692d656e67696e65",
-      "title": "KAI Game Engine 1.22",
+      "title": "KAI Game Engine 1.23",
       "category": "Opublikowane",
       "accent": "#39decf",
-      "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+      "image": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+          "image": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
           "caption": "Widok komputerowy",
           "captionEn": "Desktop view"
         },
         {
-          "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-mobile.jpg",
+          "image": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-mobile.jpg",
           "caption": "Widok telefonu",
           "captionEn": "Phone view"
         }
@@ -582,9 +582,9 @@
           "details": true
         },
         "generated": {
-          "title": "KAI Game Engine 1.22",
-          "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
-          "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/."
+          "title": "KAI Game Engine 1.23",
+          "description": "Darmowy kreator i silnik gier 3D w przeglądarce. Od pomysłu na świat do własnej gry — wybierz gotowy scenariusz, dostosuj otoczenie i przetestuj rozgrywkę.",
+          "details": "KAI Game Engine 1.22 — bezpłatny projekt Kod, AI i reszta. Wymaga przeglądarki i internetu do załadowania Three.js."
         },
         "sources": {
           "about": true,
@@ -592,12 +592,12 @@
           "page": true
         },
         "readme": {
-          "title": "KAI Game Engine 1.22",
-          "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
-          "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/."
+          "title": "KAI Game Engine 1.23",
+          "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik HTML: index.html (z intro KAI Engine). Pozostałe pliki są dodatkami: instalacja jako aplikacja i praca offline.",
+          "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik HTML: index.html (z intro KAI Engine). Pozostałe pliki są dodatkami: instalacja jako aplikacja i praca offline.\n\n• Kreator gier: wybierasz pomysł, a KAI buduje całą grę (teren, wrogowie, mieszkańcy z rozmowami, zadania, muzyka, seria 3 poziomów).\n• Galeria: 10 gotowych gier do uruchomienia jednym kliknięciem.\n• Edytor: obiekty, teren, logika „gdy → wtedy”, własne ścieżki, dialogi, muzyka z klocków.\n• Walka i ruch: atak z combo (F), łuk (R), blok (Q), unik (C), koń (E), towarzysz (U), pojazdy."
         },
         "page": {
-          "title": "KAI Game Engine 1.22",
+          "title": "KAI Game Engine 1.23",
           "heading": "",
           "description": "",
           "paragraphs": [
@@ -606,18 +606,18 @@
         },
         "screenshots": {
           "managed": true,
-          "fingerprint": "448b31479502d305",
-          "capturedAt": "2026-12-11T11:59:28.206Z",
+          "fingerprint": "7692831eee200b65",
+          "capturedAt": "2026-12-11T15:55:17.068Z",
           "files": [
-            "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
-            "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-mobile.jpg",
-            "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-thumb.jpg"
+            "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
+            "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-mobile.jpg",
+            "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-thumb.jpg"
           ]
         }
       },
       "url": "https://codeprojects000.github.io/KAI-engine/",
-      "linkLabel": "Uruchom za darmo",
-      "githubUpdatedAt": "2026-12-11T11:50:19Z",
+      "linkLabel": "Uruchom KAI Game Engine 1.23",
+      "githubUpdatedAt": "2026-12-11T15:33:02Z",
       "githubDefaultBranch": "main",
       "portalHidden": false
     }
@@ -1178,18 +1178,18 @@
       },
       {
         "id": "github-6b61692d656e67696e65",
-        "title": "KAI Game Engine 1.22",
+        "title": "KAI Game Engine 1.23",
         "category": "Published",
         "accent": "#39decf",
-        "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+        "image": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+            "image": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
             "caption": "Desktop view",
             "captionEn": "Desktop view"
           },
           {
-            "image": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-mobile.jpg",
+            "image": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-mobile.jpg",
             "caption": "Phone view",
             "captionEn": "Phone view"
           }
@@ -1220,8 +1220,8 @@
           }
         },
         "url": "https://codeprojects000.github.io/KAI-engine/",
-        "linkLabel": "Launch for free",
-        "githubUpdatedAt": "2026-12-11T11:50:19Z",
+        "linkLabel": "Open KAI Game Engine 1.23",
+        "githubUpdatedAt": "2026-12-11T15:33:02Z",
         "githubDefaultBranch": "main",
         "portalHidden": false
       }
@@ -1732,13 +1732,13 @@
         "width": 1440
       }
     ],
-    "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg": [
+    "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg": [
       {
-        "src": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-thumb.jpg",
+        "src": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-thumb.jpg",
         "width": 640
       },
       {
-        "src": "assets/github-projects/auto-6b61692d656e67696e65-7472885855ff7c06-desktop.jpg",
+        "src": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
         "width": 1440
       }
     ]

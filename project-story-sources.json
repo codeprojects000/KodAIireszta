@@ -194,25 +194,25 @@
       ]
     },
     "kai-engine": {
-      "updated": "2026-12-11T11:50:19Z",
-      "commit": "7375452df62c6799eed4fff3b42db9cf1541e913",
+      "updated": "2026-12-11T15:33:02Z",
+      "commit": "ffd9ba95e7f3422976f40463ba2464d8fc6fb212",
       "excerpts": [
         {
           "name": "__load",
           "file": "index.html",
-          "line": 1373,
-          "endLine": 1385,
-          "code": "function __load(k) { if (!(k in __cache)) { if (!__defs[k]) throw new Error(\"Brak modułu \" + k); __cache[k] = __defs[k](); } return __cache[k]; }\n__defs[\"js/editor/app.js\"] = () => {\n// Główna logika edytora KAI: panele, inspektor, hierarchia, zasoby, teren, reguły, tryb gry.\n  const { openHub } = __load(\"js/editor/hub.js\");\n  const { playtest } = __load(\"js/shared/gen/bot.js\");\n  const { autoBalance } = __load(\"js/shared/auto-balance.js\");\n  const { OBJECT_TYPES, COMPONENTS, TRIGGERS, ACTIONS, PALETTE, QUALITY, PATTERNS, ENGINE_NAME, ENGINE_VERSION } = __load(\"js/shared/config.js\");\n  const { createProject, createObject, getObject, childrenOf, deleteObjects, duplicateObjects, groupObjects, normalizeProject, uid, collectWithDescendants } = __load(\"js/shared/project.js\");\n  const { regenerate, sculpt, paint, sampleHeight } = __load(\"js/shared/terrain.js\");\n  const { TRIGGER_TYPES, ACTION_TYPES } = __load(\"js/shared/rules.js\");\n  const { createGame } = __load(\"js/runtime/game.js\");\n  const { Viewport } = __load(\"js/editor/viewport.js\");\n  const { History } = __load(\"js/editor/history.js\");",
-          "sourceUrl": "https://github.com/codeprojects000/KAI-engine/blob/7375452df62c6799eed4fff3b42db9cf1541e913/index.html#L1373",
-          "sha256": "cebbee0d3889c5d8bcb3dc33e61a6ee1c2821892de7c086fe4d5ba49af1630ac"
+          "line": 1412,
+          "endLine": 1424,
+          "code": "function __load(k) { if (!(k in __cache)) { if (!__defs[k]) throw new Error(\"Brak modułu \" + k); __cache[k] = __defs[k](); } return __cache[k]; }\n__defs[\"js/editor/app.js\"] = () => {\n// Główna logika edytora KAI: panele, inspektor, hierarchia, zasoby, teren, reguły, tryb gry.\n  const { openHub } = __load(\"js/editor/hub.js\");\n  const { initInstall, canInstall, installApp, isInstalled, saveProjectFile, openProjectFile, snapshotVersion, openVersions, openReport, openExport } = __load(\"js/editor/feat23.js\");\n  const { isPhone, showPhoneHome } = __load(\"js/editor/phone.js\");\n  const { buildGalleryGame } = __load(\"js/shared/gallery.js\");\n  const { playtest } = __load(\"js/shared/gen/bot.js\");\n  const { autoBalance } = __load(\"js/shared/auto-balance.js\");\n  const { OBJECT_TYPES, COMPONENTS, TRIGGERS, ACTIONS, PALETTE, QUALITY, PATTERNS, ENGINE_NAME, ENGINE_VERSION } = __load(\"js/shared/config.js\");\n  const { createProject, createObject, getObject, childrenOf, deleteObjects, duplicateObjects, groupObjects, normalizeProject, uid, collectWithDescendants } = __load(\"js/shared/project.js\");\n  const { regenerate, sculpt, paint, sampleHeight } = __load(\"js/shared/terrain.js\");\n  const { TRIGGER_TYPES, ACTION_TYPES } = __load(\"js/shared/rules.js\");",
+          "sourceUrl": "https://github.com/codeprojects000/KAI-engine/blob/ffd9ba95e7f3422976f40463ba2464d8fc6fb212/index.html#L1412",
+          "sha256": "675cd7a84c4869832e3ed65507c2da42df8a1be8acc8aa8f6ab4119f064171b1"
         },
         {
           "name": "icon",
           "file": "index.html",
-          "line": 1430,
-          "endLine": 1430,
+          "line": 1472,
+          "endLine": 1472,
           "code": "const icon = (name) => `<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">${ICONS[name] || ''}</svg>`;",
-          "sourceUrl": "https://github.com/codeprojects000/KAI-engine/blob/7375452df62c6799eed4fff3b42db9cf1541e913/index.html#L1430",
+          "sourceUrl": "https://github.com/codeprojects000/KAI-engine/blob/ffd9ba95e7f3422976f40463ba2464d8fc6fb212/index.html#L1472",
           "sha256": "45aaebbe7a2712e69443bcf7c12fc9eae0b35e1ee093589fc30932a33ffe1ded"
         }
       ]
