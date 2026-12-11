@@ -624,6 +624,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-rwH13FbSYgI",
+      "videoId": "rwH13FbSYgI",
+      "title": "Zrobiłem kreator do gier 3D, który działa w przeglądarce. Gotowa gra w minutę?",
+      "category": "Z kanału / YouTube",
+      "description": "Zrobiłem w Claude edytor do gier 3D, który działa w całości w przeglądarce. Wybierasz pomysł w kreatorze, a KAI buduje całą grę: teren, wrogów, mieszkańców z rozmowami, zadania, muzykę i serię 3 poziomów. Potem możesz wszystko zmienić w edytorze albo po prostu zagrać.",
+      "excerpt": "Zrobiłem w Claude edytor do gier 3D, który działa w całości w przeglądarce. Wybierasz pomysł w kreatorze, a KAI buduje całą grę: teren, wrogów, mieszkańców z rozmowami, zadania, muzykę i serię 3 poziomów. Potem możesz wszystko zmienić w edytorze albo po prostu zagrać.",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=rwH13FbSYgI",
+      "thumbnail": "assets/thumbnails/rwH13FbSYgI.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Zrobiłem kreator do gier 3D, który działa w przeglądarce. Gotowa gra w minutę?",
+      "publishedAt": "2026-12-11T15:24:40.000Z",
+      "youtubeUpdatedAt": "2026-12-11T15:24:41.000Z",
+      "isShort": false
+    },
+    {
       "id": "youtube-jUZHKZ9R0ko",
       "videoId": "jUZHKZ9R0ko",
       "title": "Wyłączyłem internet. Co AI zrobiło na moim laptopie?",
@@ -1227,6 +1245,24 @@
       }
     ],
     "posts": [
+      {
+        "id": "youtube-rwH13FbSYgI",
+        "videoId": "rwH13FbSYgI",
+        "title": "Zrobiłem kreator do gier 3D, który działa w przeglądarce. Gotowa gra w minutę?",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=rwH13FbSYgI",
+        "thumbnail": "assets/thumbnails/rwH13FbSYgI.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Zrobiłem kreator do gier 3D, który działa w przeglądarce. Gotowa gra w minutę?",
+        "publishedAt": "2026-12-11T15:24:40.000Z",
+        "youtubeUpdatedAt": "2026-12-11T15:24:41.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-jUZHKZ9R0ko",
         "videoId": "jUZHKZ9R0ko",
