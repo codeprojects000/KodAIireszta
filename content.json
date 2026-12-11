@@ -572,12 +572,15 @@
           "captionEn": "Phone view"
         }
       ],
-      "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
-      "details": "Kreator gier\n\nEdytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.\n\n• Utwórz nowe repozytorium i wgraj do niego index.html (oraz ten plik).\n• Settings → Pages → Source: Deploy from a branch, gałąź main, folder / (root) → Save.\n• Po minucie gra jest pod https://TWOJA-NAZWA.github.io/NAZWA-REPOZYTORIUM/.",
+      "description": "Darmowy kreator i silnik gier 3D w przeglądarce. Od pomysłu na świat do własnej gry — wybierz gotowy scenariusz, dostosuj otoczenie i przetestuj rozgrywkę.",
+      "details": "KAI Game Engine 1.22 — bezpłatny projekt Kod, AI i reszta. Wymaga przeglądarki i internetu do załadowania Three.js.",
       "repositoryUrl": "https://github.com/codeprojects000/KAI-engine",
       "autoImported": true,
       "automation": {
-        "locks": {},
+        "locks": {
+          "description": true,
+          "details": true
+        },
         "generated": {
           "title": "KAI Game Engine 1.22",
           "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
@@ -613,7 +616,7 @@
         }
       },
       "url": "https://codeprojects000.github.io/KAI-engine/",
-      "linkLabel": "Uruchom KAI Game Engine 1.22",
+      "linkLabel": "Uruchom za darmo",
       "githubUpdatedAt": "2026-12-11T11:50:19Z",
       "githubDefaultBranch": "main",
       "portalHidden": false
@@ -1191,12 +1194,15 @@
             "captionEn": "Phone view"
           }
         ],
-        "description": "Explore “KAI Game Engine 1.22”, a project from my public GitHub profile.",
-        "details": "Open the app or browse its public source repository to find out more.",
+        "description": "Free browser-based 3D game engine and creator. Choose a scenario, customize your world and test your game.",
+        "details": "KAI Game Engine 1.22 is free. A browser and internet connection are required to load Three.js.",
         "repositoryUrl": "https://github.com/codeprojects000/KAI-engine",
         "autoImported": true,
         "automation": {
-          "locks": {},
+          "locks": {
+            "description": true,
+            "details": true
+          },
           "generated": {
             "title": "KAI Game Engine 1.22",
             "description": "Edytor i silnik gier 3D w przeglądarce, z kreatorem gier. Cała aplikacja to jeden plik: index.html. Po otwarciu pokazuje intro KAI Engine, a potem Centrum tworzenia.",
@@ -1214,7 +1220,7 @@
           }
         },
         "url": "https://codeprojects000.github.io/KAI-engine/",
-        "linkLabel": "Open KAI Game Engine 1.22",
+        "linkLabel": "Launch for free",
         "githubUpdatedAt": "2026-12-11T11:50:19Z",
         "githubDefaultBranch": "main",
         "portalHidden": false
