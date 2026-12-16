@@ -216,6 +216,30 @@
           "sha256": "45aaebbe7a2712e69443bcf7c12fc9eae0b35e1ee093589fc30932a33ffe1ded"
         }
       ]
+    },
+    "bezpieczne-ycie-cyfrowe": {
+      "updated": "2026-12-16T09:34:16Z",
+      "commit": "af5b52f5806a41170cffc2e168b1fe3a06d9cf10",
+      "excerpts": [
+        {
+          "name": "recoveryNavigation",
+          "file": "plan.js",
+          "line": 1,
+          "endLine": 13,
+          "code": "function recoveryNavigation(){\n  return `<nav class=\"row recovery-nav recovery-screen-only\" aria-label=\"Plan i ćwiczenia\">\n    ${S.view==='backup-guide'?'':'<button type=\"button\" class=\"btn quiet\" data-nav=\"backup-guide\">Plan danych i ćwiczenia</button>'}\n    <button type=\"button\" class=\"btn\" data-nav=\"phone-day\">Dzień bez telefonu</button>\n    <button type=\"button\" class=\"btn\" data-nav=\"home-plan\">Domowy plan odzyskiwania</button>\n    <button type=\"button\" class=\"btn\" data-nav=\"all-checklists\">Checklista bezpieczeństwa</button>\n  </nav>`;\n}\n\nconst PHONE_DAY_KIT=[\n  {id:'computer',name:'Zaufany komputer',hint:'Możesz użyć własnego laptopa albo komputera pożyczonego od bliskiej osoby.'},\n  {id:'print',name:'Aktualny wydruk kodów',hint:'Masz do niego dostęp bez telefonu. W scence leży w fizycznym sejfie.'},\n  {id:'disk',name:'Odłączony dysk z kopią',hint:'Obejmuje 48 GB zdjęć do poniedziałku i 4 GB dokumentów do środy.'},",
+          "sourceUrl": "https://github.com/codeprojects000/bezpieczne-ycie-cyfrowe/blob/af5b52f5806a41170cffc2e168b1fe3a06d9cf10/plan.js#L1",
+          "sha256": "bf4e0081bcae71bf7ebcbf3e1abc079d4e18069b9de898c60340fce9dc045612"
+        },
+        {
+          "name": "phoneDaySetup",
+          "file": "plan.js",
+          "line": 18,
+          "endLine": 30,
+          "code": "function phoneDaySetup(){\n  return {step:0,kit:{},result:{secured:false,mail:false,photos:'none',docs:'none'},pending:null,choice:null,notes:[]};\n}\n\nconst PHONE_DAY_STAGES=[\n  {\n    title:'19.05 · Zabezpiecz telefon',\n    scene:'Telefon zniknął na peronie. Znasz numer i potrafisz dotrzeć do oficjalnej usługi lokalizowania. W scence jest ona wcześniej włączona, a telefon jest online.',\n    options:[\n      {label:'Wchodzę do oficjalnej usługi na zaufanym komputerze albo z pomocą bliskiej osoby.',\n        decide:({kit})=>kit.computer||kit.person\n          ?{ok:true,changes:{secured:true},message:'W scence uruchamiasz tryb utraconego urządzenia i widzisz potwierdzenie. Z pomocy bliskiej osoby korzystasz przy dostępie do komputera, a logowanie wykonujesz sam.'}\n          :{ok:false,changes:{secured:false},message:'Brakuje zaufanego urządzenia, na którym możesz teraz wykonać ten krok. Skontaktuj się z operatorem i zaplanuj dostęp do oficjalnej usługi z bezpiecznego urządzenia.'}},",
+          "sourceUrl": "https://github.com/codeprojects000/bezpieczne-ycie-cyfrowe/blob/af5b52f5806a41170cffc2e168b1fe3a06d9cf10/plan.js#L18",
+          "sha256": "d8846fc5d639ba1c9777ac811e5d50fd5e0682681d07eea256ed5397f11d265d"
+        }
+      ]
     }
   }
 }

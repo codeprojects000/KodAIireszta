@@ -144,6 +144,21 @@
           "captionEn": "Phone view"
         }
       ]
+    },
+    "github-62657a706965637a6e652d796369652d637966726f7765": {
+      "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
+        }
+      ]
     }
   },
   "videos": {

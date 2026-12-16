@@ -1,9 +1,15 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T01:21:08.041Z",
+  "checkedAt": "2026-12-16T13:00:26.552Z",
   "links": [
     {
       "url": "https://codeprojects000.github.io/angielski/",
+      "status": "reachable",
+      "httpStatus": 200,
+      "frameBlocked": false
+    },
+    {
+      "url": "https://codeprojects000.github.io/bezpieczne-ycie-cyfrowe/",
       "status": "reachable",
       "httpStatus": 200,
       "frameBlocked": false
@@ -186,6 +192,10 @@
     },
     {
       "id": "github-6b61692d656e67696e65",
+      "status": "available"
+    },
+    {
+      "id": "github-62657a706965637a6e652d796369652d637966726f7765",
       "status": "available"
     }
   ],

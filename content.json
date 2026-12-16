@@ -620,6 +620,71 @@
       "githubUpdatedAt": "2026-12-11T15:33:02Z",
       "githubDefaultBranch": "main",
       "portalHidden": false
+    },
+    {
+      "id": "github-62657a706965637a6e652d796369652d637966726f7765",
+      "title": "Bezpieczne życie cyfrowe",
+      "category": "Opublikowane",
+      "accent": "#39decf",
+      "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
+        }
+      ],
+      "description": "Niezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.",
+      "details": "zabezpieczenie swoich danych\n\nNiezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.\n\n• Symulator rozmów oszustów z porównaniem decyzji.\n• Ćwiczenie „Dzień bez telefonu” i symulacje odzyskiwania danych.\n• „Pierwsze 15 minut”, mapa zależności między kontami i kopie do wydruku.\n• Rozpakuj ZIP. Dodaj jego zawartość do głównego katalogu repozytorium na gałęzi main. Pliki index.html i .nojekyll powinny leżeć obok siebie.",
+      "repositoryUrl": "https://github.com/codeprojects000/bezpieczne-ycie-cyfrowe",
+      "autoImported": true,
+      "automation": {
+        "locks": {},
+        "generated": {
+          "title": "Bezpieczne życie cyfrowe",
+          "description": "Niezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.",
+          "details": "zabezpieczenie swoich danych\n\nNiezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.\n\n• Symulator rozmów oszustów z porównaniem decyzji.\n• Ćwiczenie „Dzień bez telefonu” i symulacje odzyskiwania danych.\n• „Pierwsze 15 minut”, mapa zależności między kontami i kopie do wydruku.\n• Rozpakuj ZIP. Dodaj jego zawartość do głównego katalogu repozytorium na gałęzi main. Pliki index.html i .nojekyll powinny leżeć obok siebie."
+        },
+        "sources": {
+          "about": true,
+          "readme": true,
+          "page": false
+        },
+        "readme": {
+          "title": "Bezpieczne życie cyfrowe",
+          "description": "Niezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.",
+          "details": "zabezpieczenie swoich danych\n\nNiezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.\n\n• Symulator rozmów oszustów z porównaniem decyzji.\n• Ćwiczenie „Dzień bez telefonu” i symulacje odzyskiwania danych.\n• „Pierwsze 15 minut”, mapa zależności między kontami i kopie do wydruku.\n• Rozpakuj ZIP. Dodaj jego zawartość do głównego katalogu repozytorium na gałęzi main. Pliki index.html i .nojekyll powinny leżeć obok siebie."
+        },
+        "page": {
+          "title": "Bezpieczne życie cyfrowe — przewodnik",
+          "heading": "",
+          "description": "",
+          "paragraphs": [
+            "Przygotuj kopie ważnych danych i przećwicz ich odzyskiwanie, zanim zdarzy się awaria.",
+            "Rozegraj rozmowę na makiecie telefonu. Sprawdź wiadomość, wybierz reakcję i zobacz, co zmienia inna decyzja."
+          ]
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "f26c1ac8ecbda8e3",
+          "capturedAt": "2026-12-16T13:00:10.070Z",
+          "files": [
+            "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+            "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-mobile.jpg",
+            "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-thumb.jpg"
+          ]
+        }
+      },
+      "url": "https://codeprojects000.github.io/bezpieczne-ycie-cyfrowe/",
+      "linkLabel": "Uruchom Bezpieczne życie cyfrowe",
+      "githubUpdatedAt": "2026-12-16T09:34:16Z",
+      "githubDefaultBranch": "main",
+      "portalHidden": false
     }
   ],
   "posts": [
@@ -638,7 +703,7 @@
       "syncDescription": true,
       "youtubeTitle": "Zrobiłem kreator do gier 3D, który działa w przeglądarce. Zrobisz grę w minutę?",
       "publishedAt": "2026-12-11T15:24:40.000Z",
-      "youtubeUpdatedAt": "2026-12-11T23:17:30.000Z",
+      "youtubeUpdatedAt": "2026-12-14T21:53:48.000Z",
       "isShort": false
     },
     {
@@ -1242,6 +1307,52 @@
         "githubUpdatedAt": "2026-12-11T15:33:02Z",
         "githubDefaultBranch": "main",
         "portalHidden": false
+      },
+      {
+        "id": "github-62657a706965637a6e652d796369652d637966726f7765",
+        "title": "Bezpieczne życie cyfrowe",
+        "category": "Published",
+        "accent": "#39decf",
+        "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+        "gallery": [
+          {
+            "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
+          },
+          {
+            "image": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
+          }
+        ],
+        "description": "Explore “Bezpieczne życie cyfrowe”, a project from my public GitHub profile.",
+        "details": "Open the app or browse its public source repository to find out more.",
+        "repositoryUrl": "https://github.com/codeprojects000/bezpieczne-ycie-cyfrowe",
+        "autoImported": true,
+        "automation": {
+          "locks": {},
+          "generated": {
+            "title": "Bezpieczne życie cyfrowe",
+            "description": "Niezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.",
+            "details": "zabezpieczenie swoich danych\n\nNiezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.\n\n• Symulator rozmów oszustów z porównaniem decyzji.\n• Ćwiczenie „Dzień bez telefonu” i symulacje odzyskiwania danych.\n• „Pierwsze 15 minut”, mapa zależności między kontami i kopie do wydruku.\n• Rozpakuj ZIP. Dodaj jego zawartość do głównego katalogu repozytorium na gałęzi main. Pliki index.html i .nojekyll powinny leżeć obok siebie."
+          },
+          "sources": {
+            "about": true,
+            "readme": true,
+            "page": false
+          },
+          "readme": {
+            "title": "Bezpieczne życie cyfrowe",
+            "description": "Niezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.",
+            "details": "zabezpieczenie swoich danych\n\nNiezależna aplikacja edukacyjna projektu kodaiireszta. Wersja 0.8.7.\n\n• Symulator rozmów oszustów z porównaniem decyzji.\n• Ćwiczenie „Dzień bez telefonu” i symulacje odzyskiwania danych.\n• „Pierwsze 15 minut”, mapa zależności między kontami i kopie do wydruku.\n• Rozpakuj ZIP. Dodaj jego zawartość do głównego katalogu repozytorium na gałęzi main. Pliki index.html i .nojekyll powinny leżeć obok siebie."
+          }
+        },
+        "url": "https://codeprojects000.github.io/bezpieczne-ycie-cyfrowe/",
+        "linkLabel": "Open Bezpieczne życie cyfrowe",
+        "githubUpdatedAt": "2026-12-16T09:34:16Z",
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       }
     ],
     "posts": [
@@ -1260,7 +1371,7 @@
         "syncDescription": true,
         "youtubeTitle": "Zrobiłem kreator do gier 3D, który działa w przeglądarce. Zrobisz grę w minutę?",
         "publishedAt": "2026-12-11T15:24:40.000Z",
-        "youtubeUpdatedAt": "2026-12-11T23:17:30.000Z",
+        "youtubeUpdatedAt": "2026-12-14T21:53:48.000Z",
         "isShort": false
       },
       {
@@ -1775,6 +1886,16 @@
       },
       {
         "src": "assets/github-projects/auto-6b61692d656e67696e65-11f63799b398ed68-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
         "width": 1440
       }
     ]
