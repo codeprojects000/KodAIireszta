@@ -292,7 +292,7 @@
     {
       "id": "github-73797374656d6f735f776562",
       "title": "Horizon Web OS",
-      "category": "Opublikowane",
+      "category": "Kod źródłowy",
       "accent": "#a6a1ff",
       "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
       "gallery": [
@@ -311,8 +311,8 @@
       "details": "Horizon Web OS to interaktywny pulpit zbudowany jako aplikacja internetowa. Uruchamiasz go w przeglądarce — bez instalowania osobnego systemu.\n\nW interfejsie znajdziesz pasek zadań, ekran logowania, przełączanie pulpitów, personalizację oraz skróty do narzędzi takich jak eksplorator, notatnik, rysowanie i studio muzyczne. Całość uzupełniają widżety i postać asystenta KAI.\n\nProjekt traktuję jak laboratorium pomysłów na własny interfejs: od wyglądu okien po sposób poruszania się między narzędziami. Poszczególne moduły są częścią rozwijanego eksperymentu. To nie jest system operacyjny zastępujący Windows czy Linux; ekran logowania jest lokalną demonstracją interfejsu.",
       "repositoryUrl": "https://github.com/codeprojects000/systemOS_web",
       "autoImported": false,
-      "url": "https://codeprojects000.github.io/systemOS_web/",
-      "linkLabel": "Otwórz Horizon",
+      "url": "https://github.com/codeprojects000/systemOS_web",
+      "linkLabel": "Zobacz kod na GitHub",
       "githubUpdatedAt": "2026-11-16T16:15:18Z",
       "githubDefaultBranch": "main",
       "automation": {
@@ -653,7 +653,7 @@
         "sources": {
           "about": true,
           "readme": true,
-          "page": false
+          "page": true
         },
         "readme": {
           "title": "Bezpieczne życie cyfrowe",
@@ -688,6 +688,24 @@
     }
   ],
   "posts": [
+    {
+      "id": "youtube-oiik41IHJhg",
+      "videoId": "oiik41IHJhg",
+      "title": "Padł mi Windows. Tak zabezpieczam pliki, hasła i konta",
+      "category": "Z kanału / YouTube",
+      "description": "Padł mi Windows i musiałem postawić system od zera. Wtedy wyszło, jak bardzo moje zdjęcia i pliki były porozrzucane. Zadałem sobie też drugie pytanie: jak zaloguję się do swoich kont, jeśli zabraknie mi telefonu?",
+      "excerpt": "Padł mi Windows i musiałem postawić system od zera. Wtedy wyszło, jak bardzo moje zdjęcia i pliki były porozrzucane. Zadałem sobie też drugie pytanie: jak zaloguję się do swoich kont, jeśli zabraknie mi telefonu?",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=oiik41IHJhg",
+      "thumbnail": "assets/thumbnails/oiik41IHJhg.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Padł mi Windows. Tak zabezpieczam pliki, hasła i konta",
+      "publishedAt": "2026-12-16T14:07:45.000Z",
+      "youtubeUpdatedAt": "2026-12-16T14:27:20.000Z",
+      "isShort": false
+    },
     {
       "id": "youtube-rwH13FbSYgI",
       "videoId": "rwH13FbSYgI",
@@ -1099,7 +1117,7 @@
       {
         "id": "github-73797374656d6f735f776562",
         "title": "Horizon Web OS",
-        "category": "Published",
+        "category": "Source code",
         "accent": "#a6a1ff",
         "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
         "gallery": [
@@ -1118,8 +1136,8 @@
         "details": "Horizon Web OS is an interactive desktop built as a web application. Open it in your browser without installing a separate operating system.\n\nThe interface includes a taskbar, login screen, desktop switching, customisation and shortcuts to tools such as a file explorer, notepad, drawing and music studio. Widgets and the KAI assistant character complete the workspace.\n\nI see it as a laboratory for interface ideas, from window design to moving between tools. Individual modules are part of an evolving experiment. It does not replace Windows or Linux; the login screen is a local interface demonstration.",
         "repositoryUrl": "https://github.com/codeprojects000/systemOS_web",
         "autoImported": false,
-        "url": "https://codeprojects000.github.io/systemOS_web/",
-        "linkLabel": "Open Horizon",
+        "url": "https://github.com/codeprojects000/systemOS_web",
+        "linkLabel": "View source on GitHub",
         "githubUpdatedAt": "2026-11-16T16:15:18Z",
         "githubDefaultBranch": "main",
         "portalHidden": false,
@@ -1356,6 +1374,24 @@
       }
     ],
     "posts": [
+      {
+        "id": "youtube-oiik41IHJhg",
+        "videoId": "oiik41IHJhg",
+        "title": "Padł mi Windows. Tak zabezpieczam pliki, hasła i konta",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=oiik41IHJhg",
+        "thumbnail": "assets/thumbnails/oiik41IHJhg.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Padł mi Windows. Tak zabezpieczam pliki, hasła i konta",
+        "publishedAt": "2026-12-16T14:07:45.000Z",
+        "youtubeUpdatedAt": "2026-12-16T14:27:20.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-rwH13FbSYgI",
         "videoId": "rwH13FbSYgI",
