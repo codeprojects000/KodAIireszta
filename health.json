@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T18:51:22.748Z",
+  "checkedAt": "2026-12-17T05:46:01.365Z",
   "links": [
     {
       "url": "https://codeprojects000.github.io/angielski/",
@@ -63,10 +63,10 @@
       "frameBlocked": false
     },
     {
-      "url": "https://github.com/codeprojects000/systemOS_web",
+      "url": "https://codeprojects000.github.io/systemOS_web/",
       "status": "reachable",
       "httpStatus": 200,
-      "frameBlocked": true
+      "frameBlocked": false
     },
     {
       "url": "https://www.youtube.com/shorts/cSb9q4WLYhc",

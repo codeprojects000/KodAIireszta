@@ -292,7 +292,7 @@
     {
       "id": "github-73797374656d6f735f776562",
       "title": "Horizon Web OS",
-      "category": "Kod źródłowy",
+      "category": "Opublikowane",
       "accent": "#a6a1ff",
       "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
       "gallery": [
@@ -311,8 +311,8 @@
       "details": "Horizon Web OS to interaktywny pulpit zbudowany jako aplikacja internetowa. Uruchamiasz go w przeglądarce — bez instalowania osobnego systemu.\n\nW interfejsie znajdziesz pasek zadań, ekran logowania, przełączanie pulpitów, personalizację oraz skróty do narzędzi takich jak eksplorator, notatnik, rysowanie i studio muzyczne. Całość uzupełniają widżety i postać asystenta KAI.\n\nProjekt traktuję jak laboratorium pomysłów na własny interfejs: od wyglądu okien po sposób poruszania się między narzędziami. Poszczególne moduły są częścią rozwijanego eksperymentu. To nie jest system operacyjny zastępujący Windows czy Linux; ekran logowania jest lokalną demonstracją interfejsu.",
       "repositoryUrl": "https://github.com/codeprojects000/systemOS_web",
       "autoImported": false,
-      "url": "https://github.com/codeprojects000/systemOS_web",
-      "linkLabel": "Zobacz kod na GitHub",
+      "url": "https://codeprojects000.github.io/systemOS_web/",
+      "linkLabel": "Uruchom Horizon Web OS",
       "githubUpdatedAt": "2026-11-16T16:15:18Z",
       "githubDefaultBranch": "main",
       "automation": {
@@ -863,7 +863,7 @@
       "description": "Własny system operacyjny brzmi jak projekt na lata. W tym materiale staje się tematem eksperymentu z ChatGPT.\n\nTo odcinek dla tych, którzy lubią zadawać AI pytania większe niż „napisz mi prostą funkcję”. Punktem wyjścia jest konkretny pomysł: sprawdzić, co stanie się, gdy poprosimy model o pomoc przy tworzeniu własnego OS.",
       "youtubeTitle": "Czy ChatGPT stworzy mi własny system operacyjny?",
       "publishedAt": "2026-11-14T15:10:55.000Z",
-      "youtubeUpdatedAt": "2026-11-17T21:48:27.000Z",
+      "youtubeUpdatedAt": "2026-12-15T18:01:53.000Z",
       "isShort": false
     },
     {
@@ -1117,7 +1117,7 @@
       {
         "id": "github-73797374656d6f735f776562",
         "title": "Horizon Web OS",
-        "category": "Source code",
+        "category": "Published",
         "accent": "#a6a1ff",
         "image": "assets/github-projects/auto-73797374656d6f735f776562-23e2b7ce7f52fa8b-desktop.jpg",
         "gallery": [
@@ -1136,8 +1136,8 @@
         "details": "Horizon Web OS is an interactive desktop built as a web application. Open it in your browser without installing a separate operating system.\n\nThe interface includes a taskbar, login screen, desktop switching, customisation and shortcuts to tools such as a file explorer, notepad, drawing and music studio. Widgets and the KAI assistant character complete the workspace.\n\nI see it as a laboratory for interface ideas, from window design to moving between tools. Individual modules are part of an evolving experiment. It does not replace Windows or Linux; the login screen is a local interface demonstration.",
         "repositoryUrl": "https://github.com/codeprojects000/systemOS_web",
         "autoImported": false,
-        "url": "https://github.com/codeprojects000/systemOS_web",
-        "linkLabel": "View source on GitHub",
+        "url": "https://codeprojects000.github.io/systemOS_web/",
+        "linkLabel": "Open Horizon Web OS",
         "githubUpdatedAt": "2026-11-16T16:15:18Z",
         "githubDefaultBranch": "main",
         "portalHidden": false,
@@ -1549,7 +1549,7 @@
         "description": "An operating system sounds like a project that could take years. In this video, it becomes the starting point for an experiment with ChatGPT.\n\nThis episode is for anyone who likes asking AI bigger questions than “write a simple function”. The idea is to see what happens when a model helps with a project as ambitious as a personal OS.",
         "youtubeTitle": "Czy ChatGPT stworzy mi własny system operacyjny?",
         "publishedAt": "2026-11-14T15:10:55.000Z",
-        "youtubeUpdatedAt": "2026-11-17T21:48:27.000Z",
+        "youtubeUpdatedAt": "2026-12-15T18:01:53.000Z",
         "isShort": false
       },
       {
