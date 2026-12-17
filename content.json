@@ -403,7 +403,7 @@
         "screenshots": {
           "managed": true,
           "fingerprint": "141607d04d095e05",
-          "capturedAt": "2026-11-17T16:26:27.821Z",
+          "capturedAt": "2026-12-17T22:00:50.750Z",
           "files": [
             "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
             "assets/github-projects/auto-636c617564656f73-11d136af083421c1-mobile.jpg",
@@ -829,7 +829,7 @@
       "syncDescription": true,
       "youtubeTitle": "Dałem ChatGPT 2 minuty w CapCut. wyszło jak wyszło :)",
       "publishedAt": "2026-11-18T12:19:01.000Z",
-      "youtubeUpdatedAt": "2026-12-05T11:00:07.000Z",
+      "youtubeUpdatedAt": "2026-12-17T13:13:16.000Z",
       "isShort": true
     },
     {
@@ -1515,7 +1515,7 @@
         "syncDescription": true,
         "youtubeTitle": "Dałem ChatGPT 2 minuty w CapCut. wyszło jak wyszło :)",
         "publishedAt": "2026-11-18T12:19:01.000Z",
-        "youtubeUpdatedAt": "2026-12-05T11:00:07.000Z",
+        "youtubeUpdatedAt": "2026-12-17T13:13:16.000Z",
         "isShort": true
       },
       {
@@ -1835,16 +1835,6 @@
         "width": 1265
       }
     ],
-    "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg": [
-      {
-        "src": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-thumb.jpg",
-        "width": 640
-      },
-      {
-        "src": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
-        "width": 1440
-      }
-    ],
     "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg": [
       {
         "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-thumb.jpg",
@@ -1932,6 +1922,16 @@
       },
       {
         "src": "assets/github-projects/auto-62657a706965637a6e652d796369652d637966726f7765-01fc05c01978b606-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
         "width": 1440
       }
     ]
