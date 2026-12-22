@@ -689,6 +689,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-rsxmV9C_xpg",
+      "videoId": "rsxmV9C_xpg",
+      "title": "ChatGPT i tworzenie filmów – mój eksperyment z AI",
+      "category": "Z kanału / YouTube",
+      "description": "Czy ChatGPT potrafi stworzyć całe miasto? Postanowiłem to sprawdzić!",
+      "excerpt": "Czy ChatGPT potrafi stworzyć całe miasto? Postanowiłem to sprawdzić!",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=rsxmV9C_xpg",
+      "thumbnail": "assets/thumbnails/rsxmV9C_xpg.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "ChatGPT i tworzenie filmów – mój eksperyment z AI",
+      "publishedAt": "2026-12-21T20:29:17.000Z",
+      "youtubeUpdatedAt": "2026-12-21T21:07:42.000Z",
+      "isShort": false
+    },
+    {
       "id": "youtube-oiik41IHJhg",
       "videoId": "oiik41IHJhg",
       "title": "Padł mi Windows. Tak zabezpieczam pliki, hasła i konta",
@@ -879,7 +897,7 @@
       "description": "Rozmowa z AI może być początkiem pracy nad obrazem, filmem albo zadaniem wykonywanym na komputerze. Ten odcinek zbiera kilka takich zastosowań ChatGPT.\n\nPytanie jest proste: które czynności warto przekazać narzędziu i jak wygląda to w praktyce? To dobry punkt wejścia, jeśli chcesz wyjść poza samo pisanie wiadomości do modelu.",
       "youtubeTitle": "Czy ChatGPT ogarnie to za mnie? Obraz, film, sterowanie komputerem i więcej!",
       "publishedAt": "2026-11-10T20:06:00.000Z",
-      "youtubeUpdatedAt": "2026-12-10T20:04:41.000Z",
+      "youtubeUpdatedAt": "2026-12-21T23:56:49.000Z",
       "isShort": false
     },
     {
@@ -1375,6 +1393,24 @@
     ],
     "posts": [
       {
+        "id": "youtube-rsxmV9C_xpg",
+        "videoId": "rsxmV9C_xpg",
+        "title": "ChatGPT i tworzenie filmów – mój eksperyment z AI",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=rsxmV9C_xpg",
+        "thumbnail": "assets/thumbnails/rsxmV9C_xpg.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "ChatGPT i tworzenie filmów – mój eksperyment z AI",
+        "publishedAt": "2026-12-21T20:29:17.000Z",
+        "youtubeUpdatedAt": "2026-12-21T21:07:42.000Z",
+        "isShort": false
+      },
+      {
         "id": "youtube-oiik41IHJhg",
         "videoId": "oiik41IHJhg",
         "title": "Padł mi Windows. Tak zabezpieczam pliki, hasła i konta",
@@ -1565,7 +1601,7 @@
         "description": "A conversation with AI can be the start of an image, a video or a task on your computer. This episode brings together several ways of using ChatGPT.\n\nWhich tasks are worth handing over, and what does that look like in practice? A starting point if you want to go beyond simply exchanging messages with a model.",
         "youtubeTitle": "Czy ChatGPT ogarnie to za mnie? Obraz, film, sterowanie komputerem i więcej!",
         "publishedAt": "2026-11-10T20:06:00.000Z",
-        "youtubeUpdatedAt": "2026-12-10T20:04:41.000Z",
+        "youtubeUpdatedAt": "2026-12-21T23:56:49.000Z",
         "isShort": false
       },
       {
