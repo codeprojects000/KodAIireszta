@@ -689,6 +689,24 @@
   ],
   "posts": [
     {
+      "id": "youtube-GXxounOIgO0",
+      "videoId": "GXxounOIgO0",
+      "title": "Tak wygląda nocne miasto 3D stworzone z Codexem  #Codex #Blender #Animacja3D #Miasto3D",
+      "category": "Z kanału / YouTube",
+      "description": "Po około 40 godzinach dopracowywania pokazuję finałowy lot przez nocne miasto 3D. Od ulic między wieżowcami aż po panoramę nad rzeką, z mostem i łodziami. Przy filmie użyłem Codexa, Blendera, Remotion i FFmpeg.",
+      "excerpt": "Po około 40 godzinach dopracowywania pokazuję finałowy lot przez nocne miasto 3D. Od ulic między wieżowcami aż po panoramę nad rzeką, z mostem i łodziami. Przy filmie użyłem Codexa, Blendera, Remotion i FFmpeg.",
+      "duration": "",
+      "url": "https://www.youtube.com/shorts/GXxounOIgO0",
+      "thumbnail": "assets/thumbnails/GXxounOIgO0.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Tak wygląda nocne miasto 3D stworzone z Codexem  #Codex #Blender #Animacja3D #Miasto3D",
+      "publishedAt": "2026-12-23T16:30:11.000Z",
+      "youtubeUpdatedAt": "2026-12-23T16:30:12.000Z",
+      "isShort": true
+    },
+    {
       "id": "youtube-rsxmV9C_xpg",
       "videoId": "rsxmV9C_xpg",
       "title": "ChatGPT i tworzenie filmów – mój eksperyment z AI",
@@ -1392,6 +1410,24 @@
       }
     ],
     "posts": [
+      {
+        "id": "youtube-GXxounOIgO0",
+        "videoId": "GXxounOIgO0",
+        "title": "Tak wygląda nocne miasto 3D stworzone z Codexem  #Codex #Blender #Animacja3D #Miasto3D",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/shorts/GXxounOIgO0",
+        "thumbnail": "assets/thumbnails/GXxounOIgO0.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Tak wygląda nocne miasto 3D stworzone z Codexem  #Codex #Blender #Animacja3D #Miasto3D",
+        "publishedAt": "2026-12-23T16:30:11.000Z",
+        "youtubeUpdatedAt": "2026-12-23T16:30:12.000Z",
+        "isShort": true
+      },
       {
         "id": "youtube-rsxmV9C_xpg",
         "videoId": "rsxmV9C_xpg",
