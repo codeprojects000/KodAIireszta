@@ -469,7 +469,7 @@
         "screenshots": {
           "managed": true,
           "fingerprint": "aed562c81d6f47f5",
-          "capturedAt": "2026-11-27T19:21:17.724Z",
+          "capturedAt": "2026-12-27T22:12:35.152Z",
           "files": [
             "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
             "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-mobile.jpg",
@@ -762,7 +762,7 @@
       "syncDescription": true,
       "youtubeTitle": "Tak wygląda nocne miasto 3D stworzone z Codexem  #Codex #Blender #Animacja3D #Miasto3D",
       "publishedAt": "2026-12-23T16:30:11.000Z",
-      "youtubeUpdatedAt": "2026-12-23T16:30:12.000Z",
+      "youtubeUpdatedAt": "2026-12-26T21:18:32.000Z",
       "isShort": true
     },
     {
@@ -942,7 +942,7 @@
       "syncDescription": true,
       "youtubeTitle": "Jak stworzyłem własną stronę internetową z ChatGPT",
       "publishedAt": "2026-11-18T11:33:05.000Z",
-      "youtubeUpdatedAt": "2026-12-18T14:45:39.000Z",
+      "youtubeUpdatedAt": "2026-12-27T14:46:17.000Z",
       "isShort": false
     },
     {
@@ -1543,7 +1543,7 @@
         "syncDescription": true,
         "youtubeTitle": "Tak wygląda nocne miasto 3D stworzone z Codexem  #Codex #Blender #Animacja3D #Miasto3D",
         "publishedAt": "2026-12-23T16:30:11.000Z",
-        "youtubeUpdatedAt": "2026-12-23T16:30:12.000Z",
+        "youtubeUpdatedAt": "2026-12-26T21:18:32.000Z",
         "isShort": true
       },
       {
@@ -1723,7 +1723,7 @@
         "syncDescription": true,
         "youtubeTitle": "Jak stworzyłem własną stronę internetową z ChatGPT",
         "publishedAt": "2026-11-18T11:33:05.000Z",
-        "youtubeUpdatedAt": "2026-12-18T14:45:39.000Z",
+        "youtubeUpdatedAt": "2026-12-27T14:46:17.000Z",
         "isShort": false
       },
       {
@@ -2025,16 +2025,6 @@
         "width": 1265
       }
     ],
-    "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg": [
-      {
-        "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-thumb.jpg",
-        "width": 640
-      },
-      {
-        "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
-        "width": 1440
-      }
-    ],
     "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-desktop.jpg": [
       {
         "src": "assets/github-projects/auto-66696e616e73652d-9b950fd643b88377-thumb.jpg",
@@ -2122,6 +2112,16 @@
       },
       {
         "src": "assets/github-projects/auto-636c617564656f73-11d136af083421c1-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
         "width": 1440
       }
     ]
