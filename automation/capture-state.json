@@ -5,6 +5,11 @@
       "fingerprint": "4140d1e5e9fd33f6",
       "retryAfter": "2026-12-09T18:53:02.096Z",
       "error": "App needs a public demo screen; login was not attempted"
+    },
+    "zabawka-auta-na-3d-symulacje": {
+      "fingerprint": "f0ffb18d7424bd00",
+      "retryAfter": "2026-12-28T05:38:21.298Z",
+      "error": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://codeprojects000.github.io/zabawka-auta-na-3D-symulacje/?_portal_preview=f0ffb18d7424bd00-1798349901748\", w"
     }
   }
 }
