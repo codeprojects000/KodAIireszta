@@ -159,6 +159,16 @@
           "captionEn": "Phone view"
         }
       ]
+    },
+    "github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65": {
+      "image": "assets/github-projects/github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65.svg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65.svg",
+          "caption": "Projekt na GitHubie",
+          "captionEn": "Project on GitHub"
+        }
+      ]
     }
   },
   "videos": {
@@ -178,6 +188,7 @@
     "rwH13FbSYgI": "assets/thumbnails/rwH13FbSYgI.jpg",
     "oiik41IHJhg": "assets/thumbnails/oiik41IHJhg.jpg",
     "rsxmV9C_xpg": "assets/thumbnails/rsxmV9C_xpg.jpg",
-    "GXxounOIgO0": "assets/thumbnails/GXxounOIgO0.jpg"
+    "GXxounOIgO0": "assets/thumbnails/GXxounOIgO0.jpg",
+    "gOVG0OPZl_M": "assets/thumbnails/gOVG0OPZl_M.jpg"
   }
 }

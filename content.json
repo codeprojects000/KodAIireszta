@@ -685,9 +685,68 @@
       "githubUpdatedAt": "2026-12-16T09:34:16Z",
       "githubDefaultBranch": "main",
       "portalHidden": false
+    },
+    {
+      "id": "github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65",
+      "title": "Clio R.S. — Kod, AI i reszta",
+      "category": "Opublikowane",
+      "accent": "#39decf",
+      "image": "assets/github-projects/github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65.svg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65.svg",
+          "caption": "Projekt na GitHubie",
+          "captionEn": "Project on GitHub"
+        }
+      ],
+      "description": "Otwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube.",
+      "details": "jak za pomoca AI zmienilem zabawke w symulacje 3D\n\nOtwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube.",
+      "repositoryUrl": "https://github.com/codeprojects000/zabawka-auta-na-3D-symulacje",
+      "autoImported": true,
+      "automation": {
+        "locks": {},
+        "generated": {
+          "title": "Clio R.S. — Kod, AI i reszta",
+          "description": "Otwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube.",
+          "details": "jak za pomoca AI zmienilem zabawke w symulacje 3D\n\nOtwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube."
+        },
+        "sources": {
+          "about": true,
+          "readme": true,
+          "page": false
+        },
+        "readme": {
+          "title": "Clio R.S. — Kod, AI i reszta",
+          "description": "Otwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube.",
+          "details": "jak za pomoca AI zmienilem zabawke w symulacje 3D\n\nOtwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube."
+        }
+      },
+      "url": "https://codeprojects000.github.io/zabawka-auta-na-3D-symulacje/",
+      "linkLabel": "Uruchom Clio R.S. — Kod, AI i reszta",
+      "githubUpdatedAt": "2026-12-27T02:08:31Z",
+      "githubDefaultBranch": "main",
+      "portalHidden": false
     }
   ],
   "posts": [
+    {
+      "id": "youtube-gOVG0OPZl_M",
+      "videoId": "gOVG0OPZl_M",
+      "title": "Dałem AI zdjęcia zabawki… Teraz mogę nią JEŹDZIĆ!",
+      "category": "Z kanału / YouTube",
+      "description": "Czy wystarczy kilka zdjęć zwykłej zabawki, żeby stworzyć samochód 3D, którym można naprawdę sterować?",
+      "excerpt": "Czy wystarczy kilka zdjęć zwykłej zabawki, żeby stworzyć samochód 3D, którym można naprawdę sterować?",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=gOVG0OPZl_M",
+      "thumbnail": "assets/thumbnails/gOVG0OPZl_M.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Dałem AI zdjęcia zabawki… Teraz mogę nią JEŹDZIĆ!",
+      "publishedAt": "2026-12-27T01:52:24.000Z",
+      "youtubeUpdatedAt": "2026-12-27T01:52:25.000Z",
+      "isShort": false
+    },
     {
       "id": "youtube-GXxounOIgO0",
       "videoId": "GXxounOIgO0",
@@ -1407,9 +1466,68 @@
         "githubUpdatedAt": "2026-12-16T09:34:16Z",
         "githubDefaultBranch": "main",
         "portalHidden": false
+      },
+      {
+        "id": "github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65",
+        "title": "Clio R.S. — Kod, AI i reszta",
+        "category": "Published",
+        "accent": "#39decf",
+        "image": "assets/github-projects/github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65.svg",
+        "gallery": [
+          {
+            "image": "assets/github-projects/github-7a616261776b612d617574612d6e612d33642d73796d756c61636a65.svg",
+            "caption": "Project on GitHub",
+            "captionEn": "Project on GitHub"
+          }
+        ],
+        "description": "Explore “Clio R.S. — Kod, AI i reszta”, a project from my public GitHub profile.",
+        "details": "Open the app or browse its public source repository to find out more.",
+        "repositoryUrl": "https://github.com/codeprojects000/zabawka-auta-na-3D-symulacje",
+        "autoImported": true,
+        "automation": {
+          "locks": {},
+          "generated": {
+            "title": "Clio R.S. — Kod, AI i reszta",
+            "description": "Otwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube.",
+            "details": "jak za pomoca AI zmienilem zabawke w symulacje 3D\n\nOtwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube."
+          },
+          "sources": {
+            "about": true,
+            "readme": true,
+            "page": false
+          },
+          "readme": {
+            "title": "Clio R.S. — Kod, AI i reszta",
+            "description": "Otwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube.",
+            "details": "jak za pomoca AI zmienilem zabawke w symulacje 3D\n\nOtwórz index.html w przeglądarce z obsługą WebGL 2. Model i cała symulacja są w pliku. Internet przyda się do otwarcia kanału YouTube."
+          }
+        },
+        "url": "https://codeprojects000.github.io/zabawka-auta-na-3D-symulacje/",
+        "linkLabel": "Open Clio R.S. — Kod, AI i reszta",
+        "githubUpdatedAt": "2026-12-27T02:08:31Z",
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       }
     ],
     "posts": [
+      {
+        "id": "youtube-gOVG0OPZl_M",
+        "videoId": "gOVG0OPZl_M",
+        "title": "Dałem AI zdjęcia zabawki… Teraz mogę nią JEŹDZIĆ!",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=gOVG0OPZl_M",
+        "thumbnail": "assets/thumbnails/gOVG0OPZl_M.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Dałem AI zdjęcia zabawki… Teraz mogę nią JEŹDZIĆ!",
+        "publishedAt": "2026-12-27T01:52:24.000Z",
+        "youtubeUpdatedAt": "2026-12-27T01:52:25.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-GXxounOIgO0",
         "videoId": "GXxounOIgO0",
