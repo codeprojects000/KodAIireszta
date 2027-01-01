@@ -169,6 +169,16 @@
           "captionEn": "Project on GitHub"
         }
       ]
+    },
+    "github-6465737472756374696f6e5f6c6162": {
+      "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+          "caption": "Projekt na GitHubie",
+          "captionEn": "Project on GitHub"
+        }
+      ]
     }
   },
   "videos": {
@@ -189,6 +199,7 @@
     "oiik41IHJhg": "assets/thumbnails/oiik41IHJhg.jpg",
     "rsxmV9C_xpg": "assets/thumbnails/rsxmV9C_xpg.jpg",
     "GXxounOIgO0": "assets/thumbnails/GXxounOIgO0.jpg",
-    "gOVG0OPZl_M": "assets/thumbnails/gOVG0OPZl_M.jpg"
+    "gOVG0OPZl_M": "assets/thumbnails/gOVG0OPZl_M.jpg",
+    "7ySTNdPIvZ0": "assets/thumbnails/7ySTNdPIvZ0.jpg"
   }
 }

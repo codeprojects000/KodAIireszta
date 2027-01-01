@@ -726,9 +726,68 @@
       "githubUpdatedAt": "2026-12-27T02:08:31Z",
       "githubDefaultBranch": "main",
       "portalHidden": false
+    },
+    {
+      "id": "github-6465737472756374696f6e5f6c6162",
+      "title": "DESTRUCTION LAB",
+      "category": "Opublikowane",
+      "accent": "#39decf",
+      "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+      "gallery": [
+        {
+          "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+          "caption": "Projekt na GitHubie",
+          "captionEn": "Project on GitHub"
+        }
+      ],
+      "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
+      "details": "laboratorium wyburzenia\n\nKod, AI i reszta · kodaiireszta.pl · YouTube\n\n• własny solver naprężeń, który decyduje, co pęka i kiedy\n• pokazy: noc i burza, meteoryt, dźwig z kulą, trzęsienie ziemi\n• ekstremalne zwolnienie tempa, powtórki i reżyser kamery\n• tryb laboratoryjny z mapą naprężeń",
+      "repositoryUrl": "https://github.com/codeprojects000/destruction_lab",
+      "autoImported": true,
+      "automation": {
+        "locks": {},
+        "generated": {
+          "title": "DESTRUCTION LAB",
+          "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
+          "details": "laboratorium wyburzenia\n\nKod, AI i reszta · kodaiireszta.pl · YouTube\n\n• własny solver naprężeń, który decyduje, co pęka i kiedy\n• pokazy: noc i burza, meteoryt, dźwig z kulą, trzęsienie ziemi\n• ekstremalne zwolnienie tempa, powtórki i reżyser kamery\n• tryb laboratoryjny z mapą naprężeń"
+        },
+        "sources": {
+          "about": true,
+          "readme": true,
+          "page": false
+        },
+        "readme": {
+          "title": "DESTRUCTION LAB",
+          "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
+          "details": "laboratorium wyburzenia\n\nKod, AI i reszta · kodaiireszta.pl · YouTube\n\n• własny solver naprężeń, który decyduje, co pęka i kiedy\n• pokazy: noc i burza, meteoryt, dźwig z kulą, trzęsienie ziemi\n• ekstremalne zwolnienie tempa, powtórki i reżyser kamery\n• tryb laboratoryjny z mapą naprężeń"
+        }
+      },
+      "url": "https://codeprojects000.github.io/destruction_lab/",
+      "linkLabel": "Uruchom DESTRUCTION LAB",
+      "githubUpdatedAt": "2027-01-01T18:44:28Z",
+      "githubDefaultBranch": "main",
+      "portalHidden": false
     }
   ],
   "posts": [
+    {
+      "id": "youtube-7ySTNdPIvZ0",
+      "videoId": "7ySTNdPIvZ0",
+      "title": "Claude zbudował symulator zniszczeń",
+      "category": "Z kanału / YouTube",
+      "description": "Poprosiłem AI o symulator zniszczeń 3D. Powstał DESTRUCTION LAB: wieżowiec, most, parking i hala, które można zburzyć meteorytem, kulą na dźwigu albo trzęsieniem ziemi.",
+      "excerpt": "Poprosiłem AI o symulator zniszczeń 3D. Powstał DESTRUCTION LAB: wieżowiec, most, parking i hala, które można zburzyć meteorytem, kulą na dźwigu albo trzęsieniem ziemi.",
+      "duration": "",
+      "url": "https://www.youtube.com/watch?v=7ySTNdPIvZ0",
+      "thumbnail": "assets/thumbnails/7ySTNdPIvZ0.jpg",
+      "autoImported": true,
+      "syncTitle": true,
+      "syncDescription": true,
+      "youtubeTitle": "Claude zbudował symulator zniszczeń",
+      "publishedAt": "2027-01-01T17:34:41.000Z",
+      "youtubeUpdatedAt": "2027-01-01T17:43:00.000Z",
+      "isShort": false
+    },
     {
       "id": "youtube-gOVG0OPZl_M",
       "videoId": "gOVG0OPZl_M",
@@ -744,7 +803,7 @@
       "syncDescription": true,
       "youtubeTitle": "Dałem AI zdjęcia zabawki… Teraz mogę nią JEŹDZIĆ!",
       "publishedAt": "2026-12-27T01:52:24.000Z",
-      "youtubeUpdatedAt": "2026-12-29T21:27:23.000Z",
+      "youtubeUpdatedAt": "2027-01-01T17:41:26.000Z",
       "isShort": false
     },
     {
@@ -1507,9 +1566,68 @@
         "githubUpdatedAt": "2026-12-27T02:08:31Z",
         "githubDefaultBranch": "main",
         "portalHidden": false
+      },
+      {
+        "id": "github-6465737472756374696f6e5f6c6162",
+        "title": "DESTRUCTION LAB",
+        "category": "Published",
+        "accent": "#39decf",
+        "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+        "gallery": [
+          {
+            "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+            "caption": "Project on GitHub",
+            "captionEn": "Project on GitHub"
+          }
+        ],
+        "description": "Explore “DESTRUCTION LAB”, a project from my public GitHub profile.",
+        "details": "Open the app or browse its public source repository to find out more.",
+        "repositoryUrl": "https://github.com/codeprojects000/destruction_lab",
+        "autoImported": true,
+        "automation": {
+          "locks": {},
+          "generated": {
+            "title": "DESTRUCTION LAB",
+            "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
+            "details": "laboratorium wyburzenia\n\nKod, AI i reszta · kodaiireszta.pl · YouTube\n\n• własny solver naprężeń, który decyduje, co pęka i kiedy\n• pokazy: noc i burza, meteoryt, dźwig z kulą, trzęsienie ziemi\n• ekstremalne zwolnienie tempa, powtórki i reżyser kamery\n• tryb laboratoryjny z mapą naprężeń"
+          },
+          "sources": {
+            "about": true,
+            "readme": true,
+            "page": false
+          },
+          "readme": {
+            "title": "DESTRUCTION LAB",
+            "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
+            "details": "laboratorium wyburzenia\n\nKod, AI i reszta · kodaiireszta.pl · YouTube\n\n• własny solver naprężeń, który decyduje, co pęka i kiedy\n• pokazy: noc i burza, meteoryt, dźwig z kulą, trzęsienie ziemi\n• ekstremalne zwolnienie tempa, powtórki i reżyser kamery\n• tryb laboratoryjny z mapą naprężeń"
+          }
+        },
+        "url": "https://codeprojects000.github.io/destruction_lab/",
+        "linkLabel": "Open DESTRUCTION LAB",
+        "githubUpdatedAt": "2027-01-01T18:44:28Z",
+        "githubDefaultBranch": "main",
+        "portalHidden": false
       }
     ],
     "posts": [
+      {
+        "id": "youtube-7ySTNdPIvZ0",
+        "videoId": "7ySTNdPIvZ0",
+        "title": "Claude zbudował symulator zniszczeń",
+        "category": "From the channel / YouTube",
+        "description": "A new video from “Kod, AI i reszta”. Watch it on YouTube. The video is in Polish.",
+        "excerpt": "A new video from “Kod, AI i reszta”.",
+        "duration": "",
+        "url": "https://www.youtube.com/watch?v=7ySTNdPIvZ0",
+        "thumbnail": "assets/thumbnails/7ySTNdPIvZ0.jpg",
+        "autoImported": true,
+        "syncTitle": true,
+        "syncDescription": true,
+        "youtubeTitle": "Claude zbudował symulator zniszczeń",
+        "publishedAt": "2027-01-01T17:34:41.000Z",
+        "youtubeUpdatedAt": "2027-01-01T17:43:00.000Z",
+        "isShort": false
+      },
       {
         "id": "youtube-gOVG0OPZl_M",
         "videoId": "gOVG0OPZl_M",
@@ -1525,7 +1643,7 @@
         "syncDescription": true,
         "youtubeTitle": "Dałem AI zdjęcia zabawki… Teraz mogę nią JEŹDZIĆ!",
         "publishedAt": "2026-12-27T01:52:24.000Z",
-        "youtubeUpdatedAt": "2026-12-29T21:27:23.000Z",
+        "youtubeUpdatedAt": "2027-01-01T17:41:26.000Z",
         "isShort": false
       },
       {

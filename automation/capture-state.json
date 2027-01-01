@@ -8,8 +8,8 @@
     },
     "zabawka-auta-na-3d-symulacje": {
       "fingerprint": "f0ffb18d7424bd00",
-      "retryAfter": "2026-12-31T23:37:28.291Z",
-      "error": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://codeprojects000.github.io/zabawka-auta-na-3D-symulacje/?_portal_preview=f0ffb18d7424bd00-1798673850995\", w"
+      "retryAfter": "2027-01-02T18:45:36.276Z",
+      "error": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://codeprojects000.github.io/zabawka-auta-na-3D-symulacje/?_portal_preview=f0ffb18d7424bd00-1798829136990\", w"
     }
   }
 }
