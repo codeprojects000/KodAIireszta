@@ -171,12 +171,17 @@
       ]
     },
     "github-6465737472756374696f6e5f6c6162": {
-      "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+      "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
-          "caption": "Projekt na GitHubie",
-          "captionEn": "Project on GitHub"
+          "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ]
     }

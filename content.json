@@ -732,12 +732,17 @@
       "title": "DESTRUCTION LAB",
       "category": "Opublikowane",
       "accent": "#39decf",
-      "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+      "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
       "gallery": [
         {
-          "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
-          "caption": "Projekt na GitHubie",
-          "captionEn": "Project on GitHub"
+          "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
+          "caption": "Widok komputerowy",
+          "captionEn": "Desktop view"
+        },
+        {
+          "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-mobile.jpg",
+          "caption": "Widok telefonu",
+          "captionEn": "Phone view"
         }
       ],
       "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
@@ -760,6 +765,22 @@
           "title": "DESTRUCTION LAB",
           "description": "Kod, AI i reszta · kodaiireszta.pl · YouTube",
           "details": "laboratorium wyburzenia\n\nKod, AI i reszta · kodaiireszta.pl · YouTube\n\n• własny solver naprężeń, który decyduje, co pęka i kiedy\n• pokazy: noc i burza, meteoryt, dźwig z kulą, trzęsienie ziemi\n• ekstremalne zwolnienie tempa, powtórki i reżyser kamery\n• tryb laboratoryjny z mapą naprężeń"
+        },
+        "page": {
+          "title": "DESTRUCTION LAB",
+          "heading": "DESTRUCTION LAB",
+          "description": "DESTRUCTION LAB – interaktywny symulator destrukcji 3D w przeglądarce. Pięć fikcyjnych konstrukcji, własny solver naprężeń, tryb laboratoryjny i filmowy. Kod, AI i reszta.",
+          "paragraphs": []
+        },
+        "screenshots": {
+          "managed": true,
+          "fingerprint": "4bae343769e8f41b",
+          "capturedAt": "2027-01-01T19:48:19.511Z",
+          "files": [
+            "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
+            "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-mobile.jpg",
+            "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-thumb.jpg"
+          ]
         }
       },
       "url": "https://codeprojects000.github.io/destruction_lab/",
@@ -1572,12 +1593,17 @@
         "title": "DESTRUCTION LAB",
         "category": "Published",
         "accent": "#39decf",
-        "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
+        "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
         "gallery": [
           {
-            "image": "assets/github-projects/github-6465737472756374696f6e5f6c6162.svg",
-            "caption": "Project on GitHub",
-            "captionEn": "Project on GitHub"
+            "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
+            "caption": "Desktop view",
+            "captionEn": "Desktop view"
+          },
+          {
+            "image": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-mobile.jpg",
+            "caption": "Phone view",
+            "captionEn": "Phone view"
           }
         ],
         "description": "Explore “DESTRUCTION LAB”, a project from my public GitHub profile.",
@@ -2240,6 +2266,16 @@
       },
       {
         "src": "assets/github-projects/auto-7069702d616e6769656c736b69-28193675792cd00e-desktop.jpg",
+        "width": 1440
+      }
+    ],
+    "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg": [
+      {
+        "src": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-thumb.jpg",
+        "width": 640
+      },
+      {
+        "src": "assets/github-projects/auto-6465737472756374696f6e5f6c6162-76f10f35b259403d-desktop.jpg",
         "width": 1440
       }
     ]
